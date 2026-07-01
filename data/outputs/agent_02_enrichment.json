@@ -1,0 +1,947 @@
+[
+  {
+    "event_name": "India inflation likely rose to 3.4% in March 2026: Mint poll",
+    "event_date": "2027-03-20",
+    "location_text": "New Delhi, India",
+    "location_lat_long": {
+      "lat": 28.6139,
+      "lon": 77.209
+    },
+    "event_type": "disaster_response",
+    "source": "india_news_direct",
+    "estimated_scale": 22.28,
+    "estimated_duration_hours": 8.0,
+    "category": "Political / election",
+    "metadata": {
+      "source_channel": "mint_economy",
+      "source_url": "https://www.livemint.com/economy/india-inflation-rate-mint-inflation-poll-11775723471164.html",
+      "retrieval_strategy": "direct_publisher_rss",
+      "date_is_publication_proxy": false,
+      "event_date_source": "extracted_from_text",
+      "event_period_start": null,
+      "event_period_end": null,
+      "event_period_text": null,
+      "source_publication_date": "2026-04-10",
+      "event_name_source": "rss",
+      "location_text_source": "article_html",
+      "all_detected_sources": [
+        "india_news_direct"
+      ],
+      "source_diversity_score": 0,
+      "relevance_score": 7,
+      "enrichment": {
+        "geocode_precision": "city",
+        "category_primary": "Political / election",
+        "subcategories": [
+          "political_rally_election",
+          "social_gathering"
+        ],
+        "source_agent": "enrichment_agent",
+        "nlp_crowd_extracted": null,
+        "nlp_duration_days_extracted": null,
+        "nlp_project_budget_crore": null,
+        "nlp_diesel_signal": {
+          "strength": 0,
+          "signals": [],
+          "dg_sets_mentioned": false
+        },
+        "nlp_organizer": null,
+        "crowd_size_band": "2k-10k",
+        "crowd_size_point_estimate": 5000,
+        "infrastructure_scale_0_10": 5.0,
+        "estimated_duration_hours": 8.0,
+        "composite_scale_0_100": 22.28
+      }
+    },
+    "subcategories": [
+      "political_rally_election",
+      "social_gathering"
+    ],
+    "crowd_size_band": "2k-10k",
+    "crowd_size_point_estimate": 5000,
+    "infrastructure_scale_0_10": 5.0,
+    "geocode_precision": "city",
+    "event_id": 1
+  },
+  {
+    "event_name": "India's growth may slow to 6.6% in FY27 due to West Asia war: World Bank",
+    "event_date": "2027-02-28",
+    "location_text": "New Delhi, India",
+    "location_lat_long": {
+      "lat": 28.6139,
+      "lon": 77.209
+    },
+    "event_type": "infrastructure",
+    "source": "india_news_direct",
+    "estimated_scale": 39.18,
+    "estimated_duration_hours": 8.0,
+    "category": "Infrastructure",
+    "metadata": {
+      "source_channel": "mint_economy",
+      "source_url": "https://www.livemint.com/economy/india-gdp-outlook-fy27-world-bank-report-global-tensions-economic-slowdown-11775660110657.html",
+      "retrieval_strategy": "direct_publisher_rss",
+      "date_is_publication_proxy": false,
+      "event_date_source": "extracted_from_text",
+      "event_period_start": null,
+      "event_period_end": null,
+      "event_period_text": null,
+      "source_publication_date": "2026-04-08",
+      "event_name_source": "rss",
+      "location_text_source": "article_html",
+      "all_detected_sources": [
+        "india_news_direct"
+      ],
+      "source_diversity_score": 0,
+      "relevance_score": 5,
+      "enrichment": {
+        "geocode_precision": "city",
+        "category_primary": "Infrastructure",
+        "subcategories": [
+          "type_infrastructure"
+        ],
+        "source_agent": "enrichment_agent",
+        "nlp_crowd_extracted": null,
+        "nlp_duration_days_extracted": null,
+        "nlp_project_budget_crore": null,
+        "nlp_diesel_signal": {
+          "strength": 0,
+          "signals": [],
+          "dg_sets_mentioned": false
+        },
+        "nlp_organizer": null,
+        "crowd_size_band": "500-2k",
+        "crowd_size_point_estimate": 1000,
+        "infrastructure_scale_0_10": 8.0,
+        "estimated_duration_hours": 8.0,
+        "composite_scale_0_100": 39.18
+      }
+    },
+    "subcategories": [
+      "type_infrastructure"
+    ],
+    "crowd_size_band": "500-2k",
+    "crowd_size_point_estimate": 1000,
+    "infrastructure_scale_0_10": 8.0,
+    "geocode_precision": "city",
+    "event_id": 2
+  },
+  {
+    "event_name": "BJP chief summons ex-MP Sanjeev Balyan over ‘silence’ during Bhagwant Mann’s jibe at PM Modi at UP event",
+    "event_date": "2026-05-20",
+    "location_text": "Uttar Pradesh, India",
+    "location_lat_long": {
+      "lat": 26.8467,
+      "lon": 80.9462
+    },
+    "event_type": "agricultural",
+    "source": "india_news_direct",
+    "estimated_scale": 21.18,
+    "estimated_duration_hours": 6.0,
+    "category": "Agricultural",
+    "metadata": {
+      "source_channel": "mint_politics",
+      "source_url": "https://www.livemint.com/politics/news/bjp-chief-summons-ex-mp-sanjeev-balyan-over-silence-during-bhagwant-mann-s-jibe-at-pm-modi-at-up-event-11775181549150.html",
+      "retrieval_strategy": "direct_publisher_rss",
+      "date_is_publication_proxy": false,
+      "event_date_source": "extracted_from_text",
+      "event_period_start": null,
+      "event_period_end": null,
+      "event_period_text": null,
+      "source_publication_date": "2026-04-03",
+      "event_name_source": "rss",
+      "location_text_source": "rss_text",
+      "all_detected_sources": [
+        "india_news_direct"
+      ],
+      "source_diversity_score": 0,
+      "relevance_score": 4,
+      "enrichment": {
+        "geocode_precision": "state",
+        "category_primary": "Agricultural",
+        "subcategories": [
+          "type_agricultural"
+        ],
+        "source_agent": "enrichment_agent",
+        "nlp_crowd_extracted": null,
+        "nlp_duration_days_extracted": null,
+        "nlp_project_budget_crore": null,
+        "nlp_diesel_signal": {
+          "strength": 0,
+          "signals": [],
+          "dg_sets_mentioned": false
+        },
+        "nlp_organizer": null,
+        "crowd_size_band": "2k-10k",
+        "crowd_size_point_estimate": 4000,
+        "infrastructure_scale_0_10": 5.0,
+        "estimated_duration_hours": 6.0,
+        "composite_scale_0_100": 21.18
+      }
+    },
+    "subcategories": [
+      "type_agricultural"
+    ],
+    "crowd_size_band": "2k-10k",
+    "crowd_size_point_estimate": 4000,
+    "infrastructure_scale_0_10": 5.0,
+    "geocode_precision": "state",
+    "event_id": 3
+  },
+  {
+    "event_name": "Tamil Nadu election 2026: Surrendering State’s rights to Centre is akin to slavery, says Chief Minister Stalin",
+    "event_date": "2026-04-23",
+    "location_text": "Tamil Nadu, India",
+    "location_lat_long": {
+      "lat": 11.1271,
+      "lon": 78.6569
+    },
+    "event_type": "political",
+    "source": "india_news_direct",
+    "estimated_scale": 28.97,
+    "estimated_duration_hours": 10.0,
+    "category": "Political / election",
+    "metadata": {
+      "source_channel": "the_hindu_cities",
+      "source_url": "https://www.thehindu.com/elections/tamil-nadu-assembly/tamil-nadu-chief-minister-and-dmk-president-mk-stalin-interview/article70826149.ece",
+      "retrieval_strategy": "direct_publisher_rss",
+      "date_is_publication_proxy": false,
+      "event_date_source": "extracted_from_text",
+      "event_period_start": null,
+      "event_period_end": null,
+      "event_period_text": null,
+      "source_publication_date": "2026-04-13",
+      "event_name_source": "rss",
+      "location_text_source": "rss_text",
+      "all_detected_sources": [
+        "india_news_direct"
+      ],
+      "alt_source_channel": "the_hindu_national",
+      "source_diversity_score": 0,
+      "relevance_score": 7,
+      "enrichment": {
+        "geocode_precision": "state",
+        "category_primary": "Political / election",
+        "subcategories": [
+          "political_rally_election"
+        ],
+        "source_agent": "enrichment_agent",
+        "nlp_crowd_extracted": null,
+        "nlp_duration_days_extracted": null,
+        "nlp_project_budget_crore": null,
+        "nlp_diesel_signal": {
+          "strength": 0,
+          "signals": [],
+          "dg_sets_mentioned": false
+        },
+        "nlp_organizer": null,
+        "crowd_size_band": "2k-10k",
+        "crowd_size_point_estimate": 5000,
+        "infrastructure_scale_0_10": 5.0,
+        "estimated_duration_hours": 10.0,
+        "composite_scale_0_100": 28.97
+      }
+    },
+    "subcategories": [
+      "political_rally_election"
+    ],
+    "crowd_size_band": "2k-10k",
+    "crowd_size_point_estimate": 5000,
+    "infrastructure_scale_0_10": 5.0,
+    "geocode_precision": "state",
+    "event_id": 4
+  },
+  {
+    "event_name": "Kerala To Hold First Kumbh Mela: Mega Religious Gathering In Malappuram From January 18",
+    "event_date": "2027-01-18",
+    "location_text": "Malappuram, India",
+    "location_lat_long": {
+      "lat": 11.051,
+      "lon": 76.0711
+    },
+    "event_type": "religious",
+    "source": "general_events",
+    "estimated_scale": 62.97,
+    "estimated_duration_hours": 10.0,
+    "category": "Religious / festival",
+    "metadata": {
+      "source_channel": "news_and_listing",
+      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOLU1MeEVZUjRfSFY5bkZCMENvcTROTUxtXzE5R3NVR05zNHN1NndMNTJXeTk4a3R0MFR6WUkzVVRuVVE2TWhvRWp0bzF4NXJ5NDl5WDhuOHZBejBqR1JQWnpHTnVDaHUtYklJZ1F0cDFKOVN2bjZ3Q1RkejZNdlZ4UGdNMkpBek5rX0gtNExMdUtEZTVJRjFoNi1EN0toRzFEREpWWTlUWnFxaThqS3NaaDcyQUJIckw2WTRr?oc=5",
+      "retrieval_strategy": "google_news_rss_with_user_agent_rotation",
+      "date_is_publication_proxy": false,
+      "event_date_source": "extracted_from_text",
+      "event_period_start": null,
+      "event_period_end": null,
+      "event_period_text": null,
+      "source_publication_date": "2025-11-07",
+      "event_name_source": "rss",
+      "location_text_source": "rss_text",
+      "all_detected_sources": [
+        "general_events"
+      ],
+      "source_diversity_score": 1,
+      "relevance_score": 7,
+      "enrichment": {
+        "geocode_precision": "city",
+        "category_primary": "Religious / festival",
+        "subcategories": [
+          "religious_festival",
+          "social_gathering"
+        ],
+        "source_agent": "enrichment_agent",
+        "nlp_crowd_extracted": null,
+        "nlp_duration_days_extracted": null,
+        "nlp_project_budget_crore": null,
+        "nlp_diesel_signal": {
+          "strength": 0,
+          "signals": [],
+          "dg_sets_mentioned": false
+        },
+        "nlp_organizer": null,
+        "crowd_size_band": "50k+",
+        "crowd_size_point_estimate": 75000,
+        "infrastructure_scale_0_10": 7.0,
+        "estimated_duration_hours": 10.0,
+        "composite_scale_0_100": 62.97
+      }
+    },
+    "subcategories": [
+      "religious_festival",
+      "social_gathering"
+    ],
+    "crowd_size_band": "50k+",
+    "crowd_size_point_estimate": 75000,
+    "infrastructure_scale_0_10": 7.0,
+    "geocode_precision": "city",
+    "event_id": 5
+  },
+  {
+    "event_name": "Key events in Kerala today: Industrial expo, Zakir Hussain painting exhibition mark Jan 18",
+    "event_date": "2027-01-18",
+    "location_text": "Kerala, India",
+    "location_lat_long": {
+      "lat": 10.8505,
+      "lon": 76.2711
+    },
+    "event_type": "general",
+    "source": "general_events",
+    "estimated_scale": 28.58,
+    "estimated_duration_hours": 6.0,
+    "category": "Trade fair / expo",
+    "metadata": {
+      "source_channel": "news_and_listing",
+      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdFppX2t0TXlSZHJZLUFpcm1yRkVDV2tqSFdXMWVOSmVDRGNhTm1aYzg5WmxsS0ZaWXNqS2tjZm1qR0FXU1Z3VnpmMWZ3aURLSmxMOXpmeTBsV1N2aE1sbzFtdEJ5dEY3TXVjNmx2MGRNRlgzT1gxRzUtUE1lYXZzWThBSkNrX3RXSU9PQzJkRTNrZGRQLUVSN09TSy1IMHZWeHJ1R2dWdTE5cVBrVGR3d2dtYU9EekJMZTZrbjNxTmsxUQ?oc=5",
+      "retrieval_strategy": "google_news_rss_with_user_agent_rotation",
+      "date_is_publication_proxy": false,
+      "event_date_source": "extracted_from_text",
+      "event_period_start": null,
+      "event_period_end": null,
+      "event_period_text": null,
+      "source_publication_date": "2026-01-18",
+      "event_name_source": "rss",
+      "location_text_source": "rss_text",
+      "all_detected_sources": [
+        "general_events"
+      ],
+      "source_diversity_score": 1,
+      "relevance_score": 4,
+      "enrichment": {
+        "geocode_precision": "state",
+        "category_primary": "Trade fair / expo",
+        "subcategories": [
+          "trade_expo"
+        ],
+        "source_agent": "enrichment_agent",
+        "nlp_crowd_extracted": null,
+        "nlp_duration_days_extracted": null,
+        "nlp_project_budget_crore": null,
+        "nlp_diesel_signal": {
+          "strength": 0,
+          "signals": [],
+          "dg_sets_mentioned": false
+        },
+        "nlp_organizer": null,
+        "crowd_size_band": "2k-10k",
+        "crowd_size_point_estimate": 5000,
+        "infrastructure_scale_0_10": 7.0,
+        "estimated_duration_hours": 6.0,
+        "composite_scale_0_100": 28.58
+      }
+    },
+    "subcategories": [
+      "trade_expo"
+    ],
+    "crowd_size_band": "2k-10k",
+    "crowd_size_point_estimate": 5000,
+    "infrastructure_scale_0_10": 7.0,
+    "geocode_precision": "state",
+    "event_id": 6
+  },
+  {
+    "event_name": "Bharat Food & Pack Expo",
+    "event_date": "2026-07-20",
+    "location_text": "Jaipur, India",
+    "location_lat_long": {
+      "lat": 26.9124,
+      "lon": 75.7873
+    },
+    "event_type": "general",
+    "source": "general_events",
+    "estimated_scale": 28.58,
+    "estimated_duration_hours": 6.0,
+    "category": "Trade fair / expo",
+    "metadata": {
+      "source_channel": "news_and_listing",
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcGQzcXlVM2xkd0hIMVROS3VkY1ZMck9laUEzNG8tc3lOTEpoTWt6WlF1cGU3aFMtZWVLV1U2WUZJMkhYandXWFpSWDBVcVJnT09zNjMwUFNrN2ZxS1dnZXVUVmw2ZWFMNjduVGkyMGpITDBJcXZoVE1uLWNWU1NLUmI0SlNvcFZaRDRuZlNORVVxMURDNmRzcjZiQdIBqAFBVV95cUxPWjFqSzdINlVvanY0NVdzS25LajlnZWR4c3M3aExVQ3FSYS11a242QzNLTzJLYi1UUWRBSjJOOVY5QTl6MEx1WGlRNEpDUzR0Z3o3THRNb3pIOThyZkctemU1aDRNaXhuWnF2ODhZRUhpUnM2eHVsZVdUSkdUY203ai10SmJSVlFiMWQyZURnRDB2cW5wTzA5WnBXYUI2QjZ0N1hNanExV2Y?oc=5",
+      "retrieval_strategy": "google_news_rss_with_user_agent_rotation",
+      "date_is_publication_proxy": false,
+      "event_date_source": "extracted_from_text",
+      "event_period_start": null,
+      "event_period_end": null,
+      "event_period_text": null,
+      "source_publication_date": "2026-01-20",
+      "event_name_source": "rss",
+      "location_text_source": "rss_text",
+      "all_detected_sources": [
+        "general_events"
+      ],
+      "source_diversity_score": 1,
+      "relevance_score": 3,
+      "enrichment": {
+        "geocode_precision": "city",
+        "category_primary": "Trade fair / expo",
+        "subcategories": [
+          "trade_expo"
+        ],
+        "source_agent": "enrichment_agent",
+        "nlp_crowd_extracted": null,
+        "nlp_duration_days_extracted": null,
+        "nlp_project_budget_crore": null,
+        "nlp_diesel_signal": {
+          "strength": 0,
+          "signals": [],
+          "dg_sets_mentioned": false
+        },
+        "nlp_organizer": null,
+        "crowd_size_band": "2k-10k",
+        "crowd_size_point_estimate": 5000,
+        "infrastructure_scale_0_10": 7.0,
+        "estimated_duration_hours": 6.0,
+        "composite_scale_0_100": 28.58
+      }
+    },
+    "subcategories": [
+      "trade_expo"
+    ],
+    "crowd_size_band": "2k-10k",
+    "crowd_size_point_estimate": 5000,
+    "infrastructure_scale_0_10": 7.0,
+    "geocode_precision": "city",
+    "event_id": 7
+  },
+  {
+    "event_name": "PM roadshow in Patna on Nov 2",
+    "event_date": "2026-11-02",
+    "location_text": "Patna, India",
+    "location_lat_long": {
+      "lat": 25.5941,
+      "lon": 85.1376
+    },
+    "event_type": "social",
+    "source": "social_events",
+    "estimated_scale": 20.06,
+    "estimated_duration_hours": 6.0,
+    "category": "Political / election",
+    "metadata": {
+      "source_channel": "social_signal_proxy_from_news",
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSE5sLUh0cHVRSWNKNUc1RlZLQUVEWnBQcUZIeUc1RnpYRVdnZU0tbnBXYVA0R2Rra0VXVHlNcHBKQ29tTWxVTEg0VWVRcE9mbHp3VGpnNC12NXlBSTdBejBybWZ1aW9BOV9sbTJDaWZNcUoyZGQxa1dUTWFNU1lrRmhNaVRfczJyVHdZTGExRnFHMXFIYS0xRTBXcG10QldjZTJmdNIBqgFBVV95cUxOaXQyb3cxZElMYjFCeWFwZk4zc3Y5ZzlUSVJUMUZ3T1RWajJSSDQybHhzN0ctaEUwSEpiLVhtNUwyUlhSZVhfUEZUNDJUeHdCVnh1eVVJNDJfM1JqdmxtTUtjM1NFa3A4eHE5d0ZUbVdiSTZOTWRCNVNKS1Z3el8xVkI0TzhtVXRCOExpT0ZhVjYyT3pFY2NVbU9FcW56aXVOb0pBRlR1QTRLZw?oc=5",
+      "retrieval_strategy": "google_news_rss_keyword_signal",
+      "date_is_publication_proxy": false,
+      "event_date_source": "extracted_from_text",
+      "event_period_start": null,
+      "event_period_end": null,
+      "event_period_text": null,
+      "source_publication_date": "2025-10-26",
+      "event_name_source": "rss",
+      "location_text_source": "rss_text",
+      "all_detected_sources": [
+        "social_events"
+      ],
+      "source_diversity_score": 1,
+      "relevance_score": 4,
+      "enrichment": {
+        "geocode_precision": "city",
+        "category_primary": "Political / election",
+        "subcategories": [
+          "political_rally_election",
+          "trade_expo"
+        ],
+        "source_agent": "enrichment_agent",
+        "nlp_crowd_extracted": null,
+        "nlp_duration_days_extracted": null,
+        "nlp_project_budget_crore": null,
+        "nlp_diesel_signal": {
+          "strength": 0,
+          "signals": [],
+          "dg_sets_mentioned": false
+        },
+        "nlp_organizer": null,
+        "crowd_size_band": "500-2k",
+        "crowd_size_point_estimate": 1200,
+        "infrastructure_scale_0_10": 5.0,
+        "estimated_duration_hours": 6.0,
+        "composite_scale_0_100": 20.06
+      }
+    },
+    "subcategories": [
+      "political_rally_election",
+      "trade_expo"
+    ],
+    "crowd_size_band": "500-2k",
+    "crowd_size_point_estimate": 1200,
+    "infrastructure_scale_0_10": 5.0,
+    "geocode_precision": "city",
+    "event_id": 8
+  },
+  {
+    "event_name": "Ultimate Guide to Events in Bhopal March 2026: Holi Parties, Conferences, Festivals, TEDx Talks, and More",
+    "event_date": "2027-03-20",
+    "location_text": "Bhopal, India",
+    "location_lat_long": {
+      "lat": 23.2599,
+      "lon": 77.4126
+    },
+    "event_type": "religious",
+    "source": "social_events",
+    "estimated_scale": 27.97,
+    "estimated_duration_hours": 10.0,
+    "category": "Religious / festival",
+    "metadata": {
+      "source_channel": "social_signal_proxy_from_news",
+      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbVdJZF9BM0ltN3pmVmJIdEd0R3J5UUkyZUZZUXBaODJ1azJ1YndteUJVQmxoSm94VVZ2amd0SFhSVVFHMEhaTGVZNzk3SS1GS2hjN1NwaXdoVmtIenh5ZEsxOFJPbHBzTmxXYkl0aUZSUWpNbEVvQ28yTTRZNlI5TG9ua0pRdndXQnIxeE52YktLNnRVVWpiVVZ4VnZtTnBGdXMxR0Z1dFg2R3FNd096WEpoLXdCYVVabUdRZ2Ewaw?oc=5",
+      "retrieval_strategy": "google_news_rss_keyword_signal",
+      "date_is_publication_proxy": false,
+      "event_date_source": "extracted_from_text",
+      "event_period_start": null,
+      "event_period_end": null,
+      "event_period_text": null,
+      "source_publication_date": "2026-02-28",
+      "event_name_source": "rss",
+      "location_text_source": "rss_text",
+      "all_detected_sources": [
+        "social_events"
+      ],
+      "source_diversity_score": 1,
+      "relevance_score": 6,
+      "enrichment": {
+        "geocode_precision": "city",
+        "category_primary": "Religious / festival",
+        "subcategories": [
+          "religious_festival",
+          "trade_expo",
+          "social_gathering"
+        ],
+        "source_agent": "enrichment_agent",
+        "nlp_crowd_extracted": null,
+        "nlp_duration_days_extracted": null,
+        "nlp_project_budget_crore": null,
+        "nlp_diesel_signal": {
+          "strength": 0,
+          "signals": [],
+          "dg_sets_mentioned": false
+        },
+        "nlp_organizer": null,
+        "crowd_size_band": "2k-10k",
+        "crowd_size_point_estimate": 5000,
+        "infrastructure_scale_0_10": 5.0,
+        "estimated_duration_hours": 10.0,
+        "composite_scale_0_100": 27.97
+      }
+    },
+    "subcategories": [
+      "religious_festival",
+      "trade_expo",
+      "social_gathering"
+    ],
+    "crowd_size_band": "2k-10k",
+    "crowd_size_point_estimate": 5000,
+    "infrastructure_scale_0_10": 5.0,
+    "geocode_precision": "city",
+    "event_id": 9
+  },
+  {
+    "event_name": "Tamil Nadu Elections 2026: AMMK to attend PM Modi-led NDA rally on Jan 23",
+    "event_date": "2027-01-23",
+    "location_text": "Tamil Nadu, India",
+    "location_lat_long": {
+      "lat": 11.1271,
+      "lon": 78.6569
+    },
+    "event_type": "political",
+    "source": "social_events",
+    "estimated_scale": 28.97,
+    "estimated_duration_hours": 10.0,
+    "category": "Political / election",
+    "metadata": {
+      "source_channel": "social_signal_proxy_from_news",
+      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNWdMZjdfNWNUR1IxN3g5X3B2eWh2SE9wRjVNVEZ0QlJxYWlxdVEyZGwzaTY1RWxPZm9hRXRhWmJpeWdUVVdGRFhrMzhUZWl0cTV0VFJseTV3MTdXdHI5ZmdUSjUtN2doUV9zc2hFVmVZd3FDWW10c3M0UGU2d0h5ZE1CZDdIYUdQYWVjZGNFMW1qbzgtU20xTWQwZVdOSjZtUjg3N2s3X0h0VzJZN1R6YXBNeVN2RE5GN3RMT0JyOVMxMjJQMV9CQXhTRWZfbkXSAdQBQVVfeXFMTzlGa0NQTEs3dlpCZk1TN05oQVc3czZYVmFtaEZfN1pkMXlFZlUzWlVmVjhXN0xWRXZCV2lmNHczQS1PaWl0RXFhZEVTOHFuc1F1NF84Wm1PZk45c2p0cDU0M1ZUSG8xbi1UenNYRFFVQ2NxVFlvNGptN0R4VUVrUVdaZ3l1ZmNhbE43ZElWQWZ5RXBLMGdLT0QtU2x0aGVRS2NHS25lX0F2MHJLNU40MXZxZlM0WjVuTTRKLUZWNjNEdkNRWG5vY1IxSU42UWlYWV9oLXY?oc=5",
+      "retrieval_strategy": "google_news_rss_keyword_signal",
+      "date_is_publication_proxy": false,
+      "event_date_source": "extracted_from_text",
+      "event_period_start": null,
+      "event_period_end": null,
+      "event_period_text": null,
+      "source_publication_date": "2026-01-20",
+      "event_name_source": "rss",
+      "location_text_source": "rss_text",
+      "all_detected_sources": [
+        "social_events"
+      ],
+      "source_diversity_score": 1,
+      "relevance_score": 8,
+      "enrichment": {
+        "geocode_precision": "state",
+        "category_primary": "Political / election",
+        "subcategories": [
+          "political_rally_election"
+        ],
+        "source_agent": "enrichment_agent",
+        "nlp_crowd_extracted": null,
+        "nlp_duration_days_extracted": null,
+        "nlp_project_budget_crore": null,
+        "nlp_diesel_signal": {
+          "strength": 0,
+          "signals": [],
+          "dg_sets_mentioned": false
+        },
+        "nlp_organizer": null,
+        "crowd_size_band": "2k-10k",
+        "crowd_size_point_estimate": 5000,
+        "infrastructure_scale_0_10": 5.0,
+        "estimated_duration_hours": 10.0,
+        "composite_scale_0_100": 28.97
+      }
+    },
+    "subcategories": [
+      "political_rally_election"
+    ],
+    "crowd_size_band": "2k-10k",
+    "crowd_size_point_estimate": 5000,
+    "infrastructure_scale_0_10": 5.0,
+    "geocode_precision": "state",
+    "event_id": 10
+  },
+  {
+    "event_name": "Congress to hold rally at Ramlila Maidan in Delhi on December 14 over ‘vote chori’",
+    "event_date": "2026-12-14",
+    "location_text": "Delhi, India",
+    "location_lat_long": {
+      "lat": 28.6139,
+      "lon": 77.209
+    },
+    "event_type": "political",
+    "source": "social_events",
+    "estimated_scale": 28.97,
+    "estimated_duration_hours": 10.0,
+    "category": "Political / election",
+    "metadata": {
+      "source_channel": "social_signal_proxy_from_news",
+      "source_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNOVBGUGFWaDRGYXVqa2JDZ28xcW4zNmxEVWU3WmlWUUl1bFZIOGlGYnQzUFNOQTMxcXVla2E5YXJhRlF3WXFWRDJObW5BeDdfaUw0SXJBcEdtZlFXRHZ5NnpIZlkxWXBKZVRScGZDNkhvb1NiSGhwMGhLb0dYZzlha1hhc0hkQXNVUHJEUjhPU0E1djBucnkwYVZiX3pZbkJXNFFRbVRpWTFfUDhYeVY5b1d6bUZuR09kQ0UwdVBjNnhRVkp2NmlGWm9pekh0bXZ6eFpaZjNVZTVCNERNdG5Kank1U1NHcnNu0gHvAUFVX3lxTE10b0pDN2VuamZtRkxjMmJyWGMyZlZkcU93NUZuZlFUT1AtRGxaVElRajZ5d2ktbTJCRzVBMkNxSHc1VDVHb1Fpb3F4VkticTZQV201WndxZnNDSmtfTDI5M0VFRnBlMloxVU1icC1jaUJ1UlQ3WkNtWEJkV3pRNkd5QVlhTldVdDdvVldCMnRnYnFyZVhnbExMaEU1ZUE3Q1VvTWVLVk5YVzVCZHlWZlpfdURIM2huUWNzcWJYcVFyVGNTZ2FFUTBDU3owc2tWakxIQnFwdVlfb3VUWGp4TGpDRzdZQVZTd0p5b0NGMXlr?oc=5",
+      "retrieval_strategy": "google_news_rss_keyword_signal",
+      "date_is_publication_proxy": false,
+      "event_date_source": "extracted_from_text",
+      "event_period_start": null,
+      "event_period_end": null,
+      "event_period_text": null,
+      "source_publication_date": "2025-12-13",
+      "event_name_source": "rss",
+      "location_text_source": "rss_text",
+      "all_detected_sources": [
+        "social_events"
+      ],
+      "source_diversity_score": 1,
+      "relevance_score": 6,
+      "enrichment": {
+        "geocode_precision": "city",
+        "category_primary": "Political / election",
+        "subcategories": [
+          "political_rally_election"
+        ],
+        "source_agent": "enrichment_agent",
+        "nlp_crowd_extracted": null,
+        "nlp_duration_days_extracted": null,
+        "nlp_project_budget_crore": null,
+        "nlp_diesel_signal": {
+          "strength": 0,
+          "signals": [],
+          "dg_sets_mentioned": false
+        },
+        "nlp_organizer": null,
+        "crowd_size_band": "2k-10k",
+        "crowd_size_point_estimate": 5000,
+        "infrastructure_scale_0_10": 5.0,
+        "estimated_duration_hours": 10.0,
+        "composite_scale_0_100": 28.97
+      }
+    },
+    "subcategories": [
+      "political_rally_election"
+    ],
+    "crowd_size_band": "2k-10k",
+    "crowd_size_point_estimate": 5000,
+    "infrastructure_scale_0_10": 5.0,
+    "geocode_precision": "city",
+    "event_id": 11
+  },
+  {
+    "event_name": "Construction for Delhi-Gurugram-Alwar Namo Bharat RRTS Corridor likely to begin in August 2026",
+    "event_date": "2026-08-20",
+    "location_text": "Gurugram, India",
+    "location_lat_long": {
+      "lat": 28.4595,
+      "lon": 77.0266
+    },
+    "event_type": "infrastructure",
+    "source": "government_portals",
+    "estimated_scale": 39.18,
+    "estimated_duration_hours": 8.0,
+    "category": "Infrastructure / procurement",
+    "metadata": {
+      "source_channel": "procurement_news_index",
+      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSVp1djBvbThQOUVCX1FCanlyZ25aRlFkamhlbm9uR1VXWVItOXB3WEc5NkhQSjNkV3c4WVhleENhRExtTF94ZTI1TTVBbjExNHBKNVRLN1RNZmlMN21RZDA3ZV9TOXloeUR0d1FMVDdoUHlseElFZ25WLTRhWVlmalNiZzJ1UTJxQ08xSXdPcUVUMW55enRvSktsUFZaUE5PcHdPaEFUQUxMWFdaUXhvdG1XYmFaMWFzYmxaZEY5Q0FvXzQx?oc=5",
+      "retrieval_strategy": "google_news_rss_tender_query",
+      "date_is_publication_proxy": false,
+      "event_date_source": "extracted_from_text",
+      "event_period_start": null,
+      "event_period_end": null,
+      "event_period_text": null,
+      "source_publication_date": "2025-10-31",
+      "event_name_source": "rss",
+      "location_text_source": "rss_text",
+      "all_detected_sources": [
+        "government_portals"
+      ],
+      "source_diversity_score": 1,
+      "relevance_score": 9,
+      "enrichment": {
+        "geocode_precision": "city",
+        "category_primary": "Infrastructure / procurement",
+        "subcategories": [
+          "infrastructure_tender"
+        ],
+        "source_agent": "enrichment_agent",
+        "nlp_crowd_extracted": null,
+        "nlp_duration_days_extracted": null,
+        "nlp_project_budget_crore": null,
+        "nlp_diesel_signal": {
+          "strength": 0,
+          "signals": [],
+          "dg_sets_mentioned": false
+        },
+        "nlp_organizer": null,
+        "crowd_size_band": "500-2k",
+        "crowd_size_point_estimate": 1000,
+        "infrastructure_scale_0_10": 8.0,
+        "estimated_duration_hours": 8.0,
+        "composite_scale_0_100": 39.18
+      }
+    },
+    "subcategories": [
+      "infrastructure_tender"
+    ],
+    "crowd_size_band": "500-2k",
+    "crowd_size_point_estimate": 1000,
+    "infrastructure_scale_0_10": 8.0,
+    "geocode_precision": "city",
+    "event_id": 12
+  },
+  {
+    "event_name": "Offshore wind tender for Tamil Nadu likely by February 2026: MNRE",
+    "event_date": "2027-02-20",
+    "location_text": "Tamil Nadu, India",
+    "location_lat_long": {
+      "lat": 11.1271,
+      "lon": 78.6569
+    },
+    "event_type": "infrastructure",
+    "source": "government_portals",
+    "estimated_scale": 40.78,
+    "estimated_duration_hours": 8.0,
+    "category": "Infrastructure / procurement",
+    "metadata": {
+      "source_channel": "procurement_news_index",
+      "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPTU53WlcxcFQ0WEhWNHRRdkJCaWo3c0V1dG8xWFVyNVRYalg5QU9mLW5ZSXNvbGhfT1pzWTg2UWVkalcyZVdicy1PNFlnblFwNlJRMDhMUTlQZFNib3J3YjByZDhWZXhEUnJpVFFuUGdtWExiVUNMbjcyWkU0YVVaeVRmaHItR2cwcjQ1RUFONlJPMlpGaTAtdjcxcklOMUtIc1dMZUJ5elFzdFRqVzZqdm1KQU1YZF9Ta004NDV2RjdzREpFTzBOZjNwWjdyVEVJUDNCOWpIODJHZWVONUZFaGwyVknSAeoBQVVfeXFMUHhIVVpPWWpTTElXOThad21jWE5RcGJfVTlTb3NzUF92bC1FUWw1STNIWWZRNzFRUlVscEEzU295Y3J2SUxlZEpYcC1IZWl4Z1NMUWp0Z3Z6TlBNaFc3eDZJTllsTmdJbkxhbXhhVHhFbzlCQWNXX1dnR1Qwc3FxRldLX3ZZTTBNYlZka0prb2ZUcnQyYzQxbjYyRzc3ZFRvenFhZ0pVQVRxS0R6dER1dTJqS3ZPbVFXZW83LWNhMXVncFNONDZqNXN1ek1wMTU1NzQyYTJOaHVNUDdCdXJrYTlhYWdCd2g3a2Rn?oc=5",
+      "retrieval_strategy": "google_news_rss_tender_query",
+      "date_is_publication_proxy": false,
+      "event_date_source": "extracted_from_text",
+      "event_period_start": null,
+      "event_period_end": null,
+      "event_period_text": null,
+      "source_publication_date": "2025-10-31",
+      "event_name_source": "rss",
+      "location_text_source": "rss_text",
+      "all_detected_sources": [
+        "government_portals"
+      ],
+      "source_diversity_score": 1,
+      "relevance_score": 8,
+      "enrichment": {
+        "geocode_precision": "state",
+        "category_primary": "Infrastructure / procurement",
+        "subcategories": [
+          "infrastructure_tender",
+          "power_energy"
+        ],
+        "source_agent": "enrichment_agent",
+        "nlp_crowd_extracted": null,
+        "nlp_duration_days_extracted": null,
+        "nlp_project_budget_crore": null,
+        "nlp_diesel_signal": {
+          "strength": 0,
+          "signals": [],
+          "dg_sets_mentioned": false
+        },
+        "nlp_organizer": null,
+        "crowd_size_band": "2k-10k",
+        "crowd_size_point_estimate": 5000,
+        "infrastructure_scale_0_10": 8.0,
+        "estimated_duration_hours": 8.0,
+        "composite_scale_0_100": 40.78
+      }
+    },
+    "subcategories": [
+      "infrastructure_tender",
+      "power_energy"
+    ],
+    "crowd_size_band": "2k-10k",
+    "crowd_size_point_estimate": 5000,
+    "infrastructure_scale_0_10": 8.0,
+    "geocode_precision": "state",
+    "event_id": 13
+  },
+  {
+    "event_name": "Odisha Announces Rabi Paddy Procurement Schedule; Registration from March 10 with High-Tech Monitoring",
+    "event_date": "2027-03-10",
+    "location_text": "Odisha, India",
+    "location_lat_long": {
+      "lat": 20.9517,
+      "lon": 85.0985
+    },
+    "event_type": "infrastructure",
+    "source": "government_portals",
+    "estimated_scale": 30.28,
+    "estimated_duration_hours": 8.0,
+    "category": "Agriculture / farmers",
+    "metadata": {
+      "source_channel": "procurement_news_index",
+      "source_url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQNXNjcmdZbkV0MHFXSjdhc0JsWWtJTkFVMU1uaXBvSG9ydzQwZEo1UzBBQUR3OEY5Ti1QeEt2eWdxaVM0MUFNVnA3WkJnaHVlQUx2V0lkSC1LVTY4dlZzdzluMUpVMnhwTlEyRmJTdzhOYTBqZG80WlI2ekNRU2w4bDR4cTh1N0t2aE02OFpodDdYLUpNM1A2SGVyLUJqalB6NFhoNXk0cXhQa3hnVnU2eUxiYTd4MGJ5R3lKRjJWY2tscFg0bmhPTWhWbVhhQWFmODYwdnVEOFhLTUhFRDhxal9fQzRPV2VlSUVId1I2dTdhMG5zRkowZFBBMnN1Q2xXd0VqNG8xVDEyWjBKNjlPOU5XdnBlT2xDUGxCRUp3RE5OUHdMcnlyTkdfSWQ?oc=5",
+      "retrieval_strategy": "google_news_rss_tender_query",
+      "date_is_publication_proxy": false,
+      "event_date_source": "extracted_from_text",
+      "event_period_start": null,
+      "event_period_end": null,
+      "event_period_text": null,
+      "source_publication_date": "2026-03-07",
+      "event_name_source": "rss",
+      "location_text_source": "rss_text",
+      "all_detected_sources": [
+        "government_portals"
+      ],
+      "source_diversity_score": 1,
+      "relevance_score": 8,
+      "enrichment": {
+        "geocode_precision": "state",
+        "category_primary": "Agriculture / farmers",
+        "subcategories": [
+          "agriculture_farmer",
+          "social_gathering"
+        ],
+        "source_agent": "enrichment_agent",
+        "nlp_crowd_extracted": null,
+        "nlp_duration_days_extracted": null,
+        "nlp_project_budget_crore": null,
+        "nlp_diesel_signal": {
+          "strength": 0,
+          "signals": [],
+          "dg_sets_mentioned": false
+        },
+        "nlp_organizer": null,
+        "crowd_size_band": "2k-10k",
+        "crowd_size_point_estimate": 5000,
+        "infrastructure_scale_0_10": 5.0,
+        "estimated_duration_hours": 8.0,
+        "composite_scale_0_100": 30.28
+      }
+    },
+    "subcategories": [
+      "agriculture_farmer",
+      "social_gathering"
+    ],
+    "crowd_size_band": "2k-10k",
+    "crowd_size_point_estimate": 5000,
+    "infrastructure_scale_0_10": 5.0,
+    "geocode_precision": "state",
+    "event_id": 14
+  },
+  {
+    "event_name": "Big firms bid for Bengaluru tunnel road project; groundwork likely by February 2026",
+    "event_date": "2027-02-20",
+    "location_text": "Bengaluru, India",
+    "location_lat_long": {
+      "lat": 12.9716,
+      "lon": 77.5946
+    },
+    "event_type": "infrastructure",
+    "source": "government_portals",
+    "estimated_scale": 39.18,
+    "estimated_duration_hours": 8.0,
+    "category": "Infrastructure",
+    "metadata": {
+      "source_channel": "procurement_news_index",
+      "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZWVsVnh5TklKNkZ0emVuV25USmxPTkJCS3VYRUkwWHVpeFNFV2NsNUFNeGFMYnViRzFuem5Rd0R5aktjLTFueTd4dnFKaUdfNWVLSXJjZEZaN3E2ZU5pZjd6OVZES1k2azFrMzZHbHFLcEJWbHU3clgxRllCOWFmZlFiTnBtZnhreGxFeUhocHl3b0JGTDh1ckxWbHhRREVXWXBneHhlZEIxMFJJUzdDdktxTXM3VWI5TmhhdW1YbWVPS1VhUEx5bDlOY0pwdWJTTmFJal84SmlFWmh50gHqAUFVX3lxTE04Y0JjQ0xKZEdtVjhSXzlfUXZZZGhFYmRhdldsY2RRMElhc09pT2F3VnRxc3dzUlE0MjdNTWpIMlJ0dGJpM05qVGlTcUY1bUs4YzdmY1A0Z3dqb2lPLTU2X2syRGcyMVgyeGc4cUd0cmlSTERWcFNObVBRY3lXS3Ziamdxc1hydnNMRTNsaF9ZeHV2N2lOWDRhWWxIZTBnekkzTFBueTVXQVV5WlZjQTZOTzFjeW5WMmpLZjZaaGVkT2ItOTFoOElKVDYzWW94eHVMSENWc2JuU2l0aGxMR1JzUWIyS0VyVjE3Zw?oc=5",
+      "retrieval_strategy": "google_news_rss_tender_query",
+      "date_is_publication_proxy": false,
+      "event_date_source": "extracted_from_text",
+      "event_period_start": null,
+      "event_period_end": null,
+      "event_period_text": null,
+      "source_publication_date": "2025-11-12",
+      "event_name_source": "rss",
+      "location_text_source": "rss_text",
+      "all_detected_sources": [
+        "government_portals"
+      ],
+      "source_diversity_score": 1,
+      "relevance_score": 7,
+      "enrichment": {
+        "geocode_precision": "city",
+        "category_primary": "Infrastructure",
+        "subcategories": [
+          "type_infrastructure"
+        ],
+        "source_agent": "enrichment_agent",
+        "nlp_crowd_extracted": null,
+        "nlp_duration_days_extracted": null,
+        "nlp_project_budget_crore": null,
+        "nlp_diesel_signal": {
+          "strength": 0,
+          "signals": [],
+          "dg_sets_mentioned": false
+        },
+        "nlp_organizer": null,
+        "crowd_size_band": "500-2k",
+        "crowd_size_point_estimate": 1000,
+        "infrastructure_scale_0_10": 8.0,
+        "estimated_duration_hours": 8.0,
+        "composite_scale_0_100": 39.18
+      }
+    },
+    "subcategories": [
+      "type_infrastructure"
+    ],
+    "crowd_size_band": "500-2k",
+    "crowd_size_point_estimate": 1000,
+    "infrastructure_scale_0_10": 8.0,
+    "geocode_precision": "city",
+    "event_id": 15
+  }
+]

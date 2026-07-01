@@ -1,0 +1,527 @@
+[
+  {
+    "event_name": "Tamil Nadu election 2026: Surrendering State’s rights to Centre is akin to slavery, says Chief Minister Stalin",
+    "event_date": "2026-04-23",
+    "location_text": "Tamil Nadu, India",
+    "estimated_diesel_demand_score": 6.88,
+    "confidence_score": 86.0,
+    "priority_level": "B (Warm)",
+    "reason_for_priority": "LeadScore=72.1 (Fit=69.5, Opportunity=76.0)",
+    "suggested_action": "Pipeline: schedule qualification call; prepare tiered quote for fuel supply / rental DG options.",
+    "event_id": 4,
+    "lead_score": 72.11,
+    "tier": "B",
+    "rank": 1,
+    "estimated_diesel_liters_per_day": 158112,
+    "location_lat_long": {
+      "lat": 11.1271,
+      "lon": 78.6569
+    },
+    "metadata": {
+      "fit_breakdown": {
+        "event_demand_component": 27.52,
+        "zone_priority_component": 25,
+        "strategic_category_component": 14.0,
+        "cluster_bonus": 3.0
+      },
+      "opportunity_breakdown": {
+        "time_proximity_points": 35.0,
+        "confidence_points": 15.0,
+        "market_access_points": 14.0,
+        "recurrence_points": 12.0,
+        "days_to_event": 10
+      },
+      "matched_zone": "Tamil Nadu, India"
+    }
+  },
+  {
+    "event_name": "Offshore wind tender for Tamil Nadu likely by February 2026: MNRE",
+    "event_date": "2027-02-20",
+    "location_text": "Tamil Nadu, India",
+    "estimated_diesel_demand_score": 7.58,
+    "confidence_score": 82.0,
+    "priority_level": "B (Warm)",
+    "reason_for_priority": "LeadScore=68.8 (Fit=79.3, Opportunity=53.0)",
+    "suggested_action": "Pipeline: schedule qualification call; prepare tiered quote for fuel supply / rental DG options.",
+    "event_id": 13,
+    "lead_score": 68.79,
+    "tier": "B",
+    "rank": 2,
+    "estimated_diesel_liters_per_day": 160458,
+    "location_lat_long": {
+      "lat": 11.1271,
+      "lon": 78.6569
+    },
+    "metadata": {
+      "fit_breakdown": {
+        "event_demand_component": 30.32,
+        "zone_priority_component": 28,
+        "strategic_category_component": 18.0,
+        "cluster_bonus": 3.0
+      },
+      "opportunity_breakdown": {
+        "time_proximity_points": 8.0,
+        "confidence_points": 15.0,
+        "market_access_points": 16.0,
+        "recurrence_points": 14.0,
+        "days_to_event": 313
+      },
+      "matched_zone": "Tamil Nadu, India"
+    }
+  },
+  {
+    "event_name": "Kerala To Hold First Kumbh Mela: Mega Religious Gathering In Malappuram From January 18",
+    "event_date": "2027-01-18",
+    "location_text": "Malappuram, India",
+    "estimated_diesel_demand_score": 8.06,
+    "confidence_score": 85.0,
+    "priority_level": "B (Warm)",
+    "reason_for_priority": "LeadScore=68.1 (Fit=78.2, Opportunity=53.0)",
+    "suggested_action": "Pipeline: schedule qualification call; prepare tiered quote for fuel supply / rental DG options.",
+    "event_id": 5,
+    "lead_score": 68.14,
+    "tier": "B",
+    "rank": 3,
+    "estimated_diesel_liters_per_day": 56598,
+    "location_lat_long": {
+      "lat": 11.051,
+      "lon": 76.0711
+    },
+    "metadata": {
+      "fit_breakdown": {
+        "event_demand_component": 32.24,
+        "zone_priority_component": 30,
+        "strategic_category_component": 16.0,
+        "cluster_bonus": 0.0
+      },
+      "opportunity_breakdown": {
+        "time_proximity_points": 8.0,
+        "confidence_points": 15.0,
+        "market_access_points": 16.0,
+        "recurrence_points": 14.0,
+        "days_to_event": 280
+      },
+      "matched_zone": "Malappuram, India"
+    }
+  },
+  {
+    "event_name": "Tamil Nadu Elections 2026: AMMK to attend PM Modi-led NDA rally on Jan 23",
+    "event_date": "2027-01-23",
+    "location_text": "Tamil Nadu, India",
+    "estimated_diesel_demand_score": 6.88,
+    "confidence_score": 82.0,
+    "priority_level": "B (Warm)",
+    "reason_for_priority": "LeadScore=61.3 (Fit=69.5, Opportunity=49.0)",
+    "suggested_action": "Pipeline: schedule qualification call; prepare tiered quote for fuel supply / rental DG options.",
+    "event_id": 10,
+    "lead_score": 61.31,
+    "tier": "B",
+    "rank": 4,
+    "estimated_diesel_liters_per_day": 158112,
+    "location_lat_long": {
+      "lat": 11.1271,
+      "lon": 78.6569
+    },
+    "metadata": {
+      "fit_breakdown": {
+        "event_demand_component": 27.52,
+        "zone_priority_component": 25,
+        "strategic_category_component": 14.0,
+        "cluster_bonus": 3.0
+      },
+      "opportunity_breakdown": {
+        "time_proximity_points": 8.0,
+        "confidence_points": 15.0,
+        "market_access_points": 14.0,
+        "recurrence_points": 12.0,
+        "days_to_event": 285
+      },
+      "matched_zone": "Tamil Nadu, India"
+    }
+  },
+  {
+    "event_name": "India's growth may slow to 6.6% in FY27 due to West Asia war: World Bank",
+    "event_date": "2027-02-28",
+    "location_text": "New Delhi, India",
+    "estimated_diesel_demand_score": 6.79,
+    "confidence_score": 84.0,
+    "priority_level": "C (Watch)",
+    "reason_for_priority": "LeadScore=59.5 (Fit=69.2, Opportunity=45.0)",
+    "suggested_action": "Monitor: set calendar reminder; re-score when date moves inside 90 days.",
+    "event_id": 2,
+    "lead_score": 59.5,
+    "tier": "C",
+    "rank": 5,
+    "estimated_diesel_liters_per_day": 39305,
+    "location_lat_long": {
+      "lat": 28.6139,
+      "lon": 77.209
+    },
+    "metadata": {
+      "fit_breakdown": {
+        "event_demand_component": 27.16,
+        "zone_priority_component": 21,
+        "strategic_category_component": 18.0,
+        "cluster_bonus": 3.0
+      },
+      "opportunity_breakdown": {
+        "time_proximity_points": 8.0,
+        "confidence_points": 15.0,
+        "market_access_points": 14.0,
+        "recurrence_points": 8.0,
+        "days_to_event": 321
+      },
+      "matched_zone": "New Delhi, India"
+    }
+  },
+  {
+    "event_name": "BJP chief summons ex-MP Sanjeev Balyan over ‘silence’ during Bhagwant Mann’s jibe at PM Modi at UP event",
+    "event_date": "2026-05-20",
+    "location_text": "Uttar Pradesh, India",
+    "estimated_diesel_demand_score": 6.12,
+    "confidence_score": 85.0,
+    "priority_level": "C (Watch)",
+    "reason_for_priority": "LeadScore=58.5 (Fit=49.5, Opportunity=72.0)",
+    "suggested_action": "Monitor: set calendar reminder; re-score when date moves inside 90 days.",
+    "event_id": 3,
+    "lead_score": 58.49,
+    "tier": "C",
+    "rank": 6,
+    "estimated_diesel_liters_per_day": 37647,
+    "location_lat_long": {
+      "lat": 26.8467,
+      "lon": 80.9462
+    },
+    "metadata": {
+      "fit_breakdown": {
+        "event_demand_component": 24.48,
+        "zone_priority_component": 10,
+        "strategic_category_component": 15.0,
+        "cluster_bonus": 0.0
+      },
+      "opportunity_breakdown": {
+        "time_proximity_points": 25.0,
+        "confidence_points": 15.0,
+        "market_access_points": 18.0,
+        "recurrence_points": 14.0,
+        "days_to_event": 37
+      },
+      "matched_zone": "Uttar Pradesh, India"
+    }
+  },
+  {
+    "event_name": "India inflation likely rose to 3.4% in March 2026: Mint poll",
+    "event_date": "2027-03-20",
+    "location_text": "New Delhi, India",
+    "estimated_diesel_demand_score": 7.31,
+    "confidence_score": 84.0,
+    "priority_level": "C (Watch)",
+    "reason_for_priority": "LeadScore=58.1 (Fit=64.2, Opportunity=49.0)",
+    "suggested_action": "Monitor: set calendar reminder; re-score when date moves inside 90 days.",
+    "event_id": 1,
+    "lead_score": 58.14,
+    "tier": "C",
+    "rank": 7,
+    "estimated_diesel_liters_per_day": 162369,
+    "location_lat_long": {
+      "lat": 28.6139,
+      "lon": 77.209
+    },
+    "metadata": {
+      "fit_breakdown": {
+        "event_demand_component": 29.24,
+        "zone_priority_component": 18,
+        "strategic_category_component": 14.0,
+        "cluster_bonus": 3.0
+      },
+      "opportunity_breakdown": {
+        "time_proximity_points": 8.0,
+        "confidence_points": 15.0,
+        "market_access_points": 14.0,
+        "recurrence_points": 12.0,
+        "days_to_event": 341
+      },
+      "matched_zone": "New Delhi, India"
+    }
+  },
+  {
+    "event_name": "Construction for Delhi-Gurugram-Alwar Namo Bharat RRTS Corridor likely to begin in August 2026",
+    "event_date": "2026-08-20",
+    "location_text": "Gurugram, India",
+    "estimated_diesel_demand_score": 6.79,
+    "confidence_score": 88.0,
+    "priority_level": "C (Watch)",
+    "reason_for_priority": "LeadScore=58.1 (Fit=58.2, Opportunity=58.0)",
+    "suggested_action": "Monitor: set calendar reminder; re-score when date moves inside 90 days.",
+    "event_id": 12,
+    "lead_score": 58.1,
+    "tier": "C",
+    "rank": 8,
+    "estimated_diesel_liters_per_day": 152854,
+    "location_lat_long": {
+      "lat": 28.4595,
+      "lon": 77.0266
+    },
+    "metadata": {
+      "fit_breakdown": {
+        "event_demand_component": 27.16,
+        "zone_priority_component": 13,
+        "strategic_category_component": 18.0,
+        "cluster_bonus": 0.0
+      },
+      "opportunity_breakdown": {
+        "time_proximity_points": 15.0,
+        "confidence_points": 15.0,
+        "market_access_points": 14.0,
+        "recurrence_points": 14.0,
+        "days_to_event": 129
+      },
+      "matched_zone": "Gurugram, India"
+    }
+  },
+  {
+    "event_name": "Odisha Announces Rabi Paddy Procurement Schedule; Registration from March 10 with High-Tech Monitoring",
+    "event_date": "2027-03-10",
+    "location_text": "Odisha, India",
+    "estimated_diesel_demand_score": 6.88,
+    "confidence_score": 82.0,
+    "priority_level": "C (Watch)",
+    "reason_for_priority": "LeadScore=57.1 (Fit=58.5, Opportunity=55.0)",
+    "suggested_action": "Monitor: set calendar reminder; re-score when date moves inside 90 days.",
+    "event_id": 14,
+    "lead_score": 57.11,
+    "tier": "C",
+    "rank": 9,
+    "estimated_diesel_liters_per_day": 39528,
+    "location_lat_long": {
+      "lat": 20.9517,
+      "lon": 85.0985
+    },
+    "metadata": {
+      "fit_breakdown": {
+        "event_demand_component": 27.52,
+        "zone_priority_component": 13,
+        "strategic_category_component": 18.0,
+        "cluster_bonus": 0.0
+      },
+      "opportunity_breakdown": {
+        "time_proximity_points": 8.0,
+        "confidence_points": 15.0,
+        "market_access_points": 18.0,
+        "recurrence_points": 14.0,
+        "days_to_event": 331
+      },
+      "matched_zone": "Odisha, India"
+    }
+  },
+  {
+    "event_name": "Congress to hold rally at Ramlila Maidan in Delhi on December 14 over ‘vote chori’",
+    "event_date": "2026-12-14",
+    "location_text": "Delhi, India",
+    "estimated_diesel_demand_score": 6.56,
+    "confidence_score": 85.0,
+    "priority_level": "C (Watch)",
+    "reason_for_priority": "LeadScore=54.5 (Fit=58.2, Opportunity=49.0)",
+    "suggested_action": "Monitor: set calendar reminder; re-score when date moves inside 90 days.",
+    "event_id": 11,
+    "lead_score": 54.54,
+    "tier": "C",
+    "rank": 10,
+    "estimated_diesel_liters_per_day": 154944,
+    "location_lat_long": {
+      "lat": 28.6139,
+      "lon": 77.209
+    },
+    "metadata": {
+      "fit_breakdown": {
+        "event_demand_component": 26.24,
+        "zone_priority_component": 18,
+        "strategic_category_component": 14.0,
+        "cluster_bonus": 0.0
+      },
+      "opportunity_breakdown": {
+        "time_proximity_points": 8.0,
+        "confidence_points": 15.0,
+        "market_access_points": 14.0,
+        "recurrence_points": 12.0,
+        "days_to_event": 245
+      },
+      "matched_zone": null
+    }
+  },
+  {
+    "event_name": "Big firms bid for Bengaluru tunnel road project; groundwork likely by February 2026",
+    "event_date": "2027-02-20",
+    "location_text": "Bengaluru, India",
+    "estimated_diesel_demand_score": 6.79,
+    "confidence_score": 85.0,
+    "priority_level": "C (Watch)",
+    "reason_for_priority": "LeadScore=52.9 (Fit=58.2, Opportunity=45.0)",
+    "suggested_action": "Monitor: set calendar reminder; re-score when date moves inside 90 days.",
+    "event_id": 15,
+    "lead_score": 52.9,
+    "tier": "C",
+    "rank": 11,
+    "estimated_diesel_liters_per_day": 39305,
+    "location_lat_long": {
+      "lat": 12.9716,
+      "lon": 77.5946
+    },
+    "metadata": {
+      "fit_breakdown": {
+        "event_demand_component": 27.16,
+        "zone_priority_component": 13,
+        "strategic_category_component": 18.0,
+        "cluster_bonus": 0.0
+      },
+      "opportunity_breakdown": {
+        "time_proximity_points": 8.0,
+        "confidence_points": 15.0,
+        "market_access_points": 14.0,
+        "recurrence_points": 8.0,
+        "days_to_event": 313
+      },
+      "matched_zone": "Bengaluru, India"
+    }
+  },
+  {
+    "event_name": "Ultimate Guide to Events in Bhopal March 2026: Holi Parties, Conferences, Festivals, TEDx Talks, and More",
+    "event_date": "2027-03-20",
+    "location_text": "Bhopal, India",
+    "estimated_diesel_demand_score": 6.44,
+    "confidence_score": 85.0,
+    "priority_level": "C (Watch)",
+    "reason_for_priority": "LeadScore=52.3 (Fit=51.8, Opportunity=53.0)",
+    "suggested_action": "Monitor: set calendar reminder; re-score when date moves inside 90 days.",
+    "event_id": 9,
+    "lead_score": 52.26,
+    "tier": "C",
+    "rank": 12,
+    "estimated_diesel_liters_per_day": 51252,
+    "location_lat_long": {
+      "lat": 23.2599,
+      "lon": 77.4126
+    },
+    "metadata": {
+      "fit_breakdown": {
+        "event_demand_component": 25.76,
+        "zone_priority_component": 10,
+        "strategic_category_component": 16.0,
+        "cluster_bonus": 0.0
+      },
+      "opportunity_breakdown": {
+        "time_proximity_points": 8.0,
+        "confidence_points": 15.0,
+        "market_access_points": 16.0,
+        "recurrence_points": 14.0,
+        "days_to_event": 341
+      },
+      "matched_zone": "Bhopal, India"
+    }
+  },
+  {
+    "event_name": "Bharat Food & Pack Expo",
+    "event_date": "2026-07-20",
+    "location_text": "Jaipur, India",
+    "estimated_diesel_demand_score": 6.36,
+    "confidence_score": 88.0,
+    "priority_level": "C (Watch)",
+    "reason_for_priority": "LeadScore=50.7 (Fit=48.4, Opportunity=54.0)",
+    "suggested_action": "Monitor: set calendar reminder; re-score when date moves inside 90 days.",
+    "event_id": 7,
+    "lead_score": 50.66,
+    "tier": "C",
+    "rank": 13,
+    "estimated_diesel_liters_per_day": 33992,
+    "location_lat_long": {
+      "lat": 26.9124,
+      "lon": 75.7873
+    },
+    "metadata": {
+      "fit_breakdown": {
+        "event_demand_component": 25.44,
+        "zone_priority_component": 10,
+        "strategic_category_component": 13.0,
+        "cluster_bonus": 0.0
+      },
+      "opportunity_breakdown": {
+        "time_proximity_points": 15.0,
+        "confidence_points": 15.0,
+        "market_access_points": 16.0,
+        "recurrence_points": 8.0,
+        "days_to_event": 98
+      },
+      "matched_zone": "Jaipur, India"
+    }
+  },
+  {
+    "event_name": "Key events in Kerala today: Industrial expo, Zakir Hussain painting exhibition mark Jan 18",
+    "event_date": "2027-01-18",
+    "location_text": "Kerala, India",
+    "estimated_diesel_demand_score": 6.49,
+    "confidence_score": 82.0,
+    "priority_level": "C (Watch)",
+    "reason_for_priority": "LeadScore=48.2 (Fit=49.0, Opportunity=47.0)",
+    "suggested_action": "Monitor: set calendar reminder; re-score when date moves inside 90 days.",
+    "event_id": 6,
+    "lead_score": 48.18,
+    "tier": "C",
+    "rank": 14,
+    "estimated_diesel_liters_per_day": 34278,
+    "location_lat_long": {
+      "lat": 10.8505,
+      "lon": 76.2711
+    },
+    "metadata": {
+      "fit_breakdown": {
+        "event_demand_component": 25.96,
+        "zone_priority_component": 10,
+        "strategic_category_component": 13.0,
+        "cluster_bonus": 0.0
+      },
+      "opportunity_breakdown": {
+        "time_proximity_points": 8.0,
+        "confidence_points": 15.0,
+        "market_access_points": 16.0,
+        "recurrence_points": 8.0,
+        "days_to_event": 280
+      },
+      "matched_zone": "Kerala, India"
+    }
+  },
+  {
+    "event_name": "PM roadshow in Patna on Nov 2",
+    "event_date": "2026-11-02",
+    "location_text": "Patna, India",
+    "estimated_diesel_demand_score": 5.22,
+    "confidence_score": 85.0,
+    "priority_level": "C (Watch)",
+    "reason_for_priority": "LeadScore=47.3 (Fit=44.9, Opportunity=51.0)",
+    "suggested_action": "Monitor: set calendar reminder; re-score when date moves inside 90 days.",
+    "event_id": 8,
+    "lead_score": 47.33,
+    "tier": "C",
+    "rank": 15,
+    "estimated_diesel_liters_per_day": 141678,
+    "location_lat_long": {
+      "lat": 25.5941,
+      "lon": 85.1376
+    },
+    "metadata": {
+      "fit_breakdown": {
+        "event_demand_component": 20.88,
+        "zone_priority_component": 10,
+        "strategic_category_component": 14.0,
+        "cluster_bonus": 0.0
+      },
+      "opportunity_breakdown": {
+        "time_proximity_points": 8.0,
+        "confidence_points": 15.0,
+        "market_access_points": 16.0,
+        "recurrence_points": 12.0,
+        "days_to_event": 203
+      },
+      "matched_zone": "Patna, India"
+    }
+  }
+]

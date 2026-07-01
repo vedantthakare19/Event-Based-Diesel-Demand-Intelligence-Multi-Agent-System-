@@ -1,0 +1,16 @@
+[
+  {
+    "event_name": "State Infrastructure Expo",
+    "event_date": "2026-04-07",
+    "location_text": "Lucknow, Uttar Pradesh",
+    "event_type": "infrastructure",
+    "source": "synthetic_seed"
+  },
+  {
+    "event_name": "Regional Political Rally",
+    "event_date": "2026-04-04",
+    "location_text": "Patna, Bihar",
+    "event_type": "political",
+    "source": "synthetic_seed"
+  }
+]

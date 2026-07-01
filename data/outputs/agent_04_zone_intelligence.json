@@ -1,0 +1,79 @@
+[
+  {
+    "zone_name": "Tamil Nadu, India",
+    "event_count": 3,
+    "total_demand_score": 21.34,
+    "priority": "HIGH",
+    "key_insight": "3 events; total diesel demand 21.3 pts, avg 7.1/10, avg conf 83%. Dominant category: political. Top opportunity: Offshore wind tender for Tamil Nadu likely by February 2026:… (score 7.6)."
+  },
+  {
+    "zone_name": "New Delhi, India",
+    "event_count": 3,
+    "total_demand_score": 20.66,
+    "priority": "MEDIUM",
+    "key_insight": "3 events; total diesel demand 20.7 pts, avg 6.9/10, avg conf 84%. Dominant category: disaster_response. Top opportunity: India inflation likely rose to 3.4% in March 2026: Mint poll (score 7.3)."
+  },
+  {
+    "zone_name": "Malappuram, India",
+    "event_count": 1,
+    "total_demand_score": 8.06,
+    "priority": "HIGH",
+    "key_insight": "Single event: Kerala To Hold First Kumbh Mela: Mega Religious Gathering In…. Diesel=8.1/10, Conf=85%."
+  },
+  {
+    "zone_name": "Odisha, India",
+    "event_count": 1,
+    "total_demand_score": 6.88,
+    "priority": "LOW",
+    "key_insight": "Single event: Odisha Announces Rabi Paddy Procurement Schedule; Registrati…. Diesel=6.9/10, Conf=82%."
+  },
+  {
+    "zone_name": "Gurugram, India",
+    "event_count": 1,
+    "total_demand_score": 6.79,
+    "priority": "LOW",
+    "key_insight": "Single event: Construction for Delhi-Gurugram-Alwar Namo Bharat RRTS Corri…. Diesel=6.8/10, Conf=88%."
+  },
+  {
+    "zone_name": "Bengaluru, India",
+    "event_count": 1,
+    "total_demand_score": 6.79,
+    "priority": "LOW",
+    "key_insight": "Single event: Big firms bid for Bengaluru tunnel road project; groundwork …. Diesel=6.8/10, Conf=85%."
+  },
+  {
+    "zone_name": "Kerala, India",
+    "event_count": 1,
+    "total_demand_score": 6.49,
+    "priority": "LOW",
+    "key_insight": "Single event: Key events in Kerala today: Industrial expo, Zakir Hussain p…. Diesel=6.5/10, Conf=82%."
+  },
+  {
+    "zone_name": "Bhopal, India",
+    "event_count": 1,
+    "total_demand_score": 6.44,
+    "priority": "LOW",
+    "key_insight": "Single event: Ultimate Guide to Events in Bhopal March 2026: Holi Parties,…. Diesel=6.4/10, Conf=85%."
+  },
+  {
+    "zone_name": "Jaipur, India",
+    "event_count": 1,
+    "total_demand_score": 6.36,
+    "priority": "LOW",
+    "key_insight": "Single event: Bharat Food & Pack Expo. Diesel=6.4/10, Conf=88%."
+  },
+  {
+    "zone_name": "Uttar Pradesh, India",
+    "event_count": 1,
+    "total_demand_score": 6.12,
+    "priority": "LOW",
+    "key_insight": "Single event: BJP chief summons ex-MP Sanjeev Balyan over ‘silence’ during…. Diesel=6.1/10, Conf=85%."
+  },
+  {
+    "zone_name": "Patna, India",
+    "event_count": 1,
+    "total_demand_score": 5.22,
+    "priority": "LOW",
+    "key_insight": "Single event: PM roadshow in Patna on Nov 2. Diesel=5.2/10, Conf=85%."
+  }
+]
