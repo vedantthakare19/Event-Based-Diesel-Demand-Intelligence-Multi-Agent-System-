@@ -1,95 +1,130 @@
 [
   {
-    "event_name": "Tamil Nadu election 2026: Surrendering State’s rights to Centre is akin to slavery, says Chief Minister Stalin",
-    "event_date": "2026-04-23",
-    "location_text": "Tamil Nadu, India",
-    "estimated_diesel_demand_score": 6.88,
-    "confidence_score": 86.0,
+    "event_name": "Krishi Mela on Oct 15-18 in Bengaluru",
+    "event_date": "2026-10-15",
+    "location_text": "Bengaluru, India",
+    "estimated_diesel_demand_score": 8.54,
+    "confidence_score": 88.0,
     "priority_level": "B (Warm)",
-    "reason_for_priority": "LeadScore=72.1 (Fit=69.5, Opportunity=76.0)",
+    "reason_for_priority": "LeadScore=72.1 (Fit=78.2, Opportunity=63.0)",
     "suggested_action": "Pipeline: schedule qualification call; prepare tiered quote for fuel supply / rental DG options.",
-    "event_id": 4,
-    "lead_score": 72.11,
+    "event_id": 16,
+    "lead_score": 72.1,
     "tier": "B",
     "rank": 1,
-    "estimated_diesel_liters_per_day": 158112,
+    "estimated_diesel_liters_per_day": 43636,
     "location_lat_long": {
-      "lat": 11.1271,
-      "lon": 78.6569
+      "lat": 12.9716,
+      "lon": 77.5946
     },
     "metadata": {
       "fit_breakdown": {
-        "event_demand_component": 27.52,
+        "event_demand_component": 34.16,
         "zone_priority_component": 25,
-        "strategic_category_component": 14.0,
+        "strategic_category_component": 16.0,
         "cluster_bonus": 3.0
       },
       "opportunity_breakdown": {
-        "time_proximity_points": 35.0,
-        "confidence_points": 15.0,
+        "time_proximity_points": 15.0,
+        "confidence_points": 20.0,
         "market_access_points": 14.0,
-        "recurrence_points": 12.0,
-        "days_to_event": 10
+        "recurrence_points": 14.0,
+        "days_to_event": 106
       },
-      "matched_zone": "Tamil Nadu, India"
+      "matched_zone": "Bengaluru, India"
     }
   },
   {
-    "event_name": "Offshore wind tender for Tamil Nadu likely by February 2026: MNRE",
-    "event_date": "2027-02-20",
-    "location_text": "Tamil Nadu, India",
-    "estimated_diesel_demand_score": 7.58,
-    "confidence_score": 82.0,
+    "event_name": "Bengaluru suburban rail deadline extended from October 2026 to March 2030",
+    "event_date": "2026-10-20",
+    "location_text": "Bengaluru, India",
+    "estimated_diesel_demand_score": 7.26,
+    "confidence_score": 88.0,
     "priority_level": "B (Warm)",
-    "reason_for_priority": "LeadScore=68.8 (Fit=79.3, Opportunity=53.0)",
+    "reason_for_priority": "LeadScore=72.0 (Fit=78.0, Opportunity=63.0)",
     "suggested_action": "Pipeline: schedule qualification call; prepare tiered quote for fuel supply / rental DG options.",
-    "event_id": 13,
-    "lead_score": 68.79,
+    "event_id": 3,
+    "lead_score": 72.02,
     "tier": "B",
     "rank": 2,
-    "estimated_diesel_liters_per_day": 160458,
+    "estimated_diesel_liters_per_day": 157378,
     "location_lat_long": {
-      "lat": 11.1271,
-      "lon": 78.6569
+      "lat": 12.9716,
+      "lon": 77.5946
     },
     "metadata": {
       "fit_breakdown": {
-        "event_demand_component": 30.32,
+        "event_demand_component": 29.04,
         "zone_priority_component": 28,
         "strategic_category_component": 18.0,
         "cluster_bonus": 3.0
+      },
+      "opportunity_breakdown": {
+        "time_proximity_points": 15.0,
+        "confidence_points": 20.0,
+        "market_access_points": 14.0,
+        "recurrence_points": 14.0,
+        "days_to_event": 111
+      },
+      "matched_zone": "Bengaluru, India"
+    }
+  },
+  {
+    "event_name": "Mega AMNS steel plant construction in Andhra Pradesh to begin on 23 March",
+    "event_date": "2027-03-23",
+    "location_text": "Andhra Pradesh, India",
+    "estimated_diesel_demand_score": 8.89,
+    "confidence_score": 82.0,
+    "priority_level": "B (Warm)",
+    "reason_for_priority": "LeadScore=71.3 (Fit=83.6, Opportunity=53.0)",
+    "suggested_action": "Pipeline: schedule qualification call; prepare tiered quote for fuel supply / rental DG options.",
+    "event_id": 18,
+    "lead_score": 71.34,
+    "tier": "B",
+    "rank": 3,
+    "estimated_diesel_liters_per_day": 173066,
+    "location_lat_long": {
+      "lat": 15.9129,
+      "lon": 79.74
+    },
+    "metadata": {
+      "fit_breakdown": {
+        "event_demand_component": 35.56,
+        "zone_priority_component": 30,
+        "strategic_category_component": 18.0,
+        "cluster_bonus": 0.0
       },
       "opportunity_breakdown": {
         "time_proximity_points": 8.0,
         "confidence_points": 15.0,
         "market_access_points": 16.0,
         "recurrence_points": 14.0,
-        "days_to_event": 313
+        "days_to_event": 265
       },
-      "matched_zone": "Tamil Nadu, India"
+      "matched_zone": "Andhra Pradesh, India"
     }
   },
   {
-    "event_name": "Kerala To Hold First Kumbh Mela: Mega Religious Gathering In Malappuram From January 18",
-    "event_date": "2027-01-18",
-    "location_text": "Malappuram, India",
-    "estimated_diesel_demand_score": 8.06,
-    "confidence_score": 85.0,
+    "event_name": "Mega agriculture festival in Madhya Pradesh’s Raisen from April 11-13: Shivraj Singh Chouhan",
+    "event_date": "2027-04-11",
+    "location_text": "Madhya Pradesh, India",
+    "estimated_diesel_demand_score": 8.62,
+    "confidence_score": 82.0,
     "priority_level": "B (Warm)",
-    "reason_for_priority": "LeadScore=68.1 (Fit=78.2, Opportunity=53.0)",
+    "reason_for_priority": "LeadScore=70.3 (Fit=80.5, Opportunity=55.0)",
     "suggested_action": "Pipeline: schedule qualification call; prepare tiered quote for fuel supply / rental DG options.",
-    "event_id": 5,
-    "lead_score": 68.14,
+    "event_id": 23,
+    "lead_score": 70.29,
     "tier": "B",
-    "rank": 3,
-    "estimated_diesel_liters_per_day": 56598,
+    "rank": 4,
+    "estimated_diesel_liters_per_day": 43834,
     "location_lat_long": {
-      "lat": 11.051,
-      "lon": 76.0711
+      "lat": 22.9734,
+      "lon": 78.6569
     },
     "metadata": {
       "fit_breakdown": {
-        "event_demand_component": 32.24,
+        "event_demand_component": 34.48,
         "zone_priority_component": 30,
         "strategic_category_component": 16.0,
         "cluster_bonus": 0.0
@@ -97,326 +132,501 @@
       "opportunity_breakdown": {
         "time_proximity_points": 8.0,
         "confidence_points": 15.0,
-        "market_access_points": 16.0,
+        "market_access_points": 18.0,
         "recurrence_points": 14.0,
-        "days_to_event": 280
+        "days_to_event": 284
       },
-      "matched_zone": "Malappuram, India"
+      "matched_zone": "Madhya Pradesh, India"
     }
   },
   {
-    "event_name": "Tamil Nadu Elections 2026: AMMK to attend PM Modi-led NDA rally on Jan 23",
-    "event_date": "2027-01-23",
-    "location_text": "Tamil Nadu, India",
-    "estimated_diesel_demand_score": 6.88,
-    "confidence_score": 82.0,
+    "event_name": "National Conference on Agriculture for Kharif Campaign 2026 to be held at NASC Complex, New Delhi on 28th –29th May 2026",
+    "event_date": "2027-05-20",
+    "location_text": "New Delhi, India",
+    "estimated_diesel_demand_score": 7.0,
+    "confidence_score": 85.0,
     "priority_level": "B (Warm)",
-    "reason_for_priority": "LeadScore=61.3 (Fit=69.5, Opportunity=49.0)",
+    "reason_for_priority": "LeadScore=67.2 (Fit=78.0, Opportunity=51.0)",
     "suggested_action": "Pipeline: schedule qualification call; prepare tiered quote for fuel supply / rental DG options.",
-    "event_id": 10,
-    "lead_score": 61.31,
-    "tier": "B",
-    "rank": 4,
-    "estimated_diesel_liters_per_day": 158112,
-    "location_lat_long": {
-      "lat": 11.1271,
-      "lon": 78.6569
-    },
-    "metadata": {
-      "fit_breakdown": {
-        "event_demand_component": 27.52,
-        "zone_priority_component": 25,
-        "strategic_category_component": 14.0,
-        "cluster_bonus": 3.0
-      },
-      "opportunity_breakdown": {
-        "time_proximity_points": 8.0,
-        "confidence_points": 15.0,
-        "market_access_points": 14.0,
-        "recurrence_points": 12.0,
-        "days_to_event": 285
-      },
-      "matched_zone": "Tamil Nadu, India"
-    }
-  },
-  {
-    "event_name": "India's growth may slow to 6.6% in FY27 due to West Asia war: World Bank",
-    "event_date": "2027-02-28",
-    "location_text": "New Delhi, India",
-    "estimated_diesel_demand_score": 6.79,
-    "confidence_score": 84.0,
-    "priority_level": "C (Watch)",
-    "reason_for_priority": "LeadScore=59.5 (Fit=69.2, Opportunity=45.0)",
-    "suggested_action": "Monitor: set calendar reminder; re-score when date moves inside 90 days.",
-    "event_id": 2,
-    "lead_score": 59.5,
-    "tier": "C",
-    "rank": 5,
-    "estimated_diesel_liters_per_day": 39305,
-    "location_lat_long": {
-      "lat": 28.6139,
-      "lon": 77.209
-    },
-    "metadata": {
-      "fit_breakdown": {
-        "event_demand_component": 27.16,
-        "zone_priority_component": 21,
-        "strategic_category_component": 18.0,
-        "cluster_bonus": 3.0
-      },
-      "opportunity_breakdown": {
-        "time_proximity_points": 8.0,
-        "confidence_points": 15.0,
-        "market_access_points": 14.0,
-        "recurrence_points": 8.0,
-        "days_to_event": 321
-      },
-      "matched_zone": "New Delhi, India"
-    }
-  },
-  {
-    "event_name": "BJP chief summons ex-MP Sanjeev Balyan over ‘silence’ during Bhagwant Mann’s jibe at PM Modi at UP event",
-    "event_date": "2026-05-20",
-    "location_text": "Uttar Pradesh, India",
-    "estimated_diesel_demand_score": 6.12,
-    "confidence_score": 85.0,
-    "priority_level": "C (Watch)",
-    "reason_for_priority": "LeadScore=58.5 (Fit=49.5, Opportunity=72.0)",
-    "suggested_action": "Monitor: set calendar reminder; re-score when date moves inside 90 days.",
-    "event_id": 3,
-    "lead_score": 58.49,
-    "tier": "C",
-    "rank": 6,
-    "estimated_diesel_liters_per_day": 37647,
-    "location_lat_long": {
-      "lat": 26.8467,
-      "lon": 80.9462
-    },
-    "metadata": {
-      "fit_breakdown": {
-        "event_demand_component": 24.48,
-        "zone_priority_component": 10,
-        "strategic_category_component": 15.0,
-        "cluster_bonus": 0.0
-      },
-      "opportunity_breakdown": {
-        "time_proximity_points": 25.0,
-        "confidence_points": 15.0,
-        "market_access_points": 18.0,
-        "recurrence_points": 14.0,
-        "days_to_event": 37
-      },
-      "matched_zone": "Uttar Pradesh, India"
-    }
-  },
-  {
-    "event_name": "India inflation likely rose to 3.4% in March 2026: Mint poll",
-    "event_date": "2027-03-20",
-    "location_text": "New Delhi, India",
-    "estimated_diesel_demand_score": 7.31,
-    "confidence_score": 84.0,
-    "priority_level": "C (Watch)",
-    "reason_for_priority": "LeadScore=58.1 (Fit=64.2, Opportunity=49.0)",
-    "suggested_action": "Monitor: set calendar reminder; re-score when date moves inside 90 days.",
-    "event_id": 1,
-    "lead_score": 58.14,
-    "tier": "C",
-    "rank": 7,
-    "estimated_diesel_liters_per_day": 162369,
-    "location_lat_long": {
-      "lat": 28.6139,
-      "lon": 77.209
-    },
-    "metadata": {
-      "fit_breakdown": {
-        "event_demand_component": 29.24,
-        "zone_priority_component": 18,
-        "strategic_category_component": 14.0,
-        "cluster_bonus": 3.0
-      },
-      "opportunity_breakdown": {
-        "time_proximity_points": 8.0,
-        "confidence_points": 15.0,
-        "market_access_points": 14.0,
-        "recurrence_points": 12.0,
-        "days_to_event": 341
-      },
-      "matched_zone": "New Delhi, India"
-    }
-  },
-  {
-    "event_name": "Construction for Delhi-Gurugram-Alwar Namo Bharat RRTS Corridor likely to begin in August 2026",
-    "event_date": "2026-08-20",
-    "location_text": "Gurugram, India",
-    "estimated_diesel_demand_score": 6.79,
-    "confidence_score": 88.0,
-    "priority_level": "C (Watch)",
-    "reason_for_priority": "LeadScore=58.1 (Fit=58.2, Opportunity=58.0)",
-    "suggested_action": "Monitor: set calendar reminder; re-score when date moves inside 90 days.",
-    "event_id": 12,
-    "lead_score": 58.1,
-    "tier": "C",
-    "rank": 8,
-    "estimated_diesel_liters_per_day": 152854,
-    "location_lat_long": {
-      "lat": 28.4595,
-      "lon": 77.0266
-    },
-    "metadata": {
-      "fit_breakdown": {
-        "event_demand_component": 27.16,
-        "zone_priority_component": 13,
-        "strategic_category_component": 18.0,
-        "cluster_bonus": 0.0
-      },
-      "opportunity_breakdown": {
-        "time_proximity_points": 15.0,
-        "confidence_points": 15.0,
-        "market_access_points": 14.0,
-        "recurrence_points": 14.0,
-        "days_to_event": 129
-      },
-      "matched_zone": "Gurugram, India"
-    }
-  },
-  {
-    "event_name": "Odisha Announces Rabi Paddy Procurement Schedule; Registration from March 10 with High-Tech Monitoring",
-    "event_date": "2027-03-10",
-    "location_text": "Odisha, India",
-    "estimated_diesel_demand_score": 6.88,
-    "confidence_score": 82.0,
-    "priority_level": "C (Watch)",
-    "reason_for_priority": "LeadScore=57.1 (Fit=58.5, Opportunity=55.0)",
-    "suggested_action": "Monitor: set calendar reminder; re-score when date moves inside 90 days.",
-    "event_id": 14,
-    "lead_score": 57.11,
-    "tier": "C",
-    "rank": 9,
-    "estimated_diesel_liters_per_day": 39528,
-    "location_lat_long": {
-      "lat": 20.9517,
-      "lon": 85.0985
-    },
-    "metadata": {
-      "fit_breakdown": {
-        "event_demand_component": 27.52,
-        "zone_priority_component": 13,
-        "strategic_category_component": 18.0,
-        "cluster_bonus": 0.0
-      },
-      "opportunity_breakdown": {
-        "time_proximity_points": 8.0,
-        "confidence_points": 15.0,
-        "market_access_points": 18.0,
-        "recurrence_points": 14.0,
-        "days_to_event": 331
-      },
-      "matched_zone": "Odisha, India"
-    }
-  },
-  {
-    "event_name": "Congress to hold rally at Ramlila Maidan in Delhi on December 14 over ‘vote chori’",
-    "event_date": "2026-12-14",
-    "location_text": "Delhi, India",
-    "estimated_diesel_demand_score": 6.56,
-    "confidence_score": 85.0,
-    "priority_level": "C (Watch)",
-    "reason_for_priority": "LeadScore=54.5 (Fit=58.2, Opportunity=49.0)",
-    "suggested_action": "Monitor: set calendar reminder; re-score when date moves inside 90 days.",
-    "event_id": 11,
-    "lead_score": 54.54,
-    "tier": "C",
-    "rank": 10,
-    "estimated_diesel_liters_per_day": 154944,
-    "location_lat_long": {
-      "lat": 28.6139,
-      "lon": 77.209
-    },
-    "metadata": {
-      "fit_breakdown": {
-        "event_demand_component": 26.24,
-        "zone_priority_component": 18,
-        "strategic_category_component": 14.0,
-        "cluster_bonus": 0.0
-      },
-      "opportunity_breakdown": {
-        "time_proximity_points": 8.0,
-        "confidence_points": 15.0,
-        "market_access_points": 14.0,
-        "recurrence_points": 12.0,
-        "days_to_event": 245
-      },
-      "matched_zone": null
-    }
-  },
-  {
-    "event_name": "Big firms bid for Bengaluru tunnel road project; groundwork likely by February 2026",
-    "event_date": "2027-02-20",
-    "location_text": "Bengaluru, India",
-    "estimated_diesel_demand_score": 6.79,
-    "confidence_score": 85.0,
-    "priority_level": "C (Watch)",
-    "reason_for_priority": "LeadScore=52.9 (Fit=58.2, Opportunity=45.0)",
-    "suggested_action": "Monitor: set calendar reminder; re-score when date moves inside 90 days.",
     "event_id": 15,
-    "lead_score": 52.9,
-    "tier": "C",
-    "rank": 11,
-    "estimated_diesel_liters_per_day": 39305,
+    "lead_score": 67.2,
+    "tier": "B",
+    "rank": 5,
+    "estimated_diesel_liters_per_day": 159300,
+    "location_lat_long": {
+      "lat": 28.6139,
+      "lon": 77.209
+    },
+    "metadata": {
+      "fit_breakdown": {
+        "event_demand_component": 28.0,
+        "zone_priority_component": 30,
+        "strategic_category_component": 15.0,
+        "cluster_bonus": 5.0
+      },
+      "opportunity_breakdown": {
+        "time_proximity_points": 8.0,
+        "confidence_points": 15.0,
+        "market_access_points": 14.0,
+        "recurrence_points": 14.0,
+        "days_to_event": 323
+      },
+      "matched_zone": "New Delhi, India"
+    }
+  },
+  {
+    "event_name": "Brews & Spirits Expo",
+    "event_date": "2026-09-20",
+    "location_text": "Bengaluru, India",
+    "estimated_diesel_demand_score": 6.17,
+    "confidence_score": 90.0,
+    "priority_level": "B (Warm)",
+    "reason_for_priority": "LeadScore=66.2 (Fit=65.7, Opportunity=67.0)",
+    "suggested_action": "Pipeline: schedule qualification call; prepare tiered quote for fuel supply / rental DG options.",
+    "event_id": 33,
+    "lead_score": 66.21,
+    "tier": "B",
+    "rank": 6,
+    "estimated_diesel_liters_per_day": 33574,
     "location_lat_long": {
       "lat": 12.9716,
       "lon": 77.5946
     },
     "metadata": {
       "fit_breakdown": {
-        "event_demand_component": 27.16,
-        "zone_priority_component": 13,
-        "strategic_category_component": 18.0,
+        "event_demand_component": 24.68,
+        "zone_priority_component": 25,
+        "strategic_category_component": 13.0,
+        "cluster_bonus": 3.0
+      },
+      "opportunity_breakdown": {
+        "time_proximity_points": 25.0,
+        "confidence_points": 20.0,
+        "market_access_points": 14.0,
+        "recurrence_points": 8.0,
+        "days_to_event": 81
+      },
+      "matched_zone": "Bengaluru, India"
+    }
+  },
+  {
+    "event_name": "India Food Pack Expo",
+    "event_date": "2026-07-20",
+    "location_text": "Coimbatore, India",
+    "estimated_diesel_demand_score": 6.36,
+    "confidence_score": 91.0,
+    "priority_level": "B (Warm)",
+    "reason_for_priority": "LeadScore=65.3 (Fit=59.4, Opportunity=74.0)",
+    "suggested_action": "Pipeline: schedule qualification call; prepare tiered quote for fuel supply / rental DG options.",
+    "event_id": 27,
+    "lead_score": 65.26,
+    "tier": "B",
+    "rank": 7,
+    "estimated_diesel_liters_per_day": 33992,
+    "location_lat_long": {
+      "lat": 11.0168,
+      "lon": 76.9558
+    },
+    "metadata": {
+      "fit_breakdown": {
+        "event_demand_component": 25.44,
+        "zone_priority_component": 18,
+        "strategic_category_component": 13.0,
+        "cluster_bonus": 3.0
+      },
+      "opportunity_breakdown": {
+        "time_proximity_points": 35.0,
+        "confidence_points": 15.0,
+        "market_access_points": 16.0,
+        "recurrence_points": 8.0,
+        "days_to_event": 19
+      },
+      "matched_zone": "Coimbatore, India"
+    }
+  },
+  {
+    "event_name": "India Dairy Processing Expo 2026 – 1 to 3 July 2026 at CODISSIA Trade Fair Complex, Coimbatore",
+    "event_date": "2026-07-20",
+    "location_text": "Coimbatore, India",
+    "estimated_diesel_demand_score": 6.36,
+    "confidence_score": 91.0,
+    "priority_level": "B (Warm)",
+    "reason_for_priority": "LeadScore=65.3 (Fit=59.4, Opportunity=74.0)",
+    "suggested_action": "Pipeline: schedule qualification call; prepare tiered quote for fuel supply / rental DG options.",
+    "event_id": 28,
+    "lead_score": 65.26,
+    "tier": "B",
+    "rank": 8,
+    "estimated_diesel_liters_per_day": 33992,
+    "location_lat_long": {
+      "lat": 11.0168,
+      "lon": 76.9558
+    },
+    "metadata": {
+      "fit_breakdown": {
+        "event_demand_component": 25.44,
+        "zone_priority_component": 18,
+        "strategic_category_component": 13.0,
+        "cluster_bonus": 3.0
+      },
+      "opportunity_breakdown": {
+        "time_proximity_points": 35.0,
+        "confidence_points": 15.0,
+        "market_access_points": 16.0,
+        "recurrence_points": 8.0,
+        "days_to_event": 19
+      },
+      "matched_zone": "Coimbatore, India"
+    }
+  },
+  {
+    "event_name": "Food & Drink Processing Expo",
+    "event_date": "2026-07-20",
+    "location_text": "Coimbatore, India",
+    "estimated_diesel_demand_score": 6.36,
+    "confidence_score": 91.0,
+    "priority_level": "B (Warm)",
+    "reason_for_priority": "LeadScore=65.3 (Fit=59.4, Opportunity=74.0)",
+    "suggested_action": "Pipeline: schedule qualification call; prepare tiered quote for fuel supply / rental DG options.",
+    "event_id": 29,
+    "lead_score": 65.26,
+    "tier": "B",
+    "rank": 9,
+    "estimated_diesel_liters_per_day": 33992,
+    "location_lat_long": {
+      "lat": 11.0168,
+      "lon": 76.9558
+    },
+    "metadata": {
+      "fit_breakdown": {
+        "event_demand_component": 25.44,
+        "zone_priority_component": 18,
+        "strategic_category_component": 13.0,
+        "cluster_bonus": 3.0
+      },
+      "opportunity_breakdown": {
+        "time_proximity_points": 35.0,
+        "confidence_points": 15.0,
+        "market_access_points": 16.0,
+        "recurrence_points": 8.0,
+        "days_to_event": 19
+      },
+      "matched_zone": "Coimbatore, India"
+    }
+  },
+  {
+    "event_name": "India International Hospitality Expo (IHE)",
+    "event_date": "2026-08-20",
+    "location_text": "Delhi NCR, India",
+    "estimated_diesel_demand_score": 7.75,
+    "confidence_score": 86.0,
+    "priority_level": "B (Warm)",
+    "reason_for_priority": "LeadScore=65.0 (Fit=67.0, Opportunity=62.0)",
+    "suggested_action": "Pipeline: schedule qualification call; prepare tiered quote for fuel supply / rental DG options.",
+    "event_id": 30,
+    "lead_score": 65.0,
+    "tier": "B",
+    "rank": 10,
+    "estimated_diesel_liters_per_day": 37050,
+    "location_lat_long": {
+      "lat": 28.6139,
+      "lon": 77.209
+    },
+    "metadata": {
+      "fit_breakdown": {
+        "event_demand_component": 31.0,
+        "zone_priority_component": 23,
+        "strategic_category_component": 13.0,
         "cluster_bonus": 0.0
+      },
+      "opportunity_breakdown": {
+        "time_proximity_points": 25.0,
+        "confidence_points": 15.0,
+        "market_access_points": 14.0,
+        "recurrence_points": 8.0,
+        "days_to_event": 50
+      },
+      "matched_zone": null
+    }
+  },
+  {
+    "event_name": "RBI allows banks to give loans for FCNR deposits",
+    "event_date": "2027-06-05",
+    "location_text": "New Delhi, India",
+    "estimated_diesel_demand_score": 6.79,
+    "confidence_score": 84.0,
+    "priority_level": "B (Warm)",
+    "reason_for_priority": "LeadScore=64.9 (Fit=78.2, Opportunity=45.0)",
+    "suggested_action": "Pipeline: schedule qualification call; prepare tiered quote for fuel supply / rental DG options.",
+    "event_id": 1,
+    "lead_score": 64.9,
+    "tier": "B",
+    "rank": 11,
+    "estimated_diesel_liters_per_day": 39305,
+    "location_lat_long": {
+      "lat": 28.6139,
+      "lon": 77.209
+    },
+    "metadata": {
+      "fit_breakdown": {
+        "event_demand_component": 27.16,
+        "zone_priority_component": 28,
+        "strategic_category_component": 18.0,
+        "cluster_bonus": 5.0
       },
       "opportunity_breakdown": {
         "time_proximity_points": 8.0,
         "confidence_points": 15.0,
         "market_access_points": 14.0,
         "recurrence_points": 8.0,
-        "days_to_event": 313
+        "days_to_event": 339
       },
-      "matched_zone": "Bengaluru, India"
+      "matched_zone": "New Delhi, India"
     }
   },
   {
-    "event_name": "Ultimate Guide to Events in Bhopal March 2026: Holi Parties, Conferences, Festivals, TEDx Talks, and More",
-    "event_date": "2027-03-20",
-    "location_text": "Bhopal, India",
-    "estimated_diesel_demand_score": 6.44,
-    "confidence_score": 85.0,
-    "priority_level": "C (Watch)",
-    "reason_for_priority": "LeadScore=52.3 (Fit=51.8, Opportunity=53.0)",
-    "suggested_action": "Monitor: set calendar reminder; re-score when date moves inside 90 days.",
-    "event_id": 9,
-    "lead_score": 52.26,
-    "tier": "C",
+    "event_name": "IMMA to Organise 6th National Crop Nutrition Summit & B2B Expo in Mumbai on February 5–6",
+    "event_date": "2027-02-05",
+    "location_text": "Mumbai, India",
+    "estimated_diesel_demand_score": 7.94,
+    "confidence_score": 88.0,
+    "priority_level": "B (Warm)",
+    "reason_for_priority": "LeadScore=64.1 (Fit=72.8, Opportunity=51.0)",
+    "suggested_action": "Pipeline: schedule qualification call; prepare tiered quote for fuel supply / rental DG options.",
+    "event_id": 14,
+    "lead_score": 64.06,
+    "tier": "B",
     "rank": 12,
-    "estimated_diesel_liters_per_day": 51252,
+    "estimated_diesel_liters_per_day": 42152,
     "location_lat_long": {
-      "lat": 23.2599,
-      "lon": 77.4126
+      "lat": 19.076,
+      "lon": 72.8777
     },
     "metadata": {
       "fit_breakdown": {
-        "event_demand_component": 25.76,
-        "zone_priority_component": 10,
-        "strategic_category_component": 16.0,
+        "event_demand_component": 31.76,
+        "zone_priority_component": 23,
+        "strategic_category_component": 15.0,
+        "cluster_bonus": 3.0
+      },
+      "opportunity_breakdown": {
+        "time_proximity_points": 8.0,
+        "confidence_points": 15.0,
+        "market_access_points": 14.0,
+        "recurrence_points": 14.0,
+        "days_to_event": 219
+      },
+      "matched_zone": "Mumbai, India"
+    }
+  },
+  {
+    "event_name": "Udhayanidhi Stalin takes ‘divorce’ swipe at CM Vijay over farmers' protest remarks: 'A wife looking for a husband'",
+    "event_date": "2026-12-20",
+    "location_text": "New Delhi, India",
+    "estimated_diesel_demand_score": 5.69,
+    "confidence_score": 86.0,
+    "priority_level": "B (Warm)",
+    "reason_for_priority": "LeadScore=63.9 (Fit=67.8, Opportunity=58.0)",
+    "suggested_action": "Pipeline: schedule qualification call; prepare tiered quote for fuel supply / rental DG options.",
+    "event_id": 2,
+    "lead_score": 63.86,
+    "tier": "B",
+    "rank": 13,
+    "estimated_diesel_liters_per_day": 36583,
+    "location_lat_long": {
+      "lat": 28.6139,
+      "lon": 77.209
+    },
+    "metadata": {
+      "fit_breakdown": {
+        "event_demand_component": 22.76,
+        "zone_priority_component": 25,
+        "strategic_category_component": 15.0,
+        "cluster_bonus": 5.0
+      },
+      "opportunity_breakdown": {
+        "time_proximity_points": 15.0,
+        "confidence_points": 15.0,
+        "market_access_points": 14.0,
+        "recurrence_points": 14.0,
+        "days_to_event": 172
+      },
+      "matched_zone": "New Delhi, India"
+    }
+  },
+  {
+    "event_name": "Aviation India and South Asia Summit & Exhibition 2026 Opens Registration for 3–4 November 2026 Event in New Delhi",
+    "event_date": "2026-11-20",
+    "location_text": "New Delhi, India",
+    "estimated_diesel_demand_score": 6.17,
+    "confidence_score": 88.0,
+    "priority_level": "B (Warm)",
+    "reason_for_priority": "LeadScore=63.4 (Fit=67.7, Opportunity=57.0)",
+    "suggested_action": "Pipeline: schedule qualification call; prepare tiered quote for fuel supply / rental DG options.",
+    "event_id": 34,
+    "lead_score": 63.41,
+    "tier": "B",
+    "rank": 14,
+    "estimated_diesel_liters_per_day": 33574,
+    "location_lat_long": {
+      "lat": 28.6139,
+      "lon": 77.209
+    },
+    "metadata": {
+      "fit_breakdown": {
+        "event_demand_component": 24.68,
+        "zone_priority_component": 25,
+        "strategic_category_component": 13.0,
+        "cluster_bonus": 5.0
+      },
+      "opportunity_breakdown": {
+        "time_proximity_points": 15.0,
+        "confidence_points": 20.0,
+        "market_access_points": 14.0,
+        "recurrence_points": 8.0,
+        "days_to_event": 142
+      },
+      "matched_zone": "New Delhi, India"
+    }
+  },
+  {
+    "event_name": "REconnect Annual Flagship Summit & Expo Returns for Third Edition on May 21-22 in New Delhi",
+    "event_date": "2027-05-21",
+    "location_text": "New Delhi, India",
+    "estimated_diesel_demand_score": 6.17,
+    "confidence_score": 85.0,
+    "priority_level": "B (Warm)",
+    "reason_for_priority": "LeadScore=62.6 (Fit=67.7, Opportunity=55.0)",
+    "suggested_action": "Pipeline: schedule qualification call; prepare tiered quote for fuel supply / rental DG options.",
+    "event_id": 25,
+    "lead_score": 62.61,
+    "tier": "B",
+    "rank": 15,
+    "estimated_diesel_liters_per_day": 33574,
+    "location_lat_long": {
+      "lat": 28.6139,
+      "lon": 77.209
+    },
+    "metadata": {
+      "fit_breakdown": {
+        "event_demand_component": 24.68,
+        "zone_priority_component": 25,
+        "strategic_category_component": 13.0,
+        "cluster_bonus": 5.0
+      },
+      "opportunity_breakdown": {
+        "time_proximity_points": 8.0,
+        "confidence_points": 15.0,
+        "market_access_points": 14.0,
+        "recurrence_points": 18.0,
+        "days_to_event": 324
+      },
+      "matched_zone": "New Delhi, India"
+    }
+  },
+  {
+    "event_name": "India to host five-day BRICS Agriculture Summit in Indore from June 10",
+    "event_date": "2027-06-10",
+    "location_text": "Indore, India",
+    "estimated_diesel_demand_score": 7.25,
+    "confidence_score": 85.0,
+    "priority_level": "B (Warm)",
+    "reason_for_priority": "LeadScore=61.0 (Fit=69.0, Opportunity=49.0)",
+    "suggested_action": "Pipeline: schedule qualification call; prepare tiered quote for fuel supply / rental DG options.",
+    "event_id": 22,
+    "lead_score": 61.0,
+    "tier": "B",
+    "rank": 16,
+    "estimated_diesel_liters_per_day": 40444,
+    "location_lat_long": {
+      "lat": 22.7196,
+      "lon": 75.8577
+    },
+    "metadata": {
+      "fit_breakdown": {
+        "event_demand_component": 29.0,
+        "zone_priority_component": 25,
+        "strategic_category_component": 15.0,
+        "cluster_bonus": 0.0
+      },
+      "opportunity_breakdown": {
+        "time_proximity_points": 8.0,
+        "confidence_points": 15.0,
+        "market_access_points": 12.0,
+        "recurrence_points": 14.0,
+        "days_to_event": 344
+      },
+      "matched_zone": "Indore, India"
+    }
+  },
+  {
+    "event_name": "West Bengal Election Campaign Intensifies Ahead of April 29 Phase 2 Polling",
+    "event_date": "2027-04-29",
+    "location_text": "West Bengal, India",
+    "estimated_diesel_demand_score": 7.0,
+    "confidence_score": 82.0,
+    "priority_level": "B (Warm)",
+    "reason_for_priority": "LeadScore=60.6 (Fit=67.0, Opportunity=51.0)",
+    "suggested_action": "Pipeline: schedule qualification call; prepare tiered quote for fuel supply / rental DG options.",
+    "event_id": 5,
+    "lead_score": 60.6,
+    "tier": "B",
+    "rank": 17,
+    "estimated_diesel_liters_per_day": 159300,
+    "location_lat_long": {
+      "lat": 22.9868,
+      "lon": 87.855
+    },
+    "metadata": {
+      "fit_breakdown": {
+        "event_demand_component": 28.0,
+        "zone_priority_component": 25,
+        "strategic_category_component": 14.0,
         "cluster_bonus": 0.0
       },
       "opportunity_breakdown": {
         "time_proximity_points": 8.0,
         "confidence_points": 15.0,
         "market_access_points": 16.0,
-        "recurrence_points": 14.0,
-        "days_to_event": 341
+        "recurrence_points": 12.0,
+        "days_to_event": 302
       },
-      "matched_zone": "Bhopal, India"
+      "matched_zone": "West Bengal, India"
+    }
+  },
+  {
+    "event_name": "Outlook Magazine Khela Hobe?: West Bengal Elections 2026 and BJP vs Mamata Banerjee Battle | 11 May",
+    "event_date": "2027-05-11",
+    "location_text": "West Bengal, India",
+    "estimated_diesel_demand_score": 7.0,
+    "confidence_score": 82.0,
+    "priority_level": "B (Warm)",
+    "reason_for_priority": "LeadScore=60.6 (Fit=67.0, Opportunity=51.0)",
+    "suggested_action": "Pipeline: schedule qualification call; prepare tiered quote for fuel supply / rental DG options.",
+    "event_id": 10,
+    "lead_score": 60.6,
+    "tier": "B",
+    "rank": 18,
+    "estimated_diesel_liters_per_day": 159300,
+    "location_lat_long": {
+      "lat": 22.9868,
+      "lon": 87.855
+    },
+    "metadata": {
+      "fit_breakdown": {
+        "event_demand_component": 28.0,
+        "zone_priority_component": 25,
+        "strategic_category_component": 14.0,
+        "cluster_bonus": 0.0
+      },
+      "opportunity_breakdown": {
+        "time_proximity_points": 8.0,
+        "confidence_points": 15.0,
+        "market_access_points": 16.0,
+        "recurrence_points": 12.0,
+        "days_to_event": 314
+      },
+      "matched_zone": "West Bengal, India"
     }
   },
   {
@@ -424,14 +634,14 @@
     "event_date": "2026-07-20",
     "location_text": "Jaipur, India",
     "estimated_diesel_demand_score": 6.36,
-    "confidence_score": 88.0,
+    "confidence_score": 91.0,
     "priority_level": "C (Watch)",
-    "reason_for_priority": "LeadScore=50.7 (Fit=48.4, Opportunity=54.0)",
+    "reason_for_priority": "LeadScore=58.7 (Fit=48.4, Opportunity=74.0)",
     "suggested_action": "Monitor: set calendar reminder; re-score when date moves inside 90 days.",
-    "event_id": 7,
-    "lead_score": 50.66,
+    "event_id": 32,
+    "lead_score": 58.66,
     "tier": "C",
-    "rank": 13,
+    "rank": 19,
     "estimated_diesel_liters_per_day": 33992,
     "location_lat_long": {
       "lat": 26.9124,
@@ -445,13 +655,503 @@
         "cluster_bonus": 0.0
       },
       "opportunity_breakdown": {
-        "time_proximity_points": 15.0,
+        "time_proximity_points": 35.0,
         "confidence_points": 15.0,
         "market_access_points": 16.0,
         "recurrence_points": 8.0,
-        "days_to_event": 98
+        "days_to_event": 19
       },
       "matched_zone": "Jaipur, India"
+    }
+  },
+  {
+    "event_name": "AIRIA to host india rubber expo 2026 in New delhi from April 7",
+    "event_date": "2027-04-07",
+    "location_text": "New Delhi, India",
+    "estimated_diesel_demand_score": 6.17,
+    "confidence_score": 85.0,
+    "priority_level": "C (Watch)",
+    "reason_for_priority": "LeadScore=58.6 (Fit=67.7, Opportunity=45.0)",
+    "suggested_action": "Monitor: set calendar reminder; re-score when date moves inside 90 days.",
+    "event_id": 20,
+    "lead_score": 58.61,
+    "tier": "C",
+    "rank": 20,
+    "estimated_diesel_liters_per_day": 33574,
+    "location_lat_long": {
+      "lat": 28.6139,
+      "lon": 77.209
+    },
+    "metadata": {
+      "fit_breakdown": {
+        "event_demand_component": 24.68,
+        "zone_priority_component": 25,
+        "strategic_category_component": 13.0,
+        "cluster_bonus": 5.0
+      },
+      "opportunity_breakdown": {
+        "time_proximity_points": 8.0,
+        "confidence_points": 15.0,
+        "market_access_points": 14.0,
+        "recurrence_points": 8.0,
+        "days_to_event": 280
+      },
+      "matched_zone": "New Delhi, India"
+    }
+  },
+  {
+    "event_name": "ProFood India Expo",
+    "event_date": "2026-10-20",
+    "location_text": "Mumbai, India",
+    "estimated_diesel_demand_score": 6.17,
+    "confidence_score": 88.0,
+    "priority_level": "C (Watch)",
+    "reason_for_priority": "LeadScore=56.0 (Fit=58.7, Opportunity=52.0)",
+    "suggested_action": "Monitor: set calendar reminder; re-score when date moves inside 90 days.",
+    "event_id": 31,
+    "lead_score": 56.01,
+    "tier": "C",
+    "rank": 21,
+    "estimated_diesel_liters_per_day": 33574,
+    "location_lat_long": {
+      "lat": 19.076,
+      "lon": 72.8777
+    },
+    "metadata": {
+      "fit_breakdown": {
+        "event_demand_component": 24.68,
+        "zone_priority_component": 18,
+        "strategic_category_component": 13.0,
+        "cluster_bonus": 3.0
+      },
+      "opportunity_breakdown": {
+        "time_proximity_points": 15.0,
+        "confidence_points": 15.0,
+        "market_access_points": 14.0,
+        "recurrence_points": 8.0,
+        "days_to_event": 111
+      },
+      "matched_zone": "Mumbai, India"
+    }
+  },
+  {
+    "event_name": "Tamil Nadu Elections 2026: AMMK to attend PM Modi-led NDA rally on Jan 23",
+    "event_date": "2027-01-23",
+    "location_text": "Tamil Nadu, India",
+    "estimated_diesel_demand_score": 6.88,
+    "confidence_score": 82.0,
+    "priority_level": "C (Watch)",
+    "reason_for_priority": "LeadScore=55.3 (Fit=59.5, Opportunity=49.0)",
+    "suggested_action": "Monitor: set calendar reminder; re-score when date moves inside 90 days.",
+    "event_id": 17,
+    "lead_score": 55.31,
+    "tier": "C",
+    "rank": 22,
+    "estimated_diesel_liters_per_day": 158112,
+    "location_lat_long": {
+      "lat": 11.1271,
+      "lon": 78.6569
+    },
+    "metadata": {
+      "fit_breakdown": {
+        "event_demand_component": 27.52,
+        "zone_priority_component": 18,
+        "strategic_category_component": 14.0,
+        "cluster_bonus": 0.0
+      },
+      "opportunity_breakdown": {
+        "time_proximity_points": 8.0,
+        "confidence_points": 15.0,
+        "market_access_points": 14.0,
+        "recurrence_points": 12.0,
+        "days_to_event": 206
+      },
+      "matched_zone": "Tamil Nadu, India"
+    }
+  },
+  {
+    "event_name": "ECI announces 2026 Tamil Nadu Assembly poll schedule, voting on April 23, counting on May 4",
+    "event_date": "2027-04-23",
+    "location_text": "Tamil Nadu, India",
+    "estimated_diesel_demand_score": 6.31,
+    "confidence_score": 82.0,
+    "priority_level": "C (Watch)",
+    "reason_for_priority": "LeadScore=54.7 (Fit=57.2, Opportunity=51.0)",
+    "suggested_action": "Monitor: set calendar reminder; re-score when date moves inside 90 days.",
+    "event_id": 4,
+    "lead_score": 54.74,
+    "tier": "C",
+    "rank": 23,
+    "estimated_diesel_liters_per_day": 152469,
+    "location_lat_long": {
+      "lat": 11.1271,
+      "lon": 78.6569
+    },
+    "metadata": {
+      "fit_breakdown": {
+        "event_demand_component": 25.24,
+        "zone_priority_component": 18,
+        "strategic_category_component": 14.0,
+        "cluster_bonus": 0.0
+      },
+      "opportunity_breakdown": {
+        "time_proximity_points": 8.0,
+        "confidence_points": 15.0,
+        "market_access_points": 16.0,
+        "recurrence_points": 12.0,
+        "days_to_event": 296
+      },
+      "matched_zone": "Tamil Nadu, India"
+    }
+  },
+  {
+    "event_name": "Kolkata Police bans 'victory processions, rally, or public celebration' on May 4 for Bengal votes counting",
+    "event_date": "2027-05-04",
+    "location_text": "Kolkata, India",
+    "estimated_diesel_demand_score": 6.56,
+    "confidence_score": 85.0,
+    "priority_level": "C (Watch)",
+    "reason_for_priority": "LeadScore=54.5 (Fit=58.2, Opportunity=49.0)",
+    "suggested_action": "Monitor: set calendar reminder; re-score when date moves inside 90 days.",
+    "event_id": 7,
+    "lead_score": 54.54,
+    "tier": "C",
+    "rank": 24,
+    "estimated_diesel_liters_per_day": 154944,
+    "location_lat_long": {
+      "lat": 22.5726,
+      "lon": 88.3639
+    },
+    "metadata": {
+      "fit_breakdown": {
+        "event_demand_component": 26.24,
+        "zone_priority_component": 18,
+        "strategic_category_component": 14.0,
+        "cluster_bonus": 0.0
+      },
+      "opportunity_breakdown": {
+        "time_proximity_points": 8.0,
+        "confidence_points": 15.0,
+        "market_access_points": 14.0,
+        "recurrence_points": 12.0,
+        "days_to_event": 307
+      },
+      "matched_zone": "Kolkata, India"
+    }
+  },
+  {
+    "event_name": "PM Modi to inaugurate development projects, address BJP rally in Hyderabad on May 10",
+    "event_date": "2027-05-10",
+    "location_text": "Hyderabad, India",
+    "estimated_diesel_demand_score": 6.56,
+    "confidence_score": 85.0,
+    "priority_level": "C (Watch)",
+    "reason_for_priority": "LeadScore=54.5 (Fit=58.2, Opportunity=49.0)",
+    "suggested_action": "Monitor: set calendar reminder; re-score when date moves inside 90 days.",
+    "event_id": 8,
+    "lead_score": 54.54,
+    "tier": "C",
+    "rank": 25,
+    "estimated_diesel_liters_per_day": 154944,
+    "location_lat_long": {
+      "lat": 17.385,
+      "lon": 78.4867
+    },
+    "metadata": {
+      "fit_breakdown": {
+        "event_demand_component": 26.24,
+        "zone_priority_component": 18,
+        "strategic_category_component": 14.0,
+        "cluster_bonus": 0.0
+      },
+      "opportunity_breakdown": {
+        "time_proximity_points": 8.0,
+        "confidence_points": 15.0,
+        "market_access_points": 14.0,
+        "recurrence_points": 12.0,
+        "days_to_event": 313
+      },
+      "matched_zone": "Hyderabad, India"
+    }
+  },
+  {
+    "event_name": "West Bengal Elections 2026: When is dry day in Kolkata- before 23 or 29 April? Know what ECI said",
+    "event_date": "2027-04-29",
+    "location_text": "Kolkata, India",
+    "estimated_diesel_demand_score": 6.56,
+    "confidence_score": 85.0,
+    "priority_level": "C (Watch)",
+    "reason_for_priority": "LeadScore=53.7 (Fit=58.2, Opportunity=47.0)",
+    "suggested_action": "Monitor: set calendar reminder; re-score when date moves inside 90 days.",
+    "event_id": 9,
+    "lead_score": 53.74,
+    "tier": "C",
+    "rank": 26,
+    "estimated_diesel_liters_per_day": 154944,
+    "location_lat_long": {
+      "lat": 22.5726,
+      "lon": 88.3639
+    },
+    "metadata": {
+      "fit_breakdown": {
+        "event_demand_component": 26.24,
+        "zone_priority_component": 18,
+        "strategic_category_component": 14.0,
+        "cluster_bonus": 0.0
+      },
+      "opportunity_breakdown": {
+        "time_proximity_points": 8.0,
+        "confidence_points": 15.0,
+        "market_access_points": 12.0,
+        "recurrence_points": 12.0,
+        "days_to_event": 302
+      },
+      "matched_zone": "Kolkata, India"
+    }
+  },
+  {
+    "event_name": "Land And Leisure Homes Expo 2026 | 17 – 18 -19 April at Nehru Centre, Worli: India’s Premier Property Exhibition for Land, Villas And Second Homes in Mumbai",
+    "event_date": "2027-04-19",
+    "location_text": "Mumbai, India",
+    "estimated_diesel_demand_score": 6.17,
+    "confidence_score": 85.0,
+    "priority_level": "C (Watch)",
+    "reason_for_priority": "LeadScore=53.2 (Fit=58.7, Opportunity=45.0)",
+    "suggested_action": "Monitor: set calendar reminder; re-score when date moves inside 90 days.",
+    "event_id": 26,
+    "lead_score": 53.21,
+    "tier": "C",
+    "rank": 27,
+    "estimated_diesel_liters_per_day": 33574,
+    "location_lat_long": {
+      "lat": 19.076,
+      "lon": 72.8777
+    },
+    "metadata": {
+      "fit_breakdown": {
+        "event_demand_component": 24.68,
+        "zone_priority_component": 18,
+        "strategic_category_component": 13.0,
+        "cluster_bonus": 3.0
+      },
+      "opportunity_breakdown": {
+        "time_proximity_points": 8.0,
+        "confidence_points": 15.0,
+        "market_access_points": 14.0,
+        "recurrence_points": 8.0,
+        "days_to_event": 292
+      },
+      "matched_zone": "Mumbai, India"
+    }
+  },
+  {
+    "event_name": "Smart Irrigation Tech Summit 2026 to be Held in Haryana on March 31–April 1",
+    "event_date": "2027-03-31",
+    "location_text": "Haryana, India",
+    "estimated_diesel_demand_score": 6.67,
+    "confidence_score": 85.0,
+    "priority_level": "C (Watch)",
+    "reason_for_priority": "LeadScore=52.2 (Fit=51.7, Opportunity=53.0)",
+    "suggested_action": "Monitor: set calendar reminder; re-score when date moves inside 90 days.",
+    "event_id": 13,
+    "lead_score": 52.21,
+    "tier": "C",
+    "rank": 28,
+    "estimated_diesel_liters_per_day": 34674,
+    "location_lat_long": {
+      "lat": 29.0588,
+      "lon": 76.0856
+    },
+    "metadata": {
+      "fit_breakdown": {
+        "event_demand_component": 26.68,
+        "zone_priority_component": 10,
+        "strategic_category_component": 15.0,
+        "cluster_bonus": 0.0
+      },
+      "opportunity_breakdown": {
+        "time_proximity_points": 8.0,
+        "confidence_points": 15.0,
+        "market_access_points": 16.0,
+        "recurrence_points": 14.0,
+        "days_to_event": 273
+      },
+      "matched_zone": "Haryana, India"
+    }
+  },
+  {
+    "event_name": "‘Krishi Vaibhav 2026’ agri fair to begin in Thiruvananthapuram on May 15",
+    "event_date": "2027-05-15",
+    "location_text": "Thiruvananthapuram, India",
+    "estimated_diesel_demand_score": 6.55,
+    "confidence_score": 85.0,
+    "priority_level": "C (Watch)",
+    "reason_for_priority": "LeadScore=51.9 (Fit=51.2, Opportunity=53.0)",
+    "suggested_action": "Monitor: set calendar reminder; re-score when date moves inside 90 days.",
+    "event_id": 11,
+    "lead_score": 51.92,
+    "tier": "C",
+    "rank": 29,
+    "estimated_diesel_liters_per_day": 38711,
+    "location_lat_long": {
+      "lat": 8.5241,
+      "lon": 76.9366
+    },
+    "metadata": {
+      "fit_breakdown": {
+        "event_demand_component": 26.2,
+        "zone_priority_component": 10,
+        "strategic_category_component": 15.0,
+        "cluster_bonus": 0.0
+      },
+      "opportunity_breakdown": {
+        "time_proximity_points": 8.0,
+        "confidence_points": 15.0,
+        "market_access_points": 16.0,
+        "recurrence_points": 14.0,
+        "days_to_event": 318
+      },
+      "matched_zone": "Thiruvananthapuram, India"
+    }
+  },
+  {
+    "event_name": "15th East Himalayan Trade Fair & 2nd East Himalayan Agri Expo to be held in Guwahati from January 22–28",
+    "event_date": "2027-01-22",
+    "location_text": "Guwahati, India",
+    "estimated_diesel_demand_score": 6.55,
+    "confidence_score": 85.0,
+    "priority_level": "C (Watch)",
+    "reason_for_priority": "LeadScore=51.9 (Fit=51.2, Opportunity=53.0)",
+    "suggested_action": "Monitor: set calendar reminder; re-score when date moves inside 90 days.",
+    "event_id": 21,
+    "lead_score": 51.92,
+    "tier": "C",
+    "rank": 30,
+    "estimated_diesel_liters_per_day": 38711,
+    "location_lat_long": {
+      "lat": 26.1445,
+      "lon": 91.7362
+    },
+    "metadata": {
+      "fit_breakdown": {
+        "event_demand_component": 26.2,
+        "zone_priority_component": 10,
+        "strategic_category_component": 15.0,
+        "cluster_bonus": 0.0
+      },
+      "opportunity_breakdown": {
+        "time_proximity_points": 8.0,
+        "confidence_points": 15.0,
+        "market_access_points": 16.0,
+        "recurrence_points": 14.0,
+        "days_to_event": 205
+      },
+      "matched_zone": "Guwahati, India"
+    }
+  },
+  {
+    "event_name": "Telangana's Industries, IT & Health Ministers to Grace India Pharma Expo 2026 & NextGen Pharma Summit at HITEX, Hyderabad (April 23–25)",
+    "event_date": "2027-04-23",
+    "location_text": "Hyderabad, India",
+    "estimated_diesel_demand_score": 6.17,
+    "confidence_score": 85.0,
+    "priority_level": "C (Watch)",
+    "reason_for_priority": "LeadScore=51.4 (Fit=55.7, Opportunity=45.0)",
+    "suggested_action": "Monitor: set calendar reminder; re-score when date moves inside 90 days.",
+    "event_id": 24,
+    "lead_score": 51.41,
+    "tier": "C",
+    "rank": 31,
+    "estimated_diesel_liters_per_day": 33574,
+    "location_lat_long": {
+      "lat": 17.385,
+      "lon": 78.4867
+    },
+    "metadata": {
+      "fit_breakdown": {
+        "event_demand_component": 24.68,
+        "zone_priority_component": 18,
+        "strategic_category_component": 13.0,
+        "cluster_bonus": 0.0
+      },
+      "opportunity_breakdown": {
+        "time_proximity_points": 8.0,
+        "confidence_points": 15.0,
+        "market_access_points": 14.0,
+        "recurrence_points": 8.0,
+        "days_to_event": 296
+      },
+      "matched_zone": "Hyderabad, India"
+    }
+  },
+  {
+    "event_name": "India: Maharashtra Agri-Input Sector Announces April 27 Shutdown Amid ‘Inspector Raj’ Concerns",
+    "event_date": "2027-04-27",
+    "location_text": "Maharashtra, India",
+    "estimated_diesel_demand_score": 6.0,
+    "confidence_score": 82.0,
+    "priority_level": "C (Watch)",
+    "reason_for_priority": "LeadScore=50.6 (Fit=49.0, Opportunity=53.0)",
+    "suggested_action": "Monitor: set calendar reminder; re-score when date moves inside 90 days.",
+    "event_id": 12,
+    "lead_score": 50.6,
+    "tier": "C",
+    "rank": 32,
+    "estimated_diesel_liters_per_day": 37350,
+    "location_lat_long": {
+      "lat": 19.7515,
+      "lon": 75.7139
+    },
+    "metadata": {
+      "fit_breakdown": {
+        "event_demand_component": 24.0,
+        "zone_priority_component": 10,
+        "strategic_category_component": 15.0,
+        "cluster_bonus": 0.0
+      },
+      "opportunity_breakdown": {
+        "time_proximity_points": 8.0,
+        "confidence_points": 15.0,
+        "market_access_points": 16.0,
+        "recurrence_points": 14.0,
+        "days_to_event": 300
+      },
+      "matched_zone": "Maharashtra, India"
+    }
+  },
+  {
+    "event_name": "Farmers march towards Moga; Punjab Govt schedules talks on February 20",
+    "event_date": "2027-02-20",
+    "location_text": "Moga, India",
+    "estimated_diesel_demand_score": 5.88,
+    "confidence_score": 85.0,
+    "priority_level": "C (Watch)",
+    "reason_for_priority": "LeadScore=50.3 (Fit=48.5, Opportunity=53.0)",
+    "suggested_action": "Monitor: set calendar reminder; re-score when date moves inside 90 days.",
+    "event_id": 6,
+    "lead_score": 50.31,
+    "tier": "C",
+    "rank": 33,
+    "estimated_diesel_liters_per_day": 37053,
+    "location_lat_long": {
+      "lat": 30.8242,
+      "lon": 75.1686
+    },
+    "metadata": {
+      "fit_breakdown": {
+        "event_demand_component": 23.52,
+        "zone_priority_component": 10,
+        "strategic_category_component": 15.0,
+        "cluster_bonus": 0.0
+      },
+      "opportunity_breakdown": {
+        "time_proximity_points": 8.0,
+        "confidence_points": 15.0,
+        "market_access_points": 16.0,
+        "recurrence_points": 14.0,
+        "days_to_event": 234
+      },
+      "matched_zone": "Moga, India"
     }
   },
   {
@@ -463,10 +1163,10 @@
     "priority_level": "C (Watch)",
     "reason_for_priority": "LeadScore=48.2 (Fit=49.0, Opportunity=47.0)",
     "suggested_action": "Monitor: set calendar reminder; re-score when date moves inside 90 days.",
-    "event_id": 6,
+    "event_id": 19,
     "lead_score": 48.18,
     "tier": "C",
-    "rank": 14,
+    "rank": 34,
     "estimated_diesel_liters_per_day": 34278,
     "location_lat_long": {
       "lat": 10.8505,
@@ -484,44 +1184,9 @@
         "confidence_points": 15.0,
         "market_access_points": 16.0,
         "recurrence_points": 8.0,
-        "days_to_event": 280
+        "days_to_event": 201
       },
       "matched_zone": "Kerala, India"
-    }
-  },
-  {
-    "event_name": "PM roadshow in Patna on Nov 2",
-    "event_date": "2026-11-02",
-    "location_text": "Patna, India",
-    "estimated_diesel_demand_score": 5.22,
-    "confidence_score": 85.0,
-    "priority_level": "C (Watch)",
-    "reason_for_priority": "LeadScore=47.3 (Fit=44.9, Opportunity=51.0)",
-    "suggested_action": "Monitor: set calendar reminder; re-score when date moves inside 90 days.",
-    "event_id": 8,
-    "lead_score": 47.33,
-    "tier": "C",
-    "rank": 15,
-    "estimated_diesel_liters_per_day": 141678,
-    "location_lat_long": {
-      "lat": 25.5941,
-      "lon": 85.1376
-    },
-    "metadata": {
-      "fit_breakdown": {
-        "event_demand_component": 20.88,
-        "zone_priority_component": 10,
-        "strategic_category_component": 14.0,
-        "cluster_bonus": 0.0
-      },
-      "opportunity_breakdown": {
-        "time_proximity_points": 8.0,
-        "confidence_points": 15.0,
-        "market_access_points": 16.0,
-        "recurrence_points": 12.0,
-        "days_to_event": 203
-      },
-      "matched_zone": "Patna, India"
     }
   }
 ]

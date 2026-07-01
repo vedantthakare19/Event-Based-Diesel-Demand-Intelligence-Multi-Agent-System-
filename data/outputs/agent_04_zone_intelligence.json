@@ -1,45 +1,101 @@
 [
   {
-    "zone_name": "Tamil Nadu, India",
-    "event_count": 3,
-    "total_demand_score": 21.34,
-    "priority": "HIGH",
-    "key_insight": "3 events; total diesel demand 21.3 pts, avg 7.1/10, avg conf 83%. Dominant category: political. Top opportunity: Offshore wind tender for Tamil Nadu likely by February 2026:… (score 7.6)."
-  },
-  {
     "zone_name": "New Delhi, India",
-    "event_count": 3,
-    "total_demand_score": 20.66,
-    "priority": "MEDIUM",
-    "key_insight": "3 events; total diesel demand 20.7 pts, avg 6.9/10, avg conf 84%. Dominant category: disaster_response. Top opportunity: India inflation likely rose to 3.4% in March 2026: Mint poll (score 7.3)."
-  },
-  {
-    "zone_name": "Malappuram, India",
-    "event_count": 1,
-    "total_demand_score": 8.06,
+    "event_count": 7,
+    "total_demand_score": 45.74,
     "priority": "HIGH",
-    "key_insight": "Single event: Kerala To Hold First Kumbh Mela: Mega Religious Gathering In…. Diesel=8.1/10, Conf=85%."
-  },
-  {
-    "zone_name": "Odisha, India",
-    "event_count": 1,
-    "total_demand_score": 6.88,
-    "priority": "LOW",
-    "key_insight": "Single event: Odisha Announces Rabi Paddy Procurement Schedule; Registrati…. Diesel=6.9/10, Conf=82%."
-  },
-  {
-    "zone_name": "Gurugram, India",
-    "event_count": 1,
-    "total_demand_score": 6.79,
-    "priority": "LOW",
-    "key_insight": "Single event: Construction for Delhi-Gurugram-Alwar Namo Bharat RRTS Corri…. Diesel=6.8/10, Conf=88%."
+    "key_insight": "7 events; total diesel demand 45.7 pts, avg 6.5/10, avg conf 86%. Dominant category: general. Top opportunity: India International Hospitality Expo (IHE) (score 7.8)."
   },
   {
     "zone_name": "Bengaluru, India",
+    "event_count": 3,
+    "total_demand_score": 21.97,
+    "priority": "HIGH",
+    "key_insight": "3 events; total diesel demand 22.0 pts, avg 7.3/10, avg conf 89%. Dominant category: infrastructure. Top opportunity: Krishi Mela on Oct 15-18 in Bengaluru (score 8.5)."
+  },
+  {
+    "zone_name": "Mumbai, India",
+    "event_count": 3,
+    "total_demand_score": 20.28,
+    "priority": "MEDIUM",
+    "key_insight": "3 events; total diesel demand 20.3 pts, avg 6.8/10, avg conf 87%. Dominant category: general. Top opportunity: IMMA to Organise 6th National Crop Nutrition Summit & B2B Ex… (score 7.9)."
+  },
+  {
+    "zone_name": "Coimbatore, India",
+    "event_count": 3,
+    "total_demand_score": 19.08,
+    "priority": "MEDIUM",
+    "key_insight": "3 events; total diesel demand 19.1 pts, avg 6.4/10, avg conf 91%. Dominant category: general. Top opportunity: India Food Pack Expo (score 6.4)."
+  },
+  {
+    "zone_name": "West Bengal, India",
+    "event_count": 2,
+    "total_demand_score": 14.0,
+    "priority": "HIGH",
+    "key_insight": "2 events; total diesel demand 14.0 pts, avg 7.0/10, avg conf 82%. Dominant category: political. Top opportunity: West Bengal Election Campaign Intensifies Ahead of April 29 … (score 7.0)."
+  },
+  {
+    "zone_name": "Tamil Nadu, India",
+    "event_count": 2,
+    "total_demand_score": 13.19,
+    "priority": "MEDIUM",
+    "key_insight": "2 events; total diesel demand 13.2 pts, avg 6.6/10, avg conf 82%. Dominant category: social. Top opportunity: Tamil Nadu Elections 2026: AMMK to attend PM Modi-led NDA ra… (score 6.9)."
+  },
+  {
+    "zone_name": "Kolkata, India",
+    "event_count": 2,
+    "total_demand_score": 13.12,
+    "priority": "MEDIUM",
+    "key_insight": "2 events; total diesel demand 13.1 pts, avg 6.6/10, avg conf 85%. Dominant category: political. Top opportunity: Kolkata Police bans 'victory processions, rally, or public c… (score 6.6)."
+  },
+  {
+    "zone_name": "Hyderabad, India",
+    "event_count": 2,
+    "total_demand_score": 12.73,
+    "priority": "MEDIUM",
+    "key_insight": "2 events; total diesel demand 12.7 pts, avg 6.4/10, avg conf 85%. Dominant category: political. Top opportunity: PM Modi to inaugurate development projects, address BJP rall… (score 6.6)."
+  },
+  {
+    "zone_name": "Andhra Pradesh, India",
     "event_count": 1,
-    "total_demand_score": 6.79,
+    "total_demand_score": 8.89,
+    "priority": "HIGH",
+    "key_insight": "Single event: Mega AMNS steel plant construction in Andhra Pradesh to begi…. Diesel=8.9/10, Conf=82%."
+  },
+  {
+    "zone_name": "Madhya Pradesh, India",
+    "event_count": 1,
+    "total_demand_score": 8.62,
+    "priority": "HIGH",
+    "key_insight": "Single event: Mega agriculture festival in Madhya Pradesh’s Raisen from Ap…. Diesel=8.6/10, Conf=82%."
+  },
+  {
+    "zone_name": "Indore, India",
+    "event_count": 1,
+    "total_demand_score": 7.25,
+    "priority": "HIGH",
+    "key_insight": "Single event: India to host five-day BRICS Agriculture Summit in Indore fr…. Diesel=7.2/10, Conf=85%."
+  },
+  {
+    "zone_name": "Haryana, India",
+    "event_count": 1,
+    "total_demand_score": 6.67,
     "priority": "LOW",
-    "key_insight": "Single event: Big firms bid for Bengaluru tunnel road project; groundwork …. Diesel=6.8/10, Conf=85%."
+    "key_insight": "Single event: Smart Irrigation Tech Summit 2026 to be Held in Haryana on M…. Diesel=6.7/10, Conf=85%."
+  },
+  {
+    "zone_name": "Thiruvananthapuram, India",
+    "event_count": 1,
+    "total_demand_score": 6.55,
+    "priority": "LOW",
+    "key_insight": "Single event: ‘Krishi Vaibhav 2026’ agri fair to begin in Thiruvananthapur…. Diesel=6.5/10, Conf=85%."
+  },
+  {
+    "zone_name": "Guwahati, India",
+    "event_count": 1,
+    "total_demand_score": 6.55,
+    "priority": "LOW",
+    "key_insight": "Single event: 15th East Himalayan Trade Fair & 2nd East Himalayan Agri Exp…. Diesel=6.5/10, Conf=85%."
   },
   {
     "zone_name": "Kerala, India",
@@ -49,31 +105,24 @@
     "key_insight": "Single event: Key events in Kerala today: Industrial expo, Zakir Hussain p…. Diesel=6.5/10, Conf=82%."
   },
   {
-    "zone_name": "Bhopal, India",
-    "event_count": 1,
-    "total_demand_score": 6.44,
-    "priority": "LOW",
-    "key_insight": "Single event: Ultimate Guide to Events in Bhopal March 2026: Holi Parties,…. Diesel=6.4/10, Conf=85%."
-  },
-  {
     "zone_name": "Jaipur, India",
     "event_count": 1,
     "total_demand_score": 6.36,
     "priority": "LOW",
-    "key_insight": "Single event: Bharat Food & Pack Expo. Diesel=6.4/10, Conf=88%."
+    "key_insight": "Single event: Bharat Food & Pack Expo. Diesel=6.4/10, Conf=91%."
   },
   {
-    "zone_name": "Uttar Pradesh, India",
+    "zone_name": "Maharashtra, India",
     "event_count": 1,
-    "total_demand_score": 6.12,
+    "total_demand_score": 6.0,
     "priority": "LOW",
-    "key_insight": "Single event: BJP chief summons ex-MP Sanjeev Balyan over ‘silence’ during…. Diesel=6.1/10, Conf=85%."
+    "key_insight": "Single event: India: Maharashtra Agri-Input Sector Announces April 27 Shut…. Diesel=6.0/10, Conf=82%."
   },
   {
-    "zone_name": "Patna, India",
+    "zone_name": "Moga, India",
     "event_count": 1,
-    "total_demand_score": 5.22,
+    "total_demand_score": 5.88,
     "priority": "LOW",
-    "key_insight": "Single event: PM roadshow in Patna on Nov 2. Diesel=5.2/10, Conf=85%."
+    "key_insight": "Single event: Farmers march towards Moga; Punjab Govt schedules talks on F…. Diesel=5.9/10, Conf=85%."
   }
 ]

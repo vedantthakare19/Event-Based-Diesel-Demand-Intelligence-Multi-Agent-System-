@@ -1,71 +1,7 @@
 [
   {
-    "event_name": "India inflation likely rose to 3.4% in March 2026: Mint poll",
-    "event_date": "2027-03-20",
-    "location_text": "New Delhi, India",
-    "location_lat_long": {
-      "lat": 28.6139,
-      "lon": 77.209
-    },
-    "event_type": "disaster_response",
-    "source": "india_news_direct",
-    "estimated_scale": 22.28,
-    "estimated_duration_hours": 8.0,
-    "category": "Political / election",
-    "metadata": {
-      "source_channel": "mint_economy",
-      "source_url": "https://www.livemint.com/economy/india-inflation-rate-mint-inflation-poll-11775723471164.html",
-      "retrieval_strategy": "direct_publisher_rss",
-      "date_is_publication_proxy": false,
-      "event_date_source": "extracted_from_text",
-      "event_period_start": null,
-      "event_period_end": null,
-      "event_period_text": null,
-      "source_publication_date": "2026-04-10",
-      "event_name_source": "rss",
-      "location_text_source": "article_html",
-      "all_detected_sources": [
-        "india_news_direct"
-      ],
-      "source_diversity_score": 0,
-      "relevance_score": 7,
-      "enrichment": {
-        "geocode_precision": "city",
-        "category_primary": "Political / election",
-        "subcategories": [
-          "political_rally_election",
-          "social_gathering"
-        ],
-        "source_agent": "enrichment_agent",
-        "nlp_crowd_extracted": null,
-        "nlp_duration_days_extracted": null,
-        "nlp_project_budget_crore": null,
-        "nlp_diesel_signal": {
-          "strength": 0,
-          "signals": [],
-          "dg_sets_mentioned": false
-        },
-        "nlp_organizer": null,
-        "crowd_size_band": "2k-10k",
-        "crowd_size_point_estimate": 5000,
-        "infrastructure_scale_0_10": 5.0,
-        "estimated_duration_hours": 8.0,
-        "composite_scale_0_100": 22.28
-      }
-    },
-    "subcategories": [
-      "political_rally_election",
-      "social_gathering"
-    ],
-    "crowd_size_band": "2k-10k",
-    "crowd_size_point_estimate": 5000,
-    "infrastructure_scale_0_10": 5.0,
-    "geocode_precision": "city",
-    "event_id": 1
-  },
-  {
-    "event_name": "India's growth may slow to 6.6% in FY27 due to West Asia war: World Bank",
-    "event_date": "2027-02-28",
+    "event_name": "RBI allows banks to give loans for FCNR deposits",
+    "event_date": "2027-06-05",
     "location_text": "New Delhi, India",
     "location_lat_long": {
       "lat": 28.6139,
@@ -78,14 +14,14 @@
     "category": "Infrastructure",
     "metadata": {
       "source_channel": "mint_economy",
-      "source_url": "https://www.livemint.com/economy/india-gdp-outlook-fy27-world-bank-report-global-tensions-economic-slowdown-11775660110657.html",
+      "source_url": "https://www.livemint.com/economy/rbi-allows-banks-to-give-loans-for-fcnr-deposits-nri-investors-11782219838855.html",
       "retrieval_strategy": "direct_publisher_rss",
       "date_is_publication_proxy": false,
       "event_date_source": "extracted_from_text",
       "event_period_start": null,
       "event_period_end": null,
       "event_period_text": null,
-      "source_publication_date": "2026-04-08",
+      "source_publication_date": "2026-06-23",
       "event_name_source": "rss",
       "location_text_source": "article_html",
       "all_detected_sources": [
@@ -123,43 +59,44 @@
     "crowd_size_point_estimate": 1000,
     "infrastructure_scale_0_10": 8.0,
     "geocode_precision": "city",
-    "event_id": 2
+    "event_id": 1
   },
   {
-    "event_name": "BJP chief summons ex-MP Sanjeev Balyan over ‘silence’ during Bhagwant Mann’s jibe at PM Modi at UP event",
-    "event_date": "2026-05-20",
-    "location_text": "Uttar Pradesh, India",
+    "event_name": "Udhayanidhi Stalin takes ‘divorce’ swipe at CM Vijay over farmers' protest remarks: 'A wife looking for a husband'",
+    "event_date": "2026-12-20",
+    "location_text": "New Delhi, India",
     "location_lat_long": {
-      "lat": 26.8467,
-      "lon": 80.9462
+      "lat": 28.6139,
+      "lon": 77.209
     },
     "event_type": "agricultural",
     "source": "india_news_direct",
     "estimated_scale": 21.18,
     "estimated_duration_hours": 6.0,
-    "category": "Agricultural",
+    "category": "Agriculture / farmers",
     "metadata": {
       "source_channel": "mint_politics",
-      "source_url": "https://www.livemint.com/politics/news/bjp-chief-summons-ex-mp-sanjeev-balyan-over-silence-during-bhagwant-mann-s-jibe-at-pm-modi-at-up-event-11775181549150.html",
+      "source_url": "https://www.livemint.com/politics/news/udhayanidhi-stalin-takes-divorce-swipe-at-cm-vijay-over-farmers-protest-remarks-a-wife-looking-for-a-husband-tamil-11782284903569.html",
       "retrieval_strategy": "direct_publisher_rss",
       "date_is_publication_proxy": false,
       "event_date_source": "extracted_from_text",
       "event_period_start": null,
       "event_period_end": null,
       "event_period_text": null,
-      "source_publication_date": "2026-04-03",
+      "source_publication_date": "2026-06-24",
       "event_name_source": "rss",
-      "location_text_source": "rss_text",
+      "location_text_source": "article_html",
       "all_detected_sources": [
         "india_news_direct"
       ],
       "source_diversity_score": 0,
-      "relevance_score": 4,
+      "relevance_score": 6,
       "enrichment": {
-        "geocode_precision": "state",
-        "category_primary": "Agricultural",
+        "geocode_precision": "city",
+        "category_primary": "Agriculture / farmers",
         "subcategories": [
-          "type_agricultural"
+          "agriculture_farmer",
+          "social_gathering"
         ],
         "source_agent": "enrichment_agent",
         "nlp_crowd_extracted": null,
@@ -179,45 +116,171 @@
       }
     },
     "subcategories": [
-      "type_agricultural"
+      "agriculture_farmer",
+      "social_gathering"
     ],
     "crowd_size_band": "2k-10k",
     "crowd_size_point_estimate": 4000,
     "infrastructure_scale_0_10": 5.0,
-    "geocode_precision": "state",
-    "event_id": 3
+    "geocode_precision": "city",
+    "event_id": 2
   },
   {
-    "event_name": "Tamil Nadu election 2026: Surrendering State’s rights to Centre is akin to slavery, says Chief Minister Stalin",
-    "event_date": "2026-04-23",
-    "location_text": "Tamil Nadu, India",
+    "event_name": "Bengaluru suburban rail deadline extended from October 2026 to March 2030",
+    "event_date": "2026-10-20",
+    "location_text": "Bengaluru, India",
     "location_lat_long": {
-      "lat": 11.1271,
-      "lon": 78.6569
+      "lat": 12.9716,
+      "lon": 77.5946
     },
-    "event_type": "political",
-    "source": "india_news_direct",
-    "estimated_scale": 28.97,
-    "estimated_duration_hours": 10.0,
-    "category": "Political / election",
+    "event_type": "infrastructure",
+    "source": "government_portals",
+    "estimated_scale": 40.78,
+    "estimated_duration_hours": 8.0,
+    "category": "Infrastructure / procurement",
     "metadata": {
-      "source_channel": "the_hindu_cities",
-      "source_url": "https://www.thehindu.com/elections/tamil-nadu-assembly/tamil-nadu-chief-minister-and-dmk-president-mk-stalin-interview/article70826149.ece",
-      "retrieval_strategy": "direct_publisher_rss",
+      "source_channel": "procurement_news_index",
+      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOazJ6eUs1d1J5TndfeFoxZGM3ZXJuTzFueFUyT3Nmd1l3ellMWF9oR2dfNE5rNDFWbFlJLXZsMkJ0OFV2MmRJb0xpVFU3OHRRT3NmN1hxcURkRFN3ZEdJTGVoYW84X0xsYTVUbFdUMm02ZXBEYnBORExwdEgzV2Z0ZkJmbno4R1lPNmRXbXFGUFJZQjQ5VmItaC0yYXF6aHlXZXEyYWdwTkRJUGtMQTNibXFxSEhHVV9tZVJvekJ2c9IBxAFBVV95cUxQRnBKMHpOTDdPR0pxR1dRN01JMTliMTZsSHU1M2kyblBncUsxazZpMzdkZTZfZUhUMTJ1dUI2Y3B5V3FMVW1kMG40NGE5X09OdTB1cDl1cjNBNjdVejVBYWlNb3NCQWJPdmd4aVFJaVVxVExMVFEyZWlMZk5OaXhnZjN5S0o0VlR2RmxzNVg3LUk2UjhLdXk2WTdoTnFYcDdROGlHMl9rRzJJd1pyejJHT3djSUdLbXlsMDhhbmhUUkZYR2wx?oc=5",
+      "retrieval_strategy": "google_news_rss_tender_query",
       "date_is_publication_proxy": false,
       "event_date_source": "extracted_from_text",
       "event_period_start": null,
       "event_period_end": null,
       "event_period_text": null,
-      "source_publication_date": "2026-04-13",
+      "source_publication_date": "2026-01-19",
       "event_name_source": "rss",
       "location_text_source": "rss_text",
       "all_detected_sources": [
-        "india_news_direct"
+        "government_portals"
       ],
-      "alt_source_channel": "the_hindu_national",
-      "source_diversity_score": 0,
-      "relevance_score": 7,
+      "source_diversity_score": 1,
+      "relevance_score": 6,
+      "enrichment": {
+        "geocode_precision": "city",
+        "category_primary": "Infrastructure / procurement",
+        "subcategories": [
+          "infrastructure_tender",
+          "social_gathering"
+        ],
+        "source_agent": "enrichment_agent",
+        "nlp_crowd_extracted": null,
+        "nlp_duration_days_extracted": null,
+        "nlp_project_budget_crore": null,
+        "nlp_diesel_signal": {
+          "strength": 0,
+          "signals": [],
+          "dg_sets_mentioned": false
+        },
+        "nlp_organizer": null,
+        "crowd_size_band": "2k-10k",
+        "crowd_size_point_estimate": 5000,
+        "infrastructure_scale_0_10": 8.0,
+        "estimated_duration_hours": 8.0,
+        "composite_scale_0_100": 40.78
+      }
+    },
+    "subcategories": [
+      "infrastructure_tender",
+      "social_gathering"
+    ],
+    "crowd_size_band": "2k-10k",
+    "crowd_size_point_estimate": 5000,
+    "infrastructure_scale_0_10": 8.0,
+    "geocode_precision": "city",
+    "event_id": 3
+  },
+  {
+    "event_name": "ECI announces 2026 Tamil Nadu Assembly poll schedule, voting on April 23, counting on May 4",
+    "event_date": "2027-04-23",
+    "location_text": "Tamil Nadu, India",
+    "location_lat_long": {
+      "lat": 11.1271,
+      "lon": 78.6569
+    },
+    "event_type": "social",
+    "source": "social_events",
+    "estimated_scale": 21.58,
+    "estimated_duration_hours": 6.0,
+    "category": "Political / election",
+    "metadata": {
+      "source_channel": "social_signal_proxy_from_news",
+      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZHZKR3VpcUlLY1plRGlVTnhaLWF6YUpkUklaNWhQTWJqVnlMNHhxNTJmeXZPYlNubmlucG4xNDlWVWkwX2paTFpLdFUzMHlrbnlCbnNUV19WTTR4MmowZnA1ckxObEtmd1MzWGhRc3dSSHpXaHhNN043QUtUY1FicUY1bW9ZbTYzU2dTSGV0UFpMSUhsWl9ZR2ZfeHZaWGs5QTlBYmoxWnNqVlIxQW1yaWhHQmkxa2RQd3NRRlB5S0Ztb1ZhZEJtdjJ30gHXAUFVX3lxTE0zM1NUSzREakhsS2F4WVBsbE9NZEhkcGZfR0w0QUg5S0RGTlpvVWkwaENTcW9QeVlfTExDSmw5Vk9MTFYxcXYwQURFQ182VEVmTHNQVmx6cTM2VGQzTGtjYWVaYlBDZHJQTXpET2xjWWc4ZXIzWXBhakdydnh6NlJ4Ry0zSXhTTEEtajV3VElKcGpYVTNrWHlBMjNXVllMOFNqaXdBMjdlNHpsS1hJZGx6YjRBWVpQTXNZWE52dkR4RjV4SFhBaDRsQ1RrVl80dWYzelJrd0pz?oc=5",
+      "retrieval_strategy": "google_news_rss_keyword_signal",
+      "date_is_publication_proxy": false,
+      "event_date_source": "extracted_from_text",
+      "event_period_start": null,
+      "event_period_end": null,
+      "event_period_text": null,
+      "source_publication_date": "2026-03-15",
+      "event_name_source": "rss",
+      "location_text_source": "rss_text",
+      "all_detected_sources": [
+        "social_events"
+      ],
+      "source_diversity_score": 1,
+      "relevance_score": 4,
+      "enrichment": {
+        "geocode_precision": "state",
+        "category_primary": "Political / election",
+        "subcategories": [
+          "political_rally_election"
+        ],
+        "source_agent": "enrichment_agent",
+        "nlp_crowd_extracted": null,
+        "nlp_duration_days_extracted": null,
+        "nlp_project_budget_crore": null,
+        "nlp_diesel_signal": {
+          "strength": 0,
+          "signals": [],
+          "dg_sets_mentioned": false
+        },
+        "nlp_organizer": null,
+        "crowd_size_band": "2k-10k",
+        "crowd_size_point_estimate": 5000,
+        "infrastructure_scale_0_10": 5.0,
+        "estimated_duration_hours": 6.0,
+        "composite_scale_0_100": 21.58
+      }
+    },
+    "subcategories": [
+      "political_rally_election"
+    ],
+    "crowd_size_band": "2k-10k",
+    "crowd_size_point_estimate": 5000,
+    "infrastructure_scale_0_10": 5.0,
+    "geocode_precision": "state",
+    "event_id": 4
+  },
+  {
+    "event_name": "West Bengal Election Campaign Intensifies Ahead of April 29 Phase 2 Polling",
+    "event_date": "2027-04-29",
+    "location_text": "West Bengal, India",
+    "location_lat_long": {
+      "lat": 22.9868,
+      "lon": 87.855
+    },
+    "event_type": "political",
+    "source": "social_events",
+    "estimated_scale": 28.97,
+    "estimated_duration_hours": 10.0,
+    "category": "Political / election",
+    "metadata": {
+      "source_channel": "social_signal_proxy_from_news",
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYWZEMkRtYXNlYmI0ZDBYX2t4aGtRNWk1anpSNGV6SUg1NkQxblJNNGFXejVWWExJcDlxUDdHQXdvMER5OV84SWlhTm9SOENuTHVrZDhVMzRUZkw2OUE2RUw3cElFVEVXOG00YXl0Ny1MZW5zcUE3SklrZU9qQzFBZ1hNMWhuQVdUQ0p3VmhtUS0wZ0RPWHg2R1dlY2dkbHh3endN?oc=5",
+      "retrieval_strategy": "google_news_rss_keyword_signal",
+      "date_is_publication_proxy": false,
+      "event_date_source": "extracted_from_text",
+      "event_period_start": null,
+      "event_period_end": null,
+      "event_period_text": null,
+      "source_publication_date": "2026-04-25",
+      "event_name_source": "rss",
+      "location_text_source": "rss_text",
+      "all_detected_sources": [
+        "social_events"
+      ],
+      "source_diversity_score": 1,
+      "relevance_score": 10,
       "enrichment": {
         "geocode_precision": "state",
         "category_primary": "Political / election",
@@ -248,43 +311,43 @@
     "crowd_size_point_estimate": 5000,
     "infrastructure_scale_0_10": 5.0,
     "geocode_precision": "state",
-    "event_id": 4
+    "event_id": 5
   },
   {
-    "event_name": "Kerala To Hold First Kumbh Mela: Mega Religious Gathering In Malappuram From January 18",
-    "event_date": "2027-01-18",
-    "location_text": "Malappuram, India",
+    "event_name": "Farmers march towards Moga; Punjab Govt schedules talks on February 20",
+    "event_date": "2027-02-20",
+    "location_text": "Moga, India",
     "location_lat_long": {
-      "lat": 11.051,
-      "lon": 76.0711
+      "lat": 30.8242,
+      "lon": 75.1686
     },
-    "event_type": "religious",
-    "source": "general_events",
-    "estimated_scale": 62.97,
-    "estimated_duration_hours": 10.0,
-    "category": "Religious / festival",
+    "event_type": "agricultural",
+    "source": "social_events",
+    "estimated_scale": 21.58,
+    "estimated_duration_hours": 6.0,
+    "category": "Agriculture / farmers",
     "metadata": {
-      "source_channel": "news_and_listing",
-      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOLU1MeEVZUjRfSFY5bkZCMENvcTROTUxtXzE5R3NVR05zNHN1NndMNTJXeTk4a3R0MFR6WUkzVVRuVVE2TWhvRWp0bzF4NXJ5NDl5WDhuOHZBejBqR1JQWnpHTnVDaHUtYklJZ1F0cDFKOVN2bjZ3Q1RkejZNdlZ4UGdNMkpBek5rX0gtNExMdUtEZTVJRjFoNi1EN0toRzFEREpWWTlUWnFxaThqS3NaaDcyQUJIckw2WTRr?oc=5",
-      "retrieval_strategy": "google_news_rss_with_user_agent_rotation",
+      "source_channel": "social_signal_proxy_from_news",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcHJZTXUyVUlOc0pLV3FFekNqZGtaUnlIR0ZzZGlpazI1VUZFQVFIRUotaVV3TmN3WWdNMW9IS2EwUEZFd0NKMFJxTFRtNFE1T3VJY2dYMW9FV3lIb0Z2eTJmU01fN2dfOTdjbUVkMzV5eU9XNVBic0h4SjJreXZkT19mMmxKWVB1c1NOenhaQklvTlBDbVVoSWcwZVU1QWJUd0RQc0llb1I5cHpLSFFDaVVQNNIBtwFBVV95cUxQSlhZWGhGQ3dGWVYyNGZEWWYxZzQwSUJVU3FmUmllVXVkQV92S3pEdkJvUjJHNzRyTjBmaEFob0kzYlVhTXZMOERUTUhaRE1WOHF3ejVSUkl4OVFNc3hZYno5ZnpuSlFKcm9DX2RKRlcwcnVzeTFyOGFiNlhMU2JUdHRfalcxN3JQdHBYV0FScUkwaHlfdnZTV3E5Qzg3WFp5ZkU3UWF2b2NSNklSZGdfS1loZHVZZ1k?oc=5",
+      "retrieval_strategy": "google_news_rss_keyword_signal",
       "date_is_publication_proxy": false,
       "event_date_source": "extracted_from_text",
       "event_period_start": null,
       "event_period_end": null,
       "event_period_text": null,
-      "source_publication_date": "2025-11-07",
+      "source_publication_date": "2026-02-17",
       "event_name_source": "rss",
       "location_text_source": "rss_text",
       "all_detected_sources": [
-        "general_events"
+        "social_events"
       ],
       "source_diversity_score": 1,
-      "relevance_score": 7,
+      "relevance_score": 5,
       "enrichment": {
         "geocode_precision": "city",
-        "category_primary": "Religious / festival",
+        "category_primary": "Agriculture / farmers",
         "subcategories": [
-          "religious_festival",
+          "agriculture_farmer",
           "social_gathering"
         ],
         "source_agent": "enrichment_agent",
@@ -297,234 +360,46 @@
           "dg_sets_mentioned": false
         },
         "nlp_organizer": null,
-        "crowd_size_band": "50k+",
-        "crowd_size_point_estimate": 75000,
-        "infrastructure_scale_0_10": 7.0,
-        "estimated_duration_hours": 10.0,
-        "composite_scale_0_100": 62.97
-      }
-    },
-    "subcategories": [
-      "religious_festival",
-      "social_gathering"
-    ],
-    "crowd_size_band": "50k+",
-    "crowd_size_point_estimate": 75000,
-    "infrastructure_scale_0_10": 7.0,
-    "geocode_precision": "city",
-    "event_id": 5
-  },
-  {
-    "event_name": "Key events in Kerala today: Industrial expo, Zakir Hussain painting exhibition mark Jan 18",
-    "event_date": "2027-01-18",
-    "location_text": "Kerala, India",
-    "location_lat_long": {
-      "lat": 10.8505,
-      "lon": 76.2711
-    },
-    "event_type": "general",
-    "source": "general_events",
-    "estimated_scale": 28.58,
-    "estimated_duration_hours": 6.0,
-    "category": "Trade fair / expo",
-    "metadata": {
-      "source_channel": "news_and_listing",
-      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdFppX2t0TXlSZHJZLUFpcm1yRkVDV2tqSFdXMWVOSmVDRGNhTm1aYzg5WmxsS0ZaWXNqS2tjZm1qR0FXU1Z3VnpmMWZ3aURLSmxMOXpmeTBsV1N2aE1sbzFtdEJ5dEY3TXVjNmx2MGRNRlgzT1gxRzUtUE1lYXZzWThBSkNrX3RXSU9PQzJkRTNrZGRQLUVSN09TSy1IMHZWeHJ1R2dWdTE5cVBrVGR3d2dtYU9EekJMZTZrbjNxTmsxUQ?oc=5",
-      "retrieval_strategy": "google_news_rss_with_user_agent_rotation",
-      "date_is_publication_proxy": false,
-      "event_date_source": "extracted_from_text",
-      "event_period_start": null,
-      "event_period_end": null,
-      "event_period_text": null,
-      "source_publication_date": "2026-01-18",
-      "event_name_source": "rss",
-      "location_text_source": "rss_text",
-      "all_detected_sources": [
-        "general_events"
-      ],
-      "source_diversity_score": 1,
-      "relevance_score": 4,
-      "enrichment": {
-        "geocode_precision": "state",
-        "category_primary": "Trade fair / expo",
-        "subcategories": [
-          "trade_expo"
-        ],
-        "source_agent": "enrichment_agent",
-        "nlp_crowd_extracted": null,
-        "nlp_duration_days_extracted": null,
-        "nlp_project_budget_crore": null,
-        "nlp_diesel_signal": {
-          "strength": 0,
-          "signals": [],
-          "dg_sets_mentioned": false
-        },
-        "nlp_organizer": null,
         "crowd_size_band": "2k-10k",
         "crowd_size_point_estimate": 5000,
-        "infrastructure_scale_0_10": 7.0,
+        "infrastructure_scale_0_10": 5.0,
         "estimated_duration_hours": 6.0,
-        "composite_scale_0_100": 28.58
+        "composite_scale_0_100": 21.58
       }
     },
     "subcategories": [
-      "trade_expo"
+      "agriculture_farmer",
+      "social_gathering"
     ],
     "crowd_size_band": "2k-10k",
     "crowd_size_point_estimate": 5000,
-    "infrastructure_scale_0_10": 7.0,
-    "geocode_precision": "state",
+    "infrastructure_scale_0_10": 5.0,
+    "geocode_precision": "city",
     "event_id": 6
   },
   {
-    "event_name": "Bharat Food & Pack Expo",
-    "event_date": "2026-07-20",
-    "location_text": "Jaipur, India",
+    "event_name": "Kolkata Police bans 'victory processions, rally, or public celebration' on May 4 for Bengal votes counting",
+    "event_date": "2027-05-04",
+    "location_text": "Kolkata, India",
     "location_lat_long": {
-      "lat": 26.9124,
-      "lon": 75.7873
+      "lat": 22.5726,
+      "lon": 88.3639
     },
-    "event_type": "general",
-    "source": "general_events",
-    "estimated_scale": 28.58,
-    "estimated_duration_hours": 6.0,
-    "category": "Trade fair / expo",
-    "metadata": {
-      "source_channel": "news_and_listing",
-      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcGQzcXlVM2xkd0hIMVROS3VkY1ZMck9laUEzNG8tc3lOTEpoTWt6WlF1cGU3aFMtZWVLV1U2WUZJMkhYandXWFpSWDBVcVJnT09zNjMwUFNrN2ZxS1dnZXVUVmw2ZWFMNjduVGkyMGpITDBJcXZoVE1uLWNWU1NLUmI0SlNvcFZaRDRuZlNORVVxMURDNmRzcjZiQdIBqAFBVV95cUxPWjFqSzdINlVvanY0NVdzS25LajlnZWR4c3M3aExVQ3FSYS11a242QzNLTzJLYi1UUWRBSjJOOVY5QTl6MEx1WGlRNEpDUzR0Z3o3THRNb3pIOThyZkctemU1aDRNaXhuWnF2ODhZRUhpUnM2eHVsZVdUSkdUY203ai10SmJSVlFiMWQyZURnRDB2cW5wTzA5WnBXYUI2QjZ0N1hNanExV2Y?oc=5",
-      "retrieval_strategy": "google_news_rss_with_user_agent_rotation",
-      "date_is_publication_proxy": false,
-      "event_date_source": "extracted_from_text",
-      "event_period_start": null,
-      "event_period_end": null,
-      "event_period_text": null,
-      "source_publication_date": "2026-01-20",
-      "event_name_source": "rss",
-      "location_text_source": "rss_text",
-      "all_detected_sources": [
-        "general_events"
-      ],
-      "source_diversity_score": 1,
-      "relevance_score": 3,
-      "enrichment": {
-        "geocode_precision": "city",
-        "category_primary": "Trade fair / expo",
-        "subcategories": [
-          "trade_expo"
-        ],
-        "source_agent": "enrichment_agent",
-        "nlp_crowd_extracted": null,
-        "nlp_duration_days_extracted": null,
-        "nlp_project_budget_crore": null,
-        "nlp_diesel_signal": {
-          "strength": 0,
-          "signals": [],
-          "dg_sets_mentioned": false
-        },
-        "nlp_organizer": null,
-        "crowd_size_band": "2k-10k",
-        "crowd_size_point_estimate": 5000,
-        "infrastructure_scale_0_10": 7.0,
-        "estimated_duration_hours": 6.0,
-        "composite_scale_0_100": 28.58
-      }
-    },
-    "subcategories": [
-      "trade_expo"
-    ],
-    "crowd_size_band": "2k-10k",
-    "crowd_size_point_estimate": 5000,
-    "infrastructure_scale_0_10": 7.0,
-    "geocode_precision": "city",
-    "event_id": 7
-  },
-  {
-    "event_name": "PM roadshow in Patna on Nov 2",
-    "event_date": "2026-11-02",
-    "location_text": "Patna, India",
-    "location_lat_long": {
-      "lat": 25.5941,
-      "lon": 85.1376
-    },
-    "event_type": "social",
+    "event_type": "political",
     "source": "social_events",
-    "estimated_scale": 20.06,
-    "estimated_duration_hours": 6.0,
+    "estimated_scale": 28.97,
+    "estimated_duration_hours": 10.0,
     "category": "Political / election",
     "metadata": {
       "source_channel": "social_signal_proxy_from_news",
-      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSE5sLUh0cHVRSWNKNUc1RlZLQUVEWnBQcUZIeUc1RnpYRVdnZU0tbnBXYVA0R2Rra0VXVHlNcHBKQ29tTWxVTEg0VWVRcE9mbHp3VGpnNC12NXlBSTdBejBybWZ1aW9BOV9sbTJDaWZNcUoyZGQxa1dUTWFNU1lrRmhNaVRfczJyVHdZTGExRnFHMXFIYS0xRTBXcG10QldjZTJmdNIBqgFBVV95cUxOaXQyb3cxZElMYjFCeWFwZk4zc3Y5ZzlUSVJUMUZ3T1RWajJSSDQybHhzN0ctaEUwSEpiLVhtNUwyUlhSZVhfUEZUNDJUeHdCVnh1eVVJNDJfM1JqdmxtTUtjM1NFa3A4eHE5d0ZUbVdiSTZOTWRCNVNKS1Z3el8xVkI0TzhtVXRCOExpT0ZhVjYyT3pFY2NVbU9FcW56aXVOb0pBRlR1QTRLZw?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNNVJWZTQzb2xGQ3NrTEJfb3RUX2l3Qy1uYi1NcXZJNllHS3JZTEpldzVFTEVxWlZIVGtwUVp0NHozNnZWX0dORGJ5VFhmTGdXTGVuTlgzQXctWDhnVFlfV20zeTdIdmdIcnplWlhVM1ZUUmdROVl2RHBpUlRFSDF2YjZiS2ROLTBGSzR3RE1xaU4yZ1VyWEpQaFl1Q21uUkJDRzRMNlp4c0d2bHBRX1ZSeWs1aWhGSEVBV0loY2JtTldOcnk4aXUweHVpeGcybnduVU91eXhrM0QyU3ZmQklrSjJ5eGt6bWlNR25vblYtTy1ONTk5M3VZaHpEdkRqcWNSbkxyZmZpbWlYZlphdV9VVHdpT1NJSXdES3JfN2Q2UnJydmJrSXp5eDFoTFA0R2vSAbQCQVVfeXFMTjZySVhOX3pjbDFxbEtKOF8yOUZuZ091b0JtM2hKdnRwcWs5Q0dvdGhxcUNqbzVKaWxVQjFFOTJiZnNCV0tPa1I5bVM5bW4zOTV1Wkh4cjhKdlgwRlBOVGZqczNzTVdURXBWOF9lTUhfMzl2czJhTU5rb1lxU1BBX3pGbmNTaXdwUFNtMGMwUVYzcm0wSVgzVkRYelBJNmV2YWZ1VjdLekVVbFVxMTVQS0dJRUhJUU9fSHU1VFdEUXViS3kzUWpzMUpQT1NseU9za3BOeXBIdlBKVHZuaGEySndwR3pIZXE4QlVaY1pWQTM0TnF4SHJaTW9RWDdxbHo4UWUycVNZTVpKN19ld0JZSkkyYjZvb0tRajhrR0hCUUppamkzTFBxeFk4RnVPaTN0bnFNbHg?oc=5",
       "retrieval_strategy": "google_news_rss_keyword_signal",
       "date_is_publication_proxy": false,
       "event_date_source": "extracted_from_text",
       "event_period_start": null,
       "event_period_end": null,
       "event_period_text": null,
-      "source_publication_date": "2025-10-26",
-      "event_name_source": "rss",
-      "location_text_source": "rss_text",
-      "all_detected_sources": [
-        "social_events"
-      ],
-      "source_diversity_score": 1,
-      "relevance_score": 4,
-      "enrichment": {
-        "geocode_precision": "city",
-        "category_primary": "Political / election",
-        "subcategories": [
-          "political_rally_election",
-          "trade_expo"
-        ],
-        "source_agent": "enrichment_agent",
-        "nlp_crowd_extracted": null,
-        "nlp_duration_days_extracted": null,
-        "nlp_project_budget_crore": null,
-        "nlp_diesel_signal": {
-          "strength": 0,
-          "signals": [],
-          "dg_sets_mentioned": false
-        },
-        "nlp_organizer": null,
-        "crowd_size_band": "500-2k",
-        "crowd_size_point_estimate": 1200,
-        "infrastructure_scale_0_10": 5.0,
-        "estimated_duration_hours": 6.0,
-        "composite_scale_0_100": 20.06
-      }
-    },
-    "subcategories": [
-      "political_rally_election",
-      "trade_expo"
-    ],
-    "crowd_size_band": "500-2k",
-    "crowd_size_point_estimate": 1200,
-    "infrastructure_scale_0_10": 5.0,
-    "geocode_precision": "city",
-    "event_id": 8
-  },
-  {
-    "event_name": "Ultimate Guide to Events in Bhopal March 2026: Holi Parties, Conferences, Festivals, TEDx Talks, and More",
-    "event_date": "2027-03-20",
-    "location_text": "Bhopal, India",
-    "location_lat_long": {
-      "lat": 23.2599,
-      "lon": 77.4126
-    },
-    "event_type": "religious",
-    "source": "social_events",
-    "estimated_scale": 27.97,
-    "estimated_duration_hours": 10.0,
-    "category": "Religious / festival",
-    "metadata": {
-      "source_channel": "social_signal_proxy_from_news",
-      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbVdJZF9BM0ltN3pmVmJIdEd0R3J5UUkyZUZZUXBaODJ1azJ1YndteUJVQmxoSm94VVZ2amd0SFhSVVFHMEhaTGVZNzk3SS1GS2hjN1NwaXdoVmtIenh5ZEsxOFJPbHBzTmxXYkl0aUZSUWpNbEVvQ28yTTRZNlI5TG9ua0pRdndXQnIxeE52YktLNnRVVWpiVVZ4VnZtTnBGdXMxR0Z1dFg2R3FNd096WEpoLXdCYVVabUdRZ2Ewaw?oc=5",
-      "retrieval_strategy": "google_news_rss_keyword_signal",
-      "date_is_publication_proxy": false,
-      "event_date_source": "extracted_from_text",
-      "event_period_start": null,
-      "event_period_end": null,
-      "event_period_text": null,
-      "source_publication_date": "2026-02-28",
+      "source_publication_date": "2026-05-04",
       "event_name_source": "rss",
       "location_text_source": "rss_text",
       "all_detected_sources": [
@@ -534,9 +409,385 @@
       "relevance_score": 6,
       "enrichment": {
         "geocode_precision": "city",
-        "category_primary": "Religious / festival",
+        "category_primary": "Political / election",
         "subcategories": [
-          "religious_festival",
+          "political_rally_election"
+        ],
+        "source_agent": "enrichment_agent",
+        "nlp_crowd_extracted": null,
+        "nlp_duration_days_extracted": null,
+        "nlp_project_budget_crore": null,
+        "nlp_diesel_signal": {
+          "strength": 0,
+          "signals": [],
+          "dg_sets_mentioned": false
+        },
+        "nlp_organizer": null,
+        "crowd_size_band": "2k-10k",
+        "crowd_size_point_estimate": 5000,
+        "infrastructure_scale_0_10": 5.0,
+        "estimated_duration_hours": 10.0,
+        "composite_scale_0_100": 28.97
+      }
+    },
+    "subcategories": [
+      "political_rally_election"
+    ],
+    "crowd_size_band": "2k-10k",
+    "crowd_size_point_estimate": 5000,
+    "infrastructure_scale_0_10": 5.0,
+    "geocode_precision": "city",
+    "event_id": 7
+  },
+  {
+    "event_name": "PM Modi to inaugurate development projects, address BJP rally in Hyderabad on May 10",
+    "event_date": "2027-05-10",
+    "location_text": "Hyderabad, India",
+    "location_lat_long": {
+      "lat": 17.385,
+      "lon": 78.4867
+    },
+    "event_type": "political",
+    "source": "social_events",
+    "estimated_scale": 28.97,
+    "estimated_duration_hours": 10.0,
+    "category": "Political / election",
+    "metadata": {
+      "source_channel": "social_signal_proxy_from_news",
+      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaG1wSjAyMlV0bHg1cVh1QzBqc2hvdDQ0amllb3pJby1tc2xZenFJNnk3eFpHNWJTbEQwOTVOenZlSE9acVdmSm9VN3M2VDk0Qm4xY0Fkbnh0VEJBWHllbVlVMGZweTVLOHpNVlp1SzZXMTR5ZFc0Mk9YZVhNelUzdDRWbTZ3RWVEb0FIVE9MYWdYODhWcFZkaldHTnozc1MyNG9HNEFtRXhvVVJXaGhCNmFUUXpPaGNvemhTOWpXMzhyMU1SWUkxV1hYdzBTTm1PSmc?oc=5",
+      "retrieval_strategy": "google_news_rss_keyword_signal",
+      "date_is_publication_proxy": false,
+      "event_date_source": "extracted_from_text",
+      "event_period_start": null,
+      "event_period_end": null,
+      "event_period_text": null,
+      "source_publication_date": "2026-05-09",
+      "event_name_source": "rss",
+      "location_text_source": "rss_text",
+      "all_detected_sources": [
+        "social_events"
+      ],
+      "source_diversity_score": 1,
+      "relevance_score": 8,
+      "enrichment": {
+        "geocode_precision": "city",
+        "category_primary": "Political / election",
+        "subcategories": [
+          "political_rally_election"
+        ],
+        "source_agent": "enrichment_agent",
+        "nlp_crowd_extracted": null,
+        "nlp_duration_days_extracted": null,
+        "nlp_project_budget_crore": null,
+        "nlp_diesel_signal": {
+          "strength": 0,
+          "signals": [],
+          "dg_sets_mentioned": false
+        },
+        "nlp_organizer": null,
+        "crowd_size_band": "2k-10k",
+        "crowd_size_point_estimate": 5000,
+        "infrastructure_scale_0_10": 5.0,
+        "estimated_duration_hours": 10.0,
+        "composite_scale_0_100": 28.97
+      }
+    },
+    "subcategories": [
+      "political_rally_election"
+    ],
+    "crowd_size_band": "2k-10k",
+    "crowd_size_point_estimate": 5000,
+    "infrastructure_scale_0_10": 5.0,
+    "geocode_precision": "city",
+    "event_id": 8
+  },
+  {
+    "event_name": "West Bengal Elections 2026: When is dry day in Kolkata- before 23 or 29 April? Know what ECI said",
+    "event_date": "2027-04-29",
+    "location_text": "Kolkata, India",
+    "location_lat_long": {
+      "lat": 22.5726,
+      "lon": 88.3639
+    },
+    "event_type": "political",
+    "source": "social_events",
+    "estimated_scale": 28.97,
+    "estimated_duration_hours": 10.0,
+    "category": "Political / election",
+    "metadata": {
+      "source_channel": "social_signal_proxy_from_news",
+      "source_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPVVNFbGM5N2tmU09wYXA3Uk5naC1ocFZ4LVJZVVdubVdxX3pPWlNmR1VqMmVxLUluYlFsb3R6S1dqSGoxYjc0XzQzT1BqTVNyVTZOd3I3a0lnbHU3Rm5kU3dHWWxGY1M5NnRFUE5OcDdSR0dBQVc0S0ZGaUltMmI3amFmdS13cTZoRUJaNEo1ZndDM3N0WjlNOGFKV3pQWEQwREZ3VFZDbm84bzZmUXpfY0s5emQ0akhtUnRnYW1pUjh4SlFHRWFkM1o5MUp6dnZZcWFaVmV4c05WZ1NJNFZlSUY4RndfMHNueWhPS0dDNGQzV2E1eW5tSThxX3DSAYICQVVfeXFMTUlsQkZ1WkNsNG5GMlhqX1kyX3JLZy0zZVFwdzk1cnBTcmlPdDBJTUQwanZxYVJSTGt4NjRid05LazNoeHhyWkRfWXphTjNvOEtHNnhaaW4yUjNXay14YjF5eFEyRi16cm1uUTNnM3V4OHY4bXNqbWVRNFBtWnZXYnNianBjNkxUc2RMdWUzeEI4a1ZvS0VuTHBxY3JrTXByaWdTYnU1bVdBRTkwYURxY3NNX3NwMnNlZTJycjBVN1VqWW1pcFcwV0lpYVlvUlkyQ0ZuUFB6TS1tREdQUE1PSzFpdkEtbWJqaXdlTjlHSFA2QkZuNUxGY2Z4UUEwSXA4REl3?oc=5",
+      "retrieval_strategy": "google_news_rss_keyword_signal",
+      "date_is_publication_proxy": false,
+      "event_date_source": "extracted_from_text",
+      "event_period_start": null,
+      "event_period_end": null,
+      "event_period_text": null,
+      "source_publication_date": "2026-04-21",
+      "event_name_source": "rss",
+      "location_text_source": "rss_text",
+      "all_detected_sources": [
+        "social_events"
+      ],
+      "source_diversity_score": 1,
+      "relevance_score": 6,
+      "enrichment": {
+        "geocode_precision": "city",
+        "category_primary": "Political / election",
+        "subcategories": [
+          "political_rally_election"
+        ],
+        "source_agent": "enrichment_agent",
+        "nlp_crowd_extracted": null,
+        "nlp_duration_days_extracted": null,
+        "nlp_project_budget_crore": null,
+        "nlp_diesel_signal": {
+          "strength": 0,
+          "signals": [],
+          "dg_sets_mentioned": false
+        },
+        "nlp_organizer": null,
+        "crowd_size_band": "2k-10k",
+        "crowd_size_point_estimate": 5000,
+        "infrastructure_scale_0_10": 5.0,
+        "estimated_duration_hours": 10.0,
+        "composite_scale_0_100": 28.97
+      }
+    },
+    "subcategories": [
+      "political_rally_election"
+    ],
+    "crowd_size_band": "2k-10k",
+    "crowd_size_point_estimate": 5000,
+    "infrastructure_scale_0_10": 5.0,
+    "geocode_precision": "city",
+    "event_id": 9
+  },
+  {
+    "event_name": "Outlook Magazine Khela Hobe?: West Bengal Elections 2026 and BJP vs Mamata Banerjee Battle | 11 May",
+    "event_date": "2027-05-11",
+    "location_text": "West Bengal, India",
+    "location_lat_long": {
+      "lat": 22.9868,
+      "lon": 87.855
+    },
+    "event_type": "political",
+    "source": "social_events",
+    "estimated_scale": 28.97,
+    "estimated_duration_hours": 10.0,
+    "category": "Political / election",
+    "metadata": {
+      "source_channel": "social_signal_proxy_from_news",
+      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NUXY3c19UdXl0Q25aanZkZnVrMmgtVHBrTEVYR25YazdGTGtpNXlycy1fdU81MDJ2cXpkZkg0VGNRTkNURVFEeXlheWIxVDZERTIwQWsyYnhxeEFTSHc?oc=5",
+      "retrieval_strategy": "google_news_rss_keyword_signal",
+      "date_is_publication_proxy": false,
+      "event_date_source": "extracted_from_text",
+      "event_period_start": null,
+      "event_period_end": null,
+      "event_period_text": null,
+      "source_publication_date": "2026-05-11",
+      "event_name_source": "rss",
+      "location_text_source": "rss_text",
+      "all_detected_sources": [
+        "social_events"
+      ],
+      "source_diversity_score": 1,
+      "relevance_score": 6,
+      "enrichment": {
+        "geocode_precision": "state",
+        "category_primary": "Political / election",
+        "subcategories": [
+          "political_rally_election"
+        ],
+        "source_agent": "enrichment_agent",
+        "nlp_crowd_extracted": null,
+        "nlp_duration_days_extracted": null,
+        "nlp_project_budget_crore": null,
+        "nlp_diesel_signal": {
+          "strength": 0,
+          "signals": [],
+          "dg_sets_mentioned": false
+        },
+        "nlp_organizer": null,
+        "crowd_size_band": "2k-10k",
+        "crowd_size_point_estimate": 5000,
+        "infrastructure_scale_0_10": 5.0,
+        "estimated_duration_hours": 10.0,
+        "composite_scale_0_100": 28.97
+      }
+    },
+    "subcategories": [
+      "political_rally_election"
+    ],
+    "crowd_size_band": "2k-10k",
+    "crowd_size_point_estimate": 5000,
+    "infrastructure_scale_0_10": 5.0,
+    "geocode_precision": "state",
+    "event_id": 10
+  },
+  {
+    "event_name": "‘Krishi Vaibhav 2026’ agri fair to begin in Thiruvananthapuram on May 15",
+    "event_date": "2027-05-15",
+    "location_text": "Thiruvananthapuram, India",
+    "location_lat_long": {
+      "lat": 8.5241,
+      "lon": 76.9366
+    },
+    "event_type": "agricultural",
+    "source": "social_events",
+    "estimated_scale": 28.58,
+    "estimated_duration_hours": 6.0,
+    "category": "Agriculture / farmers",
+    "metadata": {
+      "source_channel": "social_signal_proxy_from_news",
+      "source_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNa2xCbHBsTGM4cGtSalFWbDI2aEFfcVNKNjNQbTNDZWhBNXFCTzA2dV9Db29KZ1ppWnlzX1F1eUVsM05DNzl4bnlOUVF1Z1NoZnlfV2NaV0JFTUlJZjRfWmx6ZXdhLTZiV2hWYnZ5NXVsQkJhQjZwYkxNNTlqbHFqZzZ3eE5YSG5aZXRJbVp1VVRuYWRobFFYTkItRmFkZEFLVU5SMkhPaGlWS3BXX3JKY1JMajZWYjMwSmtyZjRKVENmSllhZHpYQ0lTdEg2RjEyVFhhTUkxOXd0WEZmNEVwYjR4dzZ1TVVaZ2NWX9IB8gFBVV95cUxPSEFfTlYzbWV2S1ZjdXlPV2xWNkFnVm5SY1BRdDBqOUpKNXRCa1ZPUUw3M1dnWWRLUkE0M0xCNEhtRGxJS1R3UUhEb1dmTVZqRXRkS3NDRy03RzVpZzl1ZHFFVDdsZ2NkbmFzT0dkMUlZQTB5UkZfX2tPOVJFRk5ZekZqY1U1cWJnZ2ZTNDdrdzZMRm84UmgxWC1HTHhURzVPRkxBclVWOFVUTjBvTUpXNnlqc2JjdncyWWxhOUVLUlA0bFhBVFhqaTVXajE1aFdnaV9CWDJlS1VvWUh6VWZkaGw3VWpKVk1MQkRjN2ZMd2dZQQ?oc=5",
+      "retrieval_strategy": "google_news_rss_keyword_signal",
+      "date_is_publication_proxy": false,
+      "event_date_source": "extracted_from_text",
+      "event_period_start": null,
+      "event_period_end": null,
+      "event_period_text": null,
+      "source_publication_date": "2026-04-22",
+      "event_name_source": "rss",
+      "location_text_source": "rss_text",
+      "all_detected_sources": [
+        "social_events"
+      ],
+      "source_diversity_score": 1,
+      "relevance_score": 7,
+      "enrichment": {
+        "geocode_precision": "city",
+        "category_primary": "Agriculture / farmers",
+        "subcategories": [
+          "agriculture_farmer",
+          "trade_expo"
+        ],
+        "source_agent": "enrichment_agent",
+        "nlp_crowd_extracted": null,
+        "nlp_duration_days_extracted": null,
+        "nlp_project_budget_crore": null,
+        "nlp_diesel_signal": {
+          "strength": 0,
+          "signals": [],
+          "dg_sets_mentioned": false
+        },
+        "nlp_organizer": null,
+        "crowd_size_band": "2k-10k",
+        "crowd_size_point_estimate": 5000,
+        "infrastructure_scale_0_10": 7.0,
+        "estimated_duration_hours": 6.0,
+        "composite_scale_0_100": 28.58
+      }
+    },
+    "subcategories": [
+      "agriculture_farmer",
+      "trade_expo"
+    ],
+    "crowd_size_band": "2k-10k",
+    "crowd_size_point_estimate": 5000,
+    "infrastructure_scale_0_10": 7.0,
+    "geocode_precision": "city",
+    "event_id": 11
+  },
+  {
+    "event_name": "India: Maharashtra Agri-Input Sector Announces April 27 Shutdown Amid ‘Inspector Raj’ Concerns",
+    "event_date": "2027-04-27",
+    "location_text": "Maharashtra, India",
+    "location_lat_long": {
+      "lat": 19.7515,
+      "lon": 75.7139
+    },
+    "event_type": "agricultural",
+    "source": "social_events",
+    "estimated_scale": 21.18,
+    "estimated_duration_hours": 6.0,
+    "category": "Agriculture / farmers",
+    "metadata": {
+      "source_channel": "social_signal_proxy_from_news",
+      "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZEhmS2RfWTFSZ0xIMksyc1ZpbHpaakVBbXdLLVE1NmVtTEk2eXJ1NFBMZDVvY2hlS3pVM050MU1pY0pyOFFoZkptbE1vTENRVTFUU1g2UnRnTV9wcFE1VHVOUS1PYTZCRVdBTDV4a18tVDNGUHlRdXVaWUxvYXlEd2JkNWxCS0d3NV92eUl2T0JFamo5U3kwaE9vMjhRejZZNlpzSWdMUTZQYkJUMEFFVXQ1enlIVDVZVzVWeWE1NWktdDY5eVZFVmQyUjlHdFc3YmNfa2Nrcw?oc=5",
+      "retrieval_strategy": "google_news_rss_keyword_signal",
+      "date_is_publication_proxy": false,
+      "event_date_source": "extracted_from_text",
+      "event_period_start": null,
+      "event_period_end": null,
+      "event_period_text": null,
+      "source_publication_date": "2026-04-25",
+      "event_name_source": "rss",
+      "location_text_source": "rss_text",
+      "all_detected_sources": [
+        "social_events"
+      ],
+      "source_diversity_score": 1,
+      "relevance_score": 4,
+      "enrichment": {
+        "geocode_precision": "state",
+        "category_primary": "Agriculture / farmers",
+        "subcategories": [
+          "agriculture_farmer"
+        ],
+        "source_agent": "enrichment_agent",
+        "nlp_crowd_extracted": null,
+        "nlp_duration_days_extracted": null,
+        "nlp_project_budget_crore": null,
+        "nlp_diesel_signal": {
+          "strength": 0,
+          "signals": [],
+          "dg_sets_mentioned": false
+        },
+        "nlp_organizer": null,
+        "crowd_size_band": "2k-10k",
+        "crowd_size_point_estimate": 4000,
+        "infrastructure_scale_0_10": 5.0,
+        "estimated_duration_hours": 6.0,
+        "composite_scale_0_100": 21.18
+      }
+    },
+    "subcategories": [
+      "agriculture_farmer"
+    ],
+    "crowd_size_band": "2k-10k",
+    "crowd_size_point_estimate": 4000,
+    "infrastructure_scale_0_10": 5.0,
+    "geocode_precision": "state",
+    "event_id": 12
+  },
+  {
+    "event_name": "Smart Irrigation Tech Summit 2026 to be Held in Haryana on March 31–April 1",
+    "event_date": "2027-03-31",
+    "location_text": "Haryana, India",
+    "location_lat_long": {
+      "lat": 29.0588,
+      "lon": 76.0856
+    },
+    "event_type": "agricultural",
+    "source": "general_events+social_events",
+    "estimated_scale": 28.58,
+    "estimated_duration_hours": 6.0,
+    "category": "Trade fair / expo",
+    "metadata": {
+      "source_channel": "social_signal_proxy_from_news",
+      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTnoyd2hDUmFiVW9Eb250SE1HbVlERnAyQmFMRUYtMUI5X1d0LThoU3B4SUx6bV84QWlJb2huTEFjOXE2SlZNNzJCYUxJSzJ6Tm5lb2EycHJBLTBGZmdRTGhHb1pxZzZINnFaTnh1R096eWdhbVpmVWFqWGdlMTVBaXY1S1QxZVg5MVdmZmo1Rk5Ra0xCSXBTNTRQb3RmXzVnWnpWMkp2LTdZRWZobDdsSEp1RzJ6RjduTk1haDdTUHI1UQ?oc=5",
+      "retrieval_strategy": "google_news_rss_keyword_signal",
+      "date_is_publication_proxy": false,
+      "event_date_source": "extracted_from_text",
+      "event_period_start": null,
+      "event_period_end": null,
+      "event_period_text": null,
+      "source_publication_date": "2026-03-14",
+      "event_name_source": "rss",
+      "location_text_source": "rss_text",
+      "all_detected_sources": [
+        "social_events",
+        "general_events"
+      ],
+      "alt_source_channel": "news_and_listing",
+      "alt_retrieval_strategy": "google_news_rss_with_user_agent_rotation",
+      "source_diversity_score": 2,
+      "relevance_score": 4,
+      "enrichment": {
+        "geocode_precision": "state",
+        "category_primary": "Trade fair / expo",
+        "subcategories": [
           "trade_expo",
           "social_gathering"
         ],
@@ -552,21 +803,217 @@
         "nlp_organizer": null,
         "crowd_size_band": "2k-10k",
         "crowd_size_point_estimate": 5000,
-        "infrastructure_scale_0_10": 5.0,
-        "estimated_duration_hours": 10.0,
-        "composite_scale_0_100": 27.97
+        "infrastructure_scale_0_10": 7.0,
+        "estimated_duration_hours": 6.0,
+        "composite_scale_0_100": 28.58
       }
     },
     "subcategories": [
-      "religious_festival",
       "trade_expo",
       "social_gathering"
     ],
     "crowd_size_band": "2k-10k",
     "crowd_size_point_estimate": 5000,
-    "infrastructure_scale_0_10": 5.0,
+    "infrastructure_scale_0_10": 7.0,
+    "geocode_precision": "state",
+    "event_id": 13
+  },
+  {
+    "event_name": "IMMA to Organise 6th National Crop Nutrition Summit & B2B Expo in Mumbai on February 5–6",
+    "event_date": "2027-02-05",
+    "location_text": "Mumbai, India",
+    "location_lat_long": {
+      "lat": 19.076,
+      "lon": 72.8777
+    },
+    "event_type": "agricultural",
+    "source": "general_events+social_events",
+    "estimated_scale": 63.58,
+    "estimated_duration_hours": 6.0,
+    "category": "Agriculture / farmers",
+    "metadata": {
+      "source_channel": "social_signal_proxy_from_news",
+      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMW1hamI4QjFNc1R3Z293dFlWS0laczB1VUNIejZjSk82MDFudGhKSGhLbFpqbVNKV3JoRF9qM0ozMWVPeExYanBIdk1pR0NyTWVnN0t2TTVXb0laNTMwUl90Qmg5c1B5VDJnc3FpaHNuSVFWUG9VeTQzWEdwNkxoZk42R0Y4N3NjNTlweW5TTFNMTE5MaEZkaEtKZjhOUEdkMXY1dFlVRkxvRVJNM0xXMVlieFdnR1ZmRi1OVUxkcVY2Z2RFMWRmaXQtNGgzYWMw?oc=5",
+      "retrieval_strategy": "google_news_rss_keyword_signal",
+      "date_is_publication_proxy": false,
+      "event_date_source": "extracted_from_text",
+      "event_period_start": null,
+      "event_period_end": null,
+      "event_period_text": null,
+      "source_publication_date": "2026-01-27",
+      "event_name_source": "rss",
+      "location_text_source": "rss_text",
+      "all_detected_sources": [
+        "social_events",
+        "general_events"
+      ],
+      "alt_source_channel": "news_and_listing",
+      "alt_retrieval_strategy": "google_news_rss_with_user_agent_rotation",
+      "source_diversity_score": 2,
+      "relevance_score": 7,
+      "enrichment": {
+        "geocode_precision": "city",
+        "category_primary": "Agriculture / farmers",
+        "subcategories": [
+          "agriculture_farmer",
+          "trade_expo"
+        ],
+        "source_agent": "enrichment_agent",
+        "nlp_crowd_extracted": null,
+        "nlp_duration_days_extracted": null,
+        "nlp_project_budget_crore": null,
+        "nlp_diesel_signal": {
+          "strength": 0,
+          "signals": [],
+          "dg_sets_mentioned": false
+        },
+        "nlp_organizer": null,
+        "crowd_size_band": "50k+",
+        "crowd_size_point_estimate": 75000,
+        "infrastructure_scale_0_10": 9.0,
+        "estimated_duration_hours": 6.0,
+        "composite_scale_0_100": 63.58
+      }
+    },
+    "subcategories": [
+      "agriculture_farmer",
+      "trade_expo"
+    ],
+    "crowd_size_band": "50k+",
+    "crowd_size_point_estimate": 75000,
+    "infrastructure_scale_0_10": 9.0,
     "geocode_precision": "city",
-    "event_id": 9
+    "event_id": 14
+  },
+  {
+    "event_name": "National Conference on Agriculture for Kharif Campaign 2026 to be held at NASC Complex, New Delhi on 28th –29th May 2026",
+    "event_date": "2027-05-20",
+    "location_text": "New Delhi, India",
+    "location_lat_long": {
+      "lat": 28.6139,
+      "lon": 77.209
+    },
+    "event_type": "agricultural",
+    "source": "social_events",
+    "estimated_scale": 56.58,
+    "estimated_duration_hours": 6.0,
+    "category": "Political / election",
+    "metadata": {
+      "source_channel": "social_signal_proxy_from_news",
+      "source_url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPQzlTTXpab3Q1QmF2M0hxVGlqRGdhaDJidjNNUzlXNTB5Q0FOa1pIQ01IMUwwNnZWdWQ3dzZ2VzVhZENzbU1xUlRQZjF6SWtid0RlU0lhUFN0WVVCR1FpaEF6ZkVMWDFlMWExRWdPM0VPUkVwNU5RVUxtNFBncHZaVUtsNnJjaUhDNzJOY2tTS1FJVzc3SjFJM2dNZDVNY3ZxRHpza2lKd0dObWtMdkhCSFdWamNxcDBEWXdPblp1SXRIQVJCWlE0ZFZXRjdDaDVoUHYtRkZpM1U3Q0l3bWV6elRNUjJnTThwUFp2U284ekZiV1ZUVHVkV01oUQ?oc=5",
+      "retrieval_strategy": "google_news_rss_keyword_signal",
+      "date_is_publication_proxy": false,
+      "event_date_source": "extracted_from_text",
+      "event_period_start": null,
+      "event_period_end": null,
+      "event_period_text": null,
+      "source_publication_date": "2026-05-28",
+      "event_name_source": "rss",
+      "location_text_source": "rss_text",
+      "all_detected_sources": [
+        "social_events"
+      ],
+      "source_diversity_score": 1,
+      "relevance_score": 8,
+      "enrichment": {
+        "geocode_precision": "city",
+        "category_primary": "Political / election",
+        "subcategories": [
+          "political_rally_election",
+          "agriculture_farmer",
+          "trade_expo"
+        ],
+        "source_agent": "enrichment_agent",
+        "nlp_crowd_extracted": null,
+        "nlp_duration_days_extracted": null,
+        "nlp_project_budget_crore": null,
+        "nlp_diesel_signal": {
+          "strength": 0,
+          "signals": [],
+          "dg_sets_mentioned": false
+        },
+        "nlp_organizer": null,
+        "crowd_size_band": "50k+",
+        "crowd_size_point_estimate": 75000,
+        "infrastructure_scale_0_10": 7.0,
+        "estimated_duration_hours": 6.0,
+        "composite_scale_0_100": 56.58
+      }
+    },
+    "subcategories": [
+      "political_rally_election",
+      "agriculture_farmer",
+      "trade_expo"
+    ],
+    "crowd_size_band": "50k+",
+    "crowd_size_point_estimate": 75000,
+    "infrastructure_scale_0_10": 7.0,
+    "geocode_precision": "city",
+    "event_id": 15
+  },
+  {
+    "event_name": "Krishi Mela on Oct 15-18 in Bengaluru",
+    "event_date": "2026-10-15",
+    "location_text": "Bengaluru, India",
+    "location_lat_long": {
+      "lat": 12.9716,
+      "lon": 77.5946
+    },
+    "event_type": "religious",
+    "source": "social_events",
+    "estimated_scale": 66.0,
+    "estimated_duration_hours": 72.0,
+    "category": "Agriculture / farmers",
+    "metadata": {
+      "source_channel": "social_signal_proxy_from_news",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZlhMdUEwZDhLN3RQdWVOMlAyX0VwOXBVeVl0bmt1LURnMm1IdVIzSFNKM292aE50TC1feUhES21nUzkwSWV0ekVReXk5RkhZRG5CXzcySVQzSkJjc1VEaV9qM1JBdWNOT0ZjVGpfc1EzZDN5d201SF9TVmxURmFsNzdHTG9HVDZnUVBFN0NRWmpXMTlSdDZQWE5falV6SWVodXYwNzU3Q2xEZHV4QlJmUU9MWE_SAboBQVVfeXFMTlBvc2hzYnpLTkZxTmNSX3NxeHFycmlmN0IwYjRFTmNOYVBwUVBZbmdDbjdNZXJBZ0xIT3JqYXpiU1JFSFUzYXhUQ3N5Vnkxb3R5dzJQZmtsc1RfVlBubGF2cGhVeVBCWmgydDBMam9XajYxZlpGTlJXRnNidnF2dkZZRmVRSnRzUHVwT1FRa1A4MGY4US1JQVB6cWRWVlhXS3YxcGxrVFY5clg0YVEyY2ZhVWt1aUZZNVZ3?oc=5",
+      "retrieval_strategy": "google_news_rss_keyword_signal",
+      "date_is_publication_proxy": false,
+      "event_date_source": "extracted_from_text_range",
+      "event_period_start": "2026-10-15",
+      "event_period_end": "2026-10-18",
+      "event_period_text": "Oct 15-18, 2026",
+      "source_publication_date": "2026-06-09",
+      "event_name_source": "rss",
+      "location_text_source": "rss_text",
+      "all_detected_sources": [
+        "social_events"
+      ],
+      "source_diversity_score": 1,
+      "relevance_score": 7,
+      "enrichment": {
+        "geocode_precision": "city",
+        "category_primary": "Agriculture / farmers",
+        "subcategories": [
+          "agriculture_farmer",
+          "religious_festival"
+        ],
+        "source_agent": "enrichment_agent",
+        "nlp_crowd_extracted": null,
+        "nlp_duration_days_extracted": null,
+        "nlp_project_budget_crore": null,
+        "nlp_diesel_signal": {
+          "strength": 0,
+          "signals": [],
+          "dg_sets_mentioned": false
+        },
+        "nlp_organizer": null,
+        "crowd_size_band": "10k-50k",
+        "crowd_size_point_estimate": 20000,
+        "infrastructure_scale_0_10": 8.0,
+        "estimated_duration_hours": 72.0,
+        "composite_scale_0_100": 66.0
+      }
+    },
+    "subcategories": [
+      "agriculture_farmer",
+      "religious_festival"
+    ],
+    "crowd_size_band": "10k-50k",
+    "crowd_size_point_estimate": 20000,
+    "infrastructure_scale_0_10": 8.0,
+    "geocode_precision": "city",
+    "event_id": 16
   },
   {
     "event_name": "Tamil Nadu Elections 2026: AMMK to attend PM Modi-led NDA rally on Jan 23",
@@ -628,231 +1075,43 @@
     "crowd_size_point_estimate": 5000,
     "infrastructure_scale_0_10": 5.0,
     "geocode_precision": "state",
-    "event_id": 10
+    "event_id": 17
   },
   {
-    "event_name": "Congress to hold rally at Ramlila Maidan in Delhi on December 14 over ‘vote chori’",
-    "event_date": "2026-12-14",
-    "location_text": "Delhi, India",
+    "event_name": "Mega AMNS steel plant construction in Andhra Pradesh to begin on 23 March",
+    "event_date": "2027-03-23",
+    "location_text": "Andhra Pradesh, India",
     "location_lat_long": {
-      "lat": 28.6139,
-      "lon": 77.209
+      "lat": 15.9129,
+      "lon": 79.74
     },
-    "event_type": "political",
-    "source": "social_events",
-    "estimated_scale": 28.97,
-    "estimated_duration_hours": 10.0,
-    "category": "Political / election",
+    "event_type": "infrastructure",
+    "source": "general_events",
+    "estimated_scale": 75.78,
+    "estimated_duration_hours": 8.0,
+    "category": "Infrastructure / procurement",
     "metadata": {
-      "source_channel": "social_signal_proxy_from_news",
-      "source_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNOVBGUGFWaDRGYXVqa2JDZ28xcW4zNmxEVWU3WmlWUUl1bFZIOGlGYnQzUFNOQTMxcXVla2E5YXJhRlF3WXFWRDJObW5BeDdfaUw0SXJBcEdtZlFXRHZ5NnpIZlkxWXBKZVRScGZDNkhvb1NiSGhwMGhLb0dYZzlha1hhc0hkQXNVUHJEUjhPU0E1djBucnkwYVZiX3pZbkJXNFFRbVRpWTFfUDhYeVY5b1d6bUZuR09kQ0UwdVBjNnhRVkp2NmlGWm9pekh0bXZ6eFpaZjNVZTVCNERNdG5Kank1U1NHcnNu0gHvAUFVX3lxTE10b0pDN2VuamZtRkxjMmJyWGMyZlZkcU93NUZuZlFUT1AtRGxaVElRajZ5d2ktbTJCRzVBMkNxSHc1VDVHb1Fpb3F4VkticTZQV201WndxZnNDSmtfTDI5M0VFRnBlMloxVU1icC1jaUJ1UlQ3WkNtWEJkV3pRNkd5QVlhTldVdDdvVldCMnRnYnFyZVhnbExMaEU1ZUE3Q1VvTWVLVk5YVzVCZHlWZlpfdURIM2huUWNzcWJYcVFyVGNTZ2FFUTBDU3owc2tWakxIQnFwdVlfb3VUWGp4TGpDRzdZQVZTd0p5b0NGMXlr?oc=5",
-      "retrieval_strategy": "google_news_rss_keyword_signal",
+      "source_channel": "news_and_listing",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbFVtdmtESU5MV1FNZ0c0N20zXzY0UENzWjJQOW5YYS1ia3RLczd4U0ZuUWtuU2g3SDFhejBMVS1xTUNBcTJpSGxGVTRRRTlWbndpNnhrdjd4dHZnQXozTUw5S1JSMnJyZ0xxSjlUYUJzQzlKamVQMUxDT25IZnMyNFUyRkN3aVhWbjcxMWVDOWtWeGV5eko1dVRWcUE2S05lVEtwTkhTRnMxbVJsQ0w2U3d2Tlc?oc=5",
+      "retrieval_strategy": "google_news_rss_with_user_agent_rotation",
       "date_is_publication_proxy": false,
       "event_date_source": "extracted_from_text",
       "event_period_start": null,
       "event_period_end": null,
       "event_period_text": null,
-      "source_publication_date": "2025-12-13",
+      "source_publication_date": "2026-03-13",
       "event_name_source": "rss",
       "location_text_source": "rss_text",
       "all_detected_sources": [
-        "social_events"
+        "general_events"
       ],
       "source_diversity_score": 1,
       "relevance_score": 6,
-      "enrichment": {
-        "geocode_precision": "city",
-        "category_primary": "Political / election",
-        "subcategories": [
-          "political_rally_election"
-        ],
-        "source_agent": "enrichment_agent",
-        "nlp_crowd_extracted": null,
-        "nlp_duration_days_extracted": null,
-        "nlp_project_budget_crore": null,
-        "nlp_diesel_signal": {
-          "strength": 0,
-          "signals": [],
-          "dg_sets_mentioned": false
-        },
-        "nlp_organizer": null,
-        "crowd_size_band": "2k-10k",
-        "crowd_size_point_estimate": 5000,
-        "infrastructure_scale_0_10": 5.0,
-        "estimated_duration_hours": 10.0,
-        "composite_scale_0_100": 28.97
-      }
-    },
-    "subcategories": [
-      "political_rally_election"
-    ],
-    "crowd_size_band": "2k-10k",
-    "crowd_size_point_estimate": 5000,
-    "infrastructure_scale_0_10": 5.0,
-    "geocode_precision": "city",
-    "event_id": 11
-  },
-  {
-    "event_name": "Construction for Delhi-Gurugram-Alwar Namo Bharat RRTS Corridor likely to begin in August 2026",
-    "event_date": "2026-08-20",
-    "location_text": "Gurugram, India",
-    "location_lat_long": {
-      "lat": 28.4595,
-      "lon": 77.0266
-    },
-    "event_type": "infrastructure",
-    "source": "government_portals",
-    "estimated_scale": 39.18,
-    "estimated_duration_hours": 8.0,
-    "category": "Infrastructure / procurement",
-    "metadata": {
-      "source_channel": "procurement_news_index",
-      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSVp1djBvbThQOUVCX1FCanlyZ25aRlFkamhlbm9uR1VXWVItOXB3WEc5NkhQSjNkV3c4WVhleENhRExtTF94ZTI1TTVBbjExNHBKNVRLN1RNZmlMN21RZDA3ZV9TOXloeUR0d1FMVDdoUHlseElFZ25WLTRhWVlmalNiZzJ1UTJxQ08xSXdPcUVUMW55enRvSktsUFZaUE5PcHdPaEFUQUxMWFdaUXhvdG1XYmFaMWFzYmxaZEY5Q0FvXzQx?oc=5",
-      "retrieval_strategy": "google_news_rss_tender_query",
-      "date_is_publication_proxy": false,
-      "event_date_source": "extracted_from_text",
-      "event_period_start": null,
-      "event_period_end": null,
-      "event_period_text": null,
-      "source_publication_date": "2025-10-31",
-      "event_name_source": "rss",
-      "location_text_source": "rss_text",
-      "all_detected_sources": [
-        "government_portals"
-      ],
-      "source_diversity_score": 1,
-      "relevance_score": 9,
-      "enrichment": {
-        "geocode_precision": "city",
-        "category_primary": "Infrastructure / procurement",
-        "subcategories": [
-          "infrastructure_tender"
-        ],
-        "source_agent": "enrichment_agent",
-        "nlp_crowd_extracted": null,
-        "nlp_duration_days_extracted": null,
-        "nlp_project_budget_crore": null,
-        "nlp_diesel_signal": {
-          "strength": 0,
-          "signals": [],
-          "dg_sets_mentioned": false
-        },
-        "nlp_organizer": null,
-        "crowd_size_band": "500-2k",
-        "crowd_size_point_estimate": 1000,
-        "infrastructure_scale_0_10": 8.0,
-        "estimated_duration_hours": 8.0,
-        "composite_scale_0_100": 39.18
-      }
-    },
-    "subcategories": [
-      "infrastructure_tender"
-    ],
-    "crowd_size_band": "500-2k",
-    "crowd_size_point_estimate": 1000,
-    "infrastructure_scale_0_10": 8.0,
-    "geocode_precision": "city",
-    "event_id": 12
-  },
-  {
-    "event_name": "Offshore wind tender for Tamil Nadu likely by February 2026: MNRE",
-    "event_date": "2027-02-20",
-    "location_text": "Tamil Nadu, India",
-    "location_lat_long": {
-      "lat": 11.1271,
-      "lon": 78.6569
-    },
-    "event_type": "infrastructure",
-    "source": "government_portals",
-    "estimated_scale": 40.78,
-    "estimated_duration_hours": 8.0,
-    "category": "Infrastructure / procurement",
-    "metadata": {
-      "source_channel": "procurement_news_index",
-      "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPTU53WlcxcFQ0WEhWNHRRdkJCaWo3c0V1dG8xWFVyNVRYalg5QU9mLW5ZSXNvbGhfT1pzWTg2UWVkalcyZVdicy1PNFlnblFwNlJRMDhMUTlQZFNib3J3YjByZDhWZXhEUnJpVFFuUGdtWExiVUNMbjcyWkU0YVVaeVRmaHItR2cwcjQ1RUFONlJPMlpGaTAtdjcxcklOMUtIc1dMZUJ5elFzdFRqVzZqdm1KQU1YZF9Ta004NDV2RjdzREpFTzBOZjNwWjdyVEVJUDNCOWpIODJHZWVONUZFaGwyVknSAeoBQVVfeXFMUHhIVVpPWWpTTElXOThad21jWE5RcGJfVTlTb3NzUF92bC1FUWw1STNIWWZRNzFRUlVscEEzU295Y3J2SUxlZEpYcC1IZWl4Z1NMUWp0Z3Z6TlBNaFc3eDZJTllsTmdJbkxhbXhhVHhFbzlCQWNXX1dnR1Qwc3FxRldLX3ZZTTBNYlZka0prb2ZUcnQyYzQxbjYyRzc3ZFRvenFhZ0pVQVRxS0R6dER1dTJqS3ZPbVFXZW83LWNhMXVncFNONDZqNXN1ek1wMTU1NzQyYTJOaHVNUDdCdXJrYTlhYWdCd2g3a2Rn?oc=5",
-      "retrieval_strategy": "google_news_rss_tender_query",
-      "date_is_publication_proxy": false,
-      "event_date_source": "extracted_from_text",
-      "event_period_start": null,
-      "event_period_end": null,
-      "event_period_text": null,
-      "source_publication_date": "2025-10-31",
-      "event_name_source": "rss",
-      "location_text_source": "rss_text",
-      "all_detected_sources": [
-        "government_portals"
-      ],
-      "source_diversity_score": 1,
-      "relevance_score": 8,
       "enrichment": {
         "geocode_precision": "state",
         "category_primary": "Infrastructure / procurement",
         "subcategories": [
           "infrastructure_tender",
-          "power_energy"
-        ],
-        "source_agent": "enrichment_agent",
-        "nlp_crowd_extracted": null,
-        "nlp_duration_days_extracted": null,
-        "nlp_project_budget_crore": null,
-        "nlp_diesel_signal": {
-          "strength": 0,
-          "signals": [],
-          "dg_sets_mentioned": false
-        },
-        "nlp_organizer": null,
-        "crowd_size_band": "2k-10k",
-        "crowd_size_point_estimate": 5000,
-        "infrastructure_scale_0_10": 8.0,
-        "estimated_duration_hours": 8.0,
-        "composite_scale_0_100": 40.78
-      }
-    },
-    "subcategories": [
-      "infrastructure_tender",
-      "power_energy"
-    ],
-    "crowd_size_band": "2k-10k",
-    "crowd_size_point_estimate": 5000,
-    "infrastructure_scale_0_10": 8.0,
-    "geocode_precision": "state",
-    "event_id": 13
-  },
-  {
-    "event_name": "Odisha Announces Rabi Paddy Procurement Schedule; Registration from March 10 with High-Tech Monitoring",
-    "event_date": "2027-03-10",
-    "location_text": "Odisha, India",
-    "location_lat_long": {
-      "lat": 20.9517,
-      "lon": 85.0985
-    },
-    "event_type": "infrastructure",
-    "source": "government_portals",
-    "estimated_scale": 30.28,
-    "estimated_duration_hours": 8.0,
-    "category": "Agriculture / farmers",
-    "metadata": {
-      "source_channel": "procurement_news_index",
-      "source_url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQNXNjcmdZbkV0MHFXSjdhc0JsWWtJTkFVMU1uaXBvSG9ydzQwZEo1UzBBQUR3OEY5Ti1QeEt2eWdxaVM0MUFNVnA3WkJnaHVlQUx2V0lkSC1LVTY4dlZzdzluMUpVMnhwTlEyRmJTdzhOYTBqZG80WlI2ekNRU2w4bDR4cTh1N0t2aE02OFpodDdYLUpNM1A2SGVyLUJqalB6NFhoNXk0cXhQa3hnVnU2eUxiYTd4MGJ5R3lKRjJWY2tscFg0bmhPTWhWbVhhQWFmODYwdnVEOFhLTUhFRDhxal9fQzRPV2VlSUVId1I2dTdhMG5zRkowZFBBMnN1Q2xXd0VqNG8xVDEyWjBKNjlPOU5XdnBlT2xDUGxCRUp3RE5OUHdMcnlyTkdfSWQ?oc=5",
-      "retrieval_strategy": "google_news_rss_tender_query",
-      "date_is_publication_proxy": false,
-      "event_date_source": "extracted_from_text",
-      "event_period_start": null,
-      "event_period_end": null,
-      "event_period_text": null,
-      "source_publication_date": "2026-03-07",
-      "event_name_source": "rss",
-      "location_text_source": "rss_text",
-      "all_detected_sources": [
-        "government_portals"
-      ],
-      "source_diversity_score": 1,
-      "relevance_score": 8,
-      "enrichment": {
-        "geocode_precision": "state",
-        "category_primary": "Agriculture / farmers",
-        "subcategories": [
-          "agriculture_farmer",
           "social_gathering"
         ],
         "source_agent": "enrichment_agent",
@@ -865,58 +1124,58 @@
           "dg_sets_mentioned": false
         },
         "nlp_organizer": null,
-        "crowd_size_band": "2k-10k",
-        "crowd_size_point_estimate": 5000,
-        "infrastructure_scale_0_10": 5.0,
+        "crowd_size_band": "50k+",
+        "crowd_size_point_estimate": 75000,
+        "infrastructure_scale_0_10": 10.0,
         "estimated_duration_hours": 8.0,
-        "composite_scale_0_100": 30.28
+        "composite_scale_0_100": 75.78
       }
     },
     "subcategories": [
-      "agriculture_farmer",
+      "infrastructure_tender",
       "social_gathering"
     ],
-    "crowd_size_band": "2k-10k",
-    "crowd_size_point_estimate": 5000,
-    "infrastructure_scale_0_10": 5.0,
+    "crowd_size_band": "50k+",
+    "crowd_size_point_estimate": 75000,
+    "infrastructure_scale_0_10": 10.0,
     "geocode_precision": "state",
-    "event_id": 14
+    "event_id": 18
   },
   {
-    "event_name": "Big firms bid for Bengaluru tunnel road project; groundwork likely by February 2026",
-    "event_date": "2027-02-20",
-    "location_text": "Bengaluru, India",
+    "event_name": "Key events in Kerala today: Industrial expo, Zakir Hussain painting exhibition mark Jan 18",
+    "event_date": "2027-01-18",
+    "location_text": "Kerala, India",
     "location_lat_long": {
-      "lat": 12.9716,
-      "lon": 77.5946
+      "lat": 10.8505,
+      "lon": 76.2711
     },
-    "event_type": "infrastructure",
-    "source": "government_portals",
-    "estimated_scale": 39.18,
-    "estimated_duration_hours": 8.0,
-    "category": "Infrastructure",
+    "event_type": "general",
+    "source": "general_events",
+    "estimated_scale": 28.58,
+    "estimated_duration_hours": 6.0,
+    "category": "Trade fair / expo",
     "metadata": {
-      "source_channel": "procurement_news_index",
-      "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZWVsVnh5TklKNkZ0emVuV25USmxPTkJCS3VYRUkwWHVpeFNFV2NsNUFNeGFMYnViRzFuem5Rd0R5aktjLTFueTd4dnFKaUdfNWVLSXJjZEZaN3E2ZU5pZjd6OVZES1k2azFrMzZHbHFLcEJWbHU3clgxRllCOWFmZlFiTnBtZnhreGxFeUhocHl3b0JGTDh1ckxWbHhRREVXWXBneHhlZEIxMFJJUzdDdktxTXM3VWI5TmhhdW1YbWVPS1VhUEx5bDlOY0pwdWJTTmFJal84SmlFWmh50gHqAUFVX3lxTE04Y0JjQ0xKZEdtVjhSXzlfUXZZZGhFYmRhdldsY2RRMElhc09pT2F3VnRxc3dzUlE0MjdNTWpIMlJ0dGJpM05qVGlTcUY1bUs4YzdmY1A0Z3dqb2lPLTU2X2syRGcyMVgyeGc4cUd0cmlSTERWcFNObVBRY3lXS3Ziamdxc1hydnNMRTNsaF9ZeHV2N2lOWDRhWWxIZTBnekkzTFBueTVXQVV5WlZjQTZOTzFjeW5WMmpLZjZaaGVkT2ItOTFoOElKVDYzWW94eHVMSENWc2JuU2l0aGxMR1JzUWIyS0VyVjE3Zw?oc=5",
-      "retrieval_strategy": "google_news_rss_tender_query",
+      "source_channel": "news_and_listing",
+      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdFppX2t0TXlSZHJZLUFpcm1yRkVDV2tqSFdXMWVOSmVDRGNhTm1aYzg5WmxsS0ZaWXNqS2tjZm1qR0FXU1Z3VnpmMWZ3aURLSmxMOXpmeTBsV1N2aE1sbzFtdEJ5dEY3TXVjNmx2MGRNRlgzT1gxRzUtUE1lYXZzWThBSkNrX3RXSU9PQzJkRTNrZGRQLUVSN09TSy1IMHZWeHJ1R2dWdTE5cVBrVGR3d2dtYU9EekJMZTZrbjNxTmsxUdIBwgFBVV95cUxQdFppX2t0TXlSZHJZLUFpcm1yRkVDV2tqSFdXMWVOSmVDRGNhTm1aYzg5WmxsS0ZaWXNqS2tjZm1qR0FXU1Z3VnpmMWZ3aURLSmxMOXpmeTBsV1N2aE1sbzFtdEJ5dEY3TXVjNmx2MGRNRlgzT1gxRzUtUE1lYXZzWThBSkNrX3RXSU9PQzJkRTNrZGRQLUVSN09TSy1IMHZWeHJ1R2dWdTE5cVBrVGR3d2dtYU9EekJMZTZrbjNxTmsxUQ?oc=5",
+      "retrieval_strategy": "google_news_rss_with_user_agent_rotation",
       "date_is_publication_proxy": false,
       "event_date_source": "extracted_from_text",
       "event_period_start": null,
       "event_period_end": null,
       "event_period_text": null,
-      "source_publication_date": "2025-11-12",
+      "source_publication_date": "2026-01-18",
       "event_name_source": "rss",
       "location_text_source": "rss_text",
       "all_detected_sources": [
-        "government_portals"
+        "general_events"
       ],
       "source_diversity_score": 1,
-      "relevance_score": 7,
+      "relevance_score": 4,
       "enrichment": {
-        "geocode_precision": "city",
-        "category_primary": "Infrastructure",
+        "geocode_precision": "state",
+        "category_primary": "Trade fair / expo",
         "subcategories": [
-          "type_infrastructure"
+          "trade_expo"
         ],
         "source_agent": "enrichment_agent",
         "nlp_crowd_extracted": null,
@@ -928,20 +1187,956 @@
           "dg_sets_mentioned": false
         },
         "nlp_organizer": null,
-        "crowd_size_band": "500-2k",
-        "crowd_size_point_estimate": 1000,
-        "infrastructure_scale_0_10": 8.0,
-        "estimated_duration_hours": 8.0,
-        "composite_scale_0_100": 39.18
+        "crowd_size_band": "2k-10k",
+        "crowd_size_point_estimate": 5000,
+        "infrastructure_scale_0_10": 7.0,
+        "estimated_duration_hours": 6.0,
+        "composite_scale_0_100": 28.58
       }
     },
     "subcategories": [
-      "type_infrastructure"
+      "trade_expo"
     ],
-    "crowd_size_band": "500-2k",
-    "crowd_size_point_estimate": 1000,
-    "infrastructure_scale_0_10": 8.0,
+    "crowd_size_band": "2k-10k",
+    "crowd_size_point_estimate": 5000,
+    "infrastructure_scale_0_10": 7.0,
+    "geocode_precision": "state",
+    "event_id": 19
+  },
+  {
+    "event_name": "AIRIA to host india rubber expo 2026 in New delhi from April 7",
+    "event_date": "2027-04-07",
+    "location_text": "New Delhi, India",
+    "location_lat_long": {
+      "lat": 28.6139,
+      "lon": 77.209
+    },
+    "event_type": "general",
+    "source": "general_events",
+    "estimated_scale": 28.58,
+    "estimated_duration_hours": 6.0,
+    "category": "Trade fair / expo",
+    "metadata": {
+      "source_channel": "news_and_listing",
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWjR1eEpVS1NtUzM4YTJGem5lNWM5M3hLSE41bTROWmxzSlMxMklTNmN1NmhXOHZnQURKLXNyc1FQZFBuM2dFdTJ4VTZpNEJwUG0yU1FrMFN0QzY4X1lZeVVhUFpiWkRrRGxOSDBsQ3RXaHRSS0I3cy0xTVA4RjlBUkNDRHBVNWZwekdDTDFkNGVMbTg0Tk5qcDdQZmNjSXlBdHlLdFRNa3A2c05GN3NXWm5HZmstVG5oVTBQTkZ30gHDAUFVX3lxTFBjUWVoSDM4dmRPTTFpc09PNnhISElrak5tSkJfTldLaUtrNU9OZi1kdlk1NjFJZnpTSGRmTEs0aHVXaU1mOVFnZVl6Y3ZqVlpsLXJIamJaLThYNXhHbk4zZWFvNENkQnQzWlRqSXdQLXNZUG4zSG5ONXB5eUFUeGpJSk1QZE9kbloyUUFpSGhxSV9aZHJCN3ZEMHR4WkhmaEZDVE9VbGRraldNUDJtd2tEbDV3MGdGQUxodi1wVnRqZU55RQ?oc=5",
+      "retrieval_strategy": "google_news_rss_with_user_agent_rotation",
+      "date_is_publication_proxy": false,
+      "event_date_source": "extracted_from_text",
+      "event_period_start": null,
+      "event_period_end": null,
+      "event_period_text": null,
+      "source_publication_date": "2026-03-27",
+      "event_name_source": "rss",
+      "location_text_source": "rss_text",
+      "all_detected_sources": [
+        "general_events"
+      ],
+      "source_diversity_score": 1,
+      "relevance_score": 3,
+      "enrichment": {
+        "geocode_precision": "city",
+        "category_primary": "Trade fair / expo",
+        "subcategories": [
+          "trade_expo"
+        ],
+        "source_agent": "enrichment_agent",
+        "nlp_crowd_extracted": null,
+        "nlp_duration_days_extracted": null,
+        "nlp_project_budget_crore": null,
+        "nlp_diesel_signal": {
+          "strength": 0,
+          "signals": [],
+          "dg_sets_mentioned": false
+        },
+        "nlp_organizer": "AIRIA",
+        "crowd_size_band": "2k-10k",
+        "crowd_size_point_estimate": 5000,
+        "infrastructure_scale_0_10": 7.0,
+        "estimated_duration_hours": 6.0,
+        "composite_scale_0_100": 28.58
+      }
+    },
+    "subcategories": [
+      "trade_expo"
+    ],
+    "crowd_size_band": "2k-10k",
+    "crowd_size_point_estimate": 5000,
+    "infrastructure_scale_0_10": 7.0,
     "geocode_precision": "city",
-    "event_id": 15
+    "event_id": 20
+  },
+  {
+    "event_name": "15th East Himalayan Trade Fair & 2nd East Himalayan Agri Expo to be held in Guwahati from January 22–28",
+    "event_date": "2027-01-22",
+    "location_text": "Guwahati, India",
+    "location_lat_long": {
+      "lat": 26.1445,
+      "lon": 91.7362
+    },
+    "event_type": "agricultural",
+    "source": "general_events",
+    "estimated_scale": 28.58,
+    "estimated_duration_hours": 6.0,
+    "category": "Agriculture / farmers",
+    "metadata": {
+      "source_channel": "news_and_listing",
+      "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNN0JxQVVlUHE3bEtmN0hzOHEtVk5uMktqekh4Yy1wTG5tWDR0ckhPNWx4ZW5RaU1RTU56Q29ZUlRBMEJKQ3NvTXIyTDV5Z3dGMzlHWndsRWpVVHVoTk1sZW9jaFRWQl9QRDdfWWdiSkNtaC1ZcVhKSXBqV21reUl5eExnWlRKZXJGenI4Sl9QTjVYYmNObHlrYWJSMmpJY3ZKTElHWGUyZHhUbDgzd3ppQWd3V0pfWldYT1BSZ1hwZEdNWDR1ZWJ3bFptc0tMbWRKeG5TYXd5SQ?oc=5",
+      "retrieval_strategy": "google_news_rss_with_user_agent_rotation",
+      "date_is_publication_proxy": false,
+      "event_date_source": "extracted_from_text",
+      "event_period_start": null,
+      "event_period_end": null,
+      "event_period_text": null,
+      "source_publication_date": "2026-01-21",
+      "event_name_source": "rss",
+      "location_text_source": "rss_text",
+      "all_detected_sources": [
+        "general_events"
+      ],
+      "source_diversity_score": 1,
+      "relevance_score": 7,
+      "enrichment": {
+        "geocode_precision": "city",
+        "category_primary": "Agriculture / farmers",
+        "subcategories": [
+          "agriculture_farmer",
+          "trade_expo"
+        ],
+        "source_agent": "enrichment_agent",
+        "nlp_crowd_extracted": null,
+        "nlp_duration_days_extracted": null,
+        "nlp_project_budget_crore": null,
+        "nlp_diesel_signal": {
+          "strength": 0,
+          "signals": [],
+          "dg_sets_mentioned": false
+        },
+        "nlp_organizer": null,
+        "crowd_size_band": "2k-10k",
+        "crowd_size_point_estimate": 5000,
+        "infrastructure_scale_0_10": 7.0,
+        "estimated_duration_hours": 6.0,
+        "composite_scale_0_100": 28.58
+      }
+    },
+    "subcategories": [
+      "agriculture_farmer",
+      "trade_expo"
+    ],
+    "crowd_size_band": "2k-10k",
+    "crowd_size_point_estimate": 5000,
+    "infrastructure_scale_0_10": 7.0,
+    "geocode_precision": "city",
+    "event_id": 21
+  },
+  {
+    "event_name": "India to host five-day BRICS Agriculture Summit in Indore from June 10",
+    "event_date": "2027-06-10",
+    "location_text": "Indore, India",
+    "location_lat_long": {
+      "lat": 22.7196,
+      "lon": 75.8577
+    },
+    "event_type": "agricultural",
+    "source": "general_events",
+    "estimated_scale": 51.5,
+    "estimated_duration_hours": 90.0,
+    "category": "Agriculture / farmers",
+    "metadata": {
+      "source_channel": "news_and_listing",
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOX01ZdjJsRmtHQmpXOFpfNVNWdkhCUHRXaU0wSGFoclBNUkRkb0Nac2Q4MHRVZDZDR1JDLWRUbURFSWVvR0VGakE3MGs4cWpCWVlZUklaYmF4aVdTanY4TXFFUjJWbXFiZHNfM2hzVHNrR2tZaW55ajUyaGZBdVVEbWt4N3k1V0N3bXI5X2VUckJJRzE3SEFQR2JicFcwVE5HRjVJOVV1MWdnSVJrODVGSjZKSDFEbWpOb2ZLMGRn0gHDAUFVX3lxTE9hSnoybXZCcFp5UFAtelJYc2JSNXRHakhjcTZ5TzRtQkNYYjNKNV9td3RHem1IU2paWmRPV19SMWJzT0U1SmJ6M0lGUmJrMWlIWWlCT2JZSk1mUHlrUkhPZk81Vnpka0RIN3dSeWM4SjU5eUY1NXIwM2tud2lzOFp6QzE4ajA4Rl83dUpTX1Q1bnpVQ3JCZHJPM2cxY3RCRmJzUEY1WTdITDVpMEpaamZWb1B6dEFjdUZobW5kaC05SHlKUQ?oc=5",
+      "retrieval_strategy": "google_news_rss_with_user_agent_rotation",
+      "date_is_publication_proxy": false,
+      "event_date_source": "extracted_from_text",
+      "event_period_start": null,
+      "event_period_end": null,
+      "event_period_text": null,
+      "source_publication_date": "2026-06-08",
+      "event_name_source": "rss",
+      "location_text_source": "rss_text",
+      "all_detected_sources": [
+        "general_events"
+      ],
+      "source_diversity_score": 1,
+      "relevance_score": 6,
+      "enrichment": {
+        "geocode_precision": "city",
+        "category_primary": "Agriculture / farmers",
+        "subcategories": [
+          "agriculture_farmer",
+          "trade_expo"
+        ],
+        "source_agent": "enrichment_agent",
+        "nlp_crowd_extracted": null,
+        "nlp_duration_days_extracted": 5.0,
+        "nlp_project_budget_crore": null,
+        "nlp_diesel_signal": {
+          "strength": 0,
+          "signals": [],
+          "dg_sets_mentioned": false
+        },
+        "nlp_organizer": null,
+        "crowd_size_band": "2k-10k",
+        "crowd_size_point_estimate": 5000,
+        "infrastructure_scale_0_10": 7.0,
+        "estimated_duration_hours": 90.0,
+        "composite_scale_0_100": 51.5
+      }
+    },
+    "subcategories": [
+      "agriculture_farmer",
+      "trade_expo"
+    ],
+    "crowd_size_band": "2k-10k",
+    "crowd_size_point_estimate": 5000,
+    "infrastructure_scale_0_10": 7.0,
+    "geocode_precision": "city",
+    "event_id": 22
+  },
+  {
+    "event_name": "Mega agriculture festival in Madhya Pradesh’s Raisen from April 11-13: Shivraj Singh Chouhan",
+    "event_date": "2027-04-11",
+    "location_text": "Madhya Pradesh, India",
+    "location_lat_long": {
+      "lat": 22.9734,
+      "lon": 78.6569
+    },
+    "event_type": "religious",
+    "source": "general_events",
+    "estimated_scale": 78.25,
+    "estimated_duration_hours": 54.0,
+    "category": "Agriculture / farmers",
+    "metadata": {
+      "source_channel": "news_and_listing",
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMjVjT1AycVQ2U1FVbUFVUzQ3WnRkLS1FS0VtWWFJUER1dDJCWVh4N2l2TkxWOENxbkpEd1UzMGRBZ1NvUGVMZHRfcUlHc29pWFJpXzBzZ20zMHBIYkFmUmFWTG5rUVF3ZUpmbG9kREtYVld5WDVsWVJ2TkowUl9wbVFPSVVRby1vUGVzdk1vNkxQVjNXVjk5dWdrVnpObmVoSnptUUR5T3hFaVhFY3VrZHlnS1pGNGc?oc=5",
+      "retrieval_strategy": "google_news_rss_with_user_agent_rotation",
+      "date_is_publication_proxy": false,
+      "event_date_source": "extracted_from_text_range",
+      "event_period_start": "2027-04-11",
+      "event_period_end": "2027-04-13",
+      "event_period_text": "April 11-13, 2027",
+      "source_publication_date": "2026-04-04",
+      "event_name_source": "rss",
+      "location_text_source": "rss_text",
+      "all_detected_sources": [
+        "general_events"
+      ],
+      "source_diversity_score": 1,
+      "relevance_score": 7,
+      "enrichment": {
+        "geocode_precision": "state",
+        "category_primary": "Agriculture / farmers",
+        "subcategories": [
+          "agriculture_farmer",
+          "religious_festival"
+        ],
+        "source_agent": "enrichment_agent",
+        "nlp_crowd_extracted": null,
+        "nlp_duration_days_extracted": null,
+        "nlp_project_budget_crore": null,
+        "nlp_diesel_signal": {
+          "strength": 0,
+          "signals": [],
+          "dg_sets_mentioned": false
+        },
+        "nlp_organizer": null,
+        "crowd_size_band": "50k+",
+        "crowd_size_point_estimate": 75000,
+        "infrastructure_scale_0_10": 7.0,
+        "estimated_duration_hours": 54.0,
+        "composite_scale_0_100": 78.25
+      }
+    },
+    "subcategories": [
+      "agriculture_farmer",
+      "religious_festival"
+    ],
+    "crowd_size_band": "50k+",
+    "crowd_size_point_estimate": 75000,
+    "infrastructure_scale_0_10": 7.0,
+    "geocode_precision": "state",
+    "event_id": 23
+  },
+  {
+    "event_name": "Telangana's Industries, IT & Health Ministers to Grace India Pharma Expo 2026 & NextGen Pharma Summit at HITEX, Hyderabad (April 23–25)",
+    "event_date": "2027-04-23",
+    "location_text": "Hyderabad, India",
+    "location_lat_long": {
+      "lat": 17.385,
+      "lon": 78.4867
+    },
+    "event_type": "general",
+    "source": "general_events",
+    "estimated_scale": 28.58,
+    "estimated_duration_hours": 6.0,
+    "category": "Trade fair / expo",
+    "metadata": {
+      "source_channel": "news_and_listing",
+      "source_url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOa2ZqeUxqTTlnOWNkb0p6akhkVWlMb3lUenB0RWIyMm5Gc2xvbW5RMXRYTkJPa2NIb3BBOGRlU29fWk5Jc0JTNVVLR0I3QU9LT0JkYVhONUp5QVRtV3otcWxET3MtbngzSUxlcnRmdGtZT1ZoTWhNaU1YUlcxVUJlVVNrUUt1SE1OMjZLaEVrLU5LUDdoeGdrYm44cWFiVFk1MUh4b3Y5U2V3ODdaSk1PMFc4ZnFYRHlmR3pZRmFQbWtic2NWb3o1ZF81T3hYZkhJdnQ5NDVWOGVNYjFoX0FrVEFXT1NaOTlvWkZJVjN6SjlmcTdCdmdYWkdyaw?oc=5",
+      "retrieval_strategy": "google_news_rss_with_user_agent_rotation",
+      "date_is_publication_proxy": false,
+      "event_date_source": "extracted_from_text",
+      "event_period_start": null,
+      "event_period_end": null,
+      "event_period_text": null,
+      "source_publication_date": "2026-04-22",
+      "event_name_source": "rss",
+      "location_text_source": "rss_text",
+      "all_detected_sources": [
+        "general_events"
+      ],
+      "source_diversity_score": 1,
+      "relevance_score": 4,
+      "enrichment": {
+        "geocode_precision": "city",
+        "category_primary": "Trade fair / expo",
+        "subcategories": [
+          "trade_expo"
+        ],
+        "source_agent": "enrichment_agent",
+        "nlp_crowd_extracted": null,
+        "nlp_duration_days_extracted": null,
+        "nlp_project_budget_crore": null,
+        "nlp_diesel_signal": {
+          "strength": 0,
+          "signals": [],
+          "dg_sets_mentioned": false
+        },
+        "nlp_organizer": null,
+        "crowd_size_band": "2k-10k",
+        "crowd_size_point_estimate": 5000,
+        "infrastructure_scale_0_10": 7.0,
+        "estimated_duration_hours": 6.0,
+        "composite_scale_0_100": 28.58
+      }
+    },
+    "subcategories": [
+      "trade_expo"
+    ],
+    "crowd_size_band": "2k-10k",
+    "crowd_size_point_estimate": 5000,
+    "infrastructure_scale_0_10": 7.0,
+    "geocode_precision": "city",
+    "event_id": 24
+  },
+  {
+    "event_name": "REconnect Annual Flagship Summit & Expo Returns for Third Edition on May 21-22 in New Delhi",
+    "event_date": "2027-05-21",
+    "location_text": "New Delhi, India",
+    "location_lat_long": {
+      "lat": 28.6139,
+      "lon": 77.209
+    },
+    "event_type": "general",
+    "source": "general_events",
+    "estimated_scale": 39.0,
+    "estimated_duration_hours": 36.0,
+    "category": "Trade fair / expo",
+    "metadata": {
+      "source_channel": "news_and_listing",
+      "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWEU1eWZkZDJSWEMyR3JhMTJvdk4xcmc1R3FnbGd1XzR5Qmt6LWhEd180Y0RFRlB0RHk1bmw3aGZvX3JVWHNxeHl5YmhXcGkxUXFnbGE5YzcwS2VJR0laSFFpbjQtWkVSVUU1Zk9xalBVbzNwZ1FPSDlEMGhkYW4zYkdHbmtJNk9zMHp4b2RVSkVUZTNxa2xlcHlWcGpZa1plcU9jTTROSWl1dDE0clc4RW1ULTQ3bGljNU1kZktfRkt0OFNuZDJjeVpGSQ?oc=5",
+      "retrieval_strategy": "google_news_rss_with_user_agent_rotation",
+      "date_is_publication_proxy": false,
+      "event_date_source": "extracted_from_text_range",
+      "event_period_start": "2027-05-21",
+      "event_period_end": "2027-05-22",
+      "event_period_text": "May 21-22, 2027",
+      "source_publication_date": "2026-05-09",
+      "event_name_source": "rss",
+      "location_text_source": "rss_text",
+      "all_detected_sources": [
+        "general_events"
+      ],
+      "source_diversity_score": 1,
+      "relevance_score": 4,
+      "enrichment": {
+        "geocode_precision": "city",
+        "category_primary": "Trade fair / expo",
+        "subcategories": [
+          "trade_expo"
+        ],
+        "source_agent": "enrichment_agent",
+        "nlp_crowd_extracted": null,
+        "nlp_duration_days_extracted": null,
+        "nlp_project_budget_crore": null,
+        "nlp_diesel_signal": {
+          "strength": 0,
+          "signals": [],
+          "dg_sets_mentioned": false
+        },
+        "nlp_organizer": null,
+        "crowd_size_band": "2k-10k",
+        "crowd_size_point_estimate": 5000,
+        "infrastructure_scale_0_10": 7.0,
+        "estimated_duration_hours": 36.0,
+        "composite_scale_0_100": 39.0
+      }
+    },
+    "subcategories": [
+      "trade_expo"
+    ],
+    "crowd_size_band": "2k-10k",
+    "crowd_size_point_estimate": 5000,
+    "infrastructure_scale_0_10": 7.0,
+    "geocode_precision": "city",
+    "event_id": 25
+  },
+  {
+    "event_name": "Land And Leisure Homes Expo 2026 | 17 – 18 -19 April at Nehru Centre, Worli: India’s Premier Property Exhibition for Land, Villas And Second Homes in Mumbai",
+    "event_date": "2027-04-19",
+    "location_text": "Mumbai, India",
+    "location_lat_long": {
+      "lat": 19.076,
+      "lon": 72.8777
+    },
+    "event_type": "general",
+    "source": "general_events",
+    "estimated_scale": 39.0,
+    "estimated_duration_hours": 36.0,
+    "category": "Trade fair / expo",
+    "metadata": {
+      "source_channel": "news_and_listing",
+      "source_url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQdFB4dVhkUGtRYXFObUhrTHdpV2czWnRkQzlQQ2RYeDJ1REdjcS00SFVLWHNLVjNCVWcxMUtOWGpNTnA3NU12U192Q0tMVFFOV1FLT0N3TUxhRWFhUG5pNjZRNWZpQ2VvbU41U2ZEMlJha2pDQkZDb0tMZ3Njb3BtSDVVNFBuZmQyc09WaVFqbmRMSFVVb2hFTnhIbDZhd0hRQ2FzTGppRWgxUmZCTFpDSUV3Q0dYOGZwc1RqQTBsWlFOMmZ4NmlJS3Z3cnJQaGt0c1pmQ0lWdV9YWDExN0FCSFRaU2lGSVFzUUpYSXFVQnF3YXkxelpWZzRtT05BUHR4LXdoRVRBSXdrbUVZVEtzVDZDaFJaZkJKZHZoblAxOENmWGdv0gGkAkFVX3lxTFB0UHh1WGRQa1FhcU5tSGtMd2lXZzNadGRDOVBDZFh4MnVER2NxLTRIVUtYc0tWM0JVZzExS05Yak1OcDc1TXZTX3ZDS0xUUU5XUUtPQ3dNTGFFYWFQbmk2NlE1ZmlDZW9tTjVTZkQyUmFrakNCRkNvS0xnc2NvcG1INVU0UG5mZDJzT1ZpUWpuZExIVVVvaEVOeEhsNmF3SFFDYXNMamlFaDFSZkJMWkNJRXdDR1g4ZnBzVGpBMGxaUU4yZng2aUlLdndyclBoa3RzWmZDSVZ1X1hYMTE3QUJIVFpTaUZJUXNRSlhJcVVCcXdheTF6WlZnNG1PTkFQdHgtd2hFVEFJd2ttRVlUS3NUNkNoUlpmQkpkdmhuUDE4Q2ZYZ28?oc=5",
+      "retrieval_strategy": "google_news_rss_with_user_agent_rotation",
+      "date_is_publication_proxy": false,
+      "event_date_source": "extracted_from_text",
+      "event_period_start": null,
+      "event_period_end": null,
+      "event_period_text": null,
+      "source_publication_date": "2026-04-15",
+      "event_name_source": "rss",
+      "location_text_source": "rss_text",
+      "all_detected_sources": [
+        "general_events"
+      ],
+      "source_diversity_score": 1,
+      "relevance_score": 4,
+      "enrichment": {
+        "geocode_precision": "city",
+        "category_primary": "Trade fair / expo",
+        "subcategories": [
+          "trade_expo"
+        ],
+        "source_agent": "enrichment_agent",
+        "nlp_crowd_extracted": null,
+        "nlp_duration_days_extracted": 2.0,
+        "nlp_project_budget_crore": null,
+        "nlp_diesel_signal": {
+          "strength": 0,
+          "signals": [],
+          "dg_sets_mentioned": false
+        },
+        "nlp_organizer": null,
+        "crowd_size_band": "2k-10k",
+        "crowd_size_point_estimate": 5000,
+        "infrastructure_scale_0_10": 7.0,
+        "estimated_duration_hours": 36.0,
+        "composite_scale_0_100": 39.0
+      }
+    },
+    "subcategories": [
+      "trade_expo"
+    ],
+    "crowd_size_band": "2k-10k",
+    "crowd_size_point_estimate": 5000,
+    "infrastructure_scale_0_10": 7.0,
+    "geocode_precision": "city",
+    "event_id": 26
+  },
+  {
+    "event_name": "India Food Pack Expo",
+    "event_date": "2026-07-20",
+    "location_text": "Coimbatore, India",
+    "location_lat_long": {
+      "lat": 11.0168,
+      "lon": 76.9558
+    },
+    "event_type": "general",
+    "source": "general_events",
+    "estimated_scale": 28.58,
+    "estimated_duration_hours": 6.0,
+    "category": "Trade fair / expo",
+    "metadata": {
+      "source_channel": "news_and_listing",
+      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZjZpY205SGdxbjVOZTlLUFBFT05lVEEwMnMyWEJaOFVGTDlvS2xXTTNkSmYzUWxyZ1lmYjFJR05qLXU4MFJCcTRhRkFyRW93OXlxSE16RTJUTE5jNG5CZlRCdXUxZWQycVNIUy1famFUdW5aYk43bTRHZC1IMEZLaXlLYWx0MFhkUTN5aFBhOUpwZmh3UzUzek51V0IzS3lkMnBpcVF5eWk3U3lsejhRekVUbEoyVEE1N3BR0gHIAUFVX3lxTE5KaGxWRWxzUUFHRlhvSnQ1VlpnczQxVk9JeDhEN3RYSTdyQzJaWl9Idm0zTzZVcVpwb2U0TTN5M25WOUxqVU1wVFVxVWd5bDZvWGNiSXE0QmVyQ085WGxabXBoaGVJbnF2aVBUVExLSjdDUzZoVXdkcDZPNXNjRDhiZGlldEYxU295b0dNUkVpVkNnM3NnSXhaRnp3VUhwemwtQXJEVGRWZmphRWN4amJrRExXREtSeEphTEN5MFRHazVfM1BueHFj?oc=5",
+      "retrieval_strategy": "google_news_rss_with_user_agent_rotation",
+      "date_is_publication_proxy": false,
+      "event_date_source": "extracted_from_text",
+      "event_period_start": null,
+      "event_period_end": null,
+      "event_period_text": null,
+      "source_publication_date": "2026-05-03",
+      "event_name_source": "rss",
+      "location_text_source": "rss_text",
+      "all_detected_sources": [
+        "general_events"
+      ],
+      "source_diversity_score": 1,
+      "relevance_score": 3,
+      "enrichment": {
+        "geocode_precision": "city",
+        "category_primary": "Trade fair / expo",
+        "subcategories": [
+          "trade_expo"
+        ],
+        "source_agent": "enrichment_agent",
+        "nlp_crowd_extracted": null,
+        "nlp_duration_days_extracted": null,
+        "nlp_project_budget_crore": null,
+        "nlp_diesel_signal": {
+          "strength": 0,
+          "signals": [],
+          "dg_sets_mentioned": false
+        },
+        "nlp_organizer": null,
+        "crowd_size_band": "2k-10k",
+        "crowd_size_point_estimate": 5000,
+        "infrastructure_scale_0_10": 7.0,
+        "estimated_duration_hours": 6.0,
+        "composite_scale_0_100": 28.58
+      }
+    },
+    "subcategories": [
+      "trade_expo"
+    ],
+    "crowd_size_band": "2k-10k",
+    "crowd_size_point_estimate": 5000,
+    "infrastructure_scale_0_10": 7.0,
+    "geocode_precision": "city",
+    "event_id": 27
+  },
+  {
+    "event_name": "India Dairy Processing Expo 2026 – 1 to 3 July 2026 at CODISSIA Trade Fair Complex, Coimbatore",
+    "event_date": "2026-07-20",
+    "location_text": "Coimbatore, India",
+    "location_lat_long": {
+      "lat": 11.0168,
+      "lon": 76.9558
+    },
+    "event_type": "general",
+    "source": "general_events",
+    "estimated_scale": 28.58,
+    "estimated_duration_hours": 6.0,
+    "category": "Trade fair / expo",
+    "metadata": {
+      "source_channel": "news_and_listing",
+      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNS0Rya2pJMEJ6OUstS2l1cDFuSXVRc1lkU216TmdKVHVWanM2MXQ0UExmVXItb2duSU9aQWlVV0x1U0c2V0FBRmhWODNuVjhQVDhtY2JTamhUeHBpbjAwSGw4VlkwNG5fZVZXSVpoOWF0NXo2LUktaEJKWF82NXZqQkZ1VEhyajluRDJRUUQwRVdoeDZzc01WOG9wdkQzeng5NVZEcGp5Q1h6VHhyZHZVY3A2NTVyQ0liNlQxOFJGcHgyOE9OOXfSAdMBQVVfeXFMTkk3Q1FTT0NkSTVId1RTaXM5b3N3SDlhUzNqT3ljTHFjYnpEOWdsRERTNnhNZDI0TVJibTBMTmhoajBkcGY3eGhLNmtyVVN5QzkyOHpXVGMyeU1obkpxMlN4Qm5LYU5pVHZGSEswY0lqWlJ4ek44OHRVTWhGSWk1ZUFQRU1IWTNjWU1ycEJmSzlLRTBENEZ6c3VWMjNobE5wMkVPMVhWMFVqOWNCeHpQMGZvM2dKQmF5NFY3OEVFa01zbC1JeFp5Snh2QThOTlE3ZDZVdw?oc=5",
+      "retrieval_strategy": "google_news_rss_with_user_agent_rotation",
+      "date_is_publication_proxy": false,
+      "event_date_source": "extracted_from_text",
+      "event_period_start": null,
+      "event_period_end": null,
+      "event_period_text": null,
+      "source_publication_date": "2026-05-03",
+      "event_name_source": "rss",
+      "location_text_source": "rss_text",
+      "all_detected_sources": [
+        "general_events"
+      ],
+      "source_diversity_score": 1,
+      "relevance_score": 4,
+      "enrichment": {
+        "geocode_precision": "city",
+        "category_primary": "Trade fair / expo",
+        "subcategories": [
+          "trade_expo"
+        ],
+        "source_agent": "enrichment_agent",
+        "nlp_crowd_extracted": null,
+        "nlp_duration_days_extracted": null,
+        "nlp_project_budget_crore": null,
+        "nlp_diesel_signal": {
+          "strength": 0,
+          "signals": [],
+          "dg_sets_mentioned": false
+        },
+        "nlp_organizer": null,
+        "crowd_size_band": "2k-10k",
+        "crowd_size_point_estimate": 5000,
+        "infrastructure_scale_0_10": 7.0,
+        "estimated_duration_hours": 6.0,
+        "composite_scale_0_100": 28.58
+      }
+    },
+    "subcategories": [
+      "trade_expo"
+    ],
+    "crowd_size_band": "2k-10k",
+    "crowd_size_point_estimate": 5000,
+    "infrastructure_scale_0_10": 7.0,
+    "geocode_precision": "city",
+    "event_id": 28
+  },
+  {
+    "event_name": "Food & Drink Processing Expo",
+    "event_date": "2026-07-20",
+    "location_text": "Coimbatore, India",
+    "location_lat_long": {
+      "lat": 11.0168,
+      "lon": 76.9558
+    },
+    "event_type": "general",
+    "source": "general_events",
+    "estimated_scale": 28.58,
+    "estimated_duration_hours": 6.0,
+    "category": "Trade fair / expo",
+    "metadata": {
+      "source_channel": "news_and_listing",
+      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUnlOVjhmZDdQTkNqLUZNSWFheUdiQnMyTV9MYW5mSjE2RHM1TUYyRFA2Wk9xRkRIbENGWGZnOWFsZEFfaDZvUjUwMXZjcnpUbU1CdzlfMDdnNFB1S2xrTExsS1hXOGpTc29KQURBdTBsTE5iR3UyNC1EaFA0ZzJ4YTF1RDEyOU5HUFVKUmlaZTdWQzJOZlQ5YjNESnMybDB5Y1dlc1BlR29zSTY4WExYeDQwR282am8yc2JLVllIb0RDX0nSAdABQVVfeXFMUDhCeGVnY0hMd3Q5M1JIWHZBZk52c29oN09yWEFQdGIxY2lheVE1NllZV0VQWU96cjFXX241YXpMcklKcHBKVVJEM0hUUGctQ1lkbE1LZjU5cllSZjI1Z0dDbzZrYXIwWjVBSlp2d290UEN5OTlpU3VyZmdRZUplVjZpMHZHRlF6VWVTRDlvTHRBOU1YTFdwZ0Z5cDlkYl92VEotXzhDdWZnWGJ4elN1NUFsaXRjVTJOcXVobjFjWmVvcUl5Z0ZuQVF2UzQtOW5uTw?oc=5",
+      "retrieval_strategy": "google_news_rss_with_user_agent_rotation",
+      "date_is_publication_proxy": false,
+      "event_date_source": "extracted_from_text",
+      "event_period_start": null,
+      "event_period_end": null,
+      "event_period_text": null,
+      "source_publication_date": "2026-05-03",
+      "event_name_source": "rss",
+      "location_text_source": "rss_text",
+      "all_detected_sources": [
+        "general_events"
+      ],
+      "source_diversity_score": 1,
+      "relevance_score": 3,
+      "enrichment": {
+        "geocode_precision": "city",
+        "category_primary": "Trade fair / expo",
+        "subcategories": [
+          "trade_expo"
+        ],
+        "source_agent": "enrichment_agent",
+        "nlp_crowd_extracted": null,
+        "nlp_duration_days_extracted": null,
+        "nlp_project_budget_crore": null,
+        "nlp_diesel_signal": {
+          "strength": 0,
+          "signals": [],
+          "dg_sets_mentioned": false
+        },
+        "nlp_organizer": null,
+        "crowd_size_band": "2k-10k",
+        "crowd_size_point_estimate": 5000,
+        "infrastructure_scale_0_10": 7.0,
+        "estimated_duration_hours": 6.0,
+        "composite_scale_0_100": 28.58
+      }
+    },
+    "subcategories": [
+      "trade_expo"
+    ],
+    "crowd_size_band": "2k-10k",
+    "crowd_size_point_estimate": 5000,
+    "infrastructure_scale_0_10": 7.0,
+    "geocode_precision": "city",
+    "event_id": 29
+  },
+  {
+    "event_name": "India International Hospitality Expo (IHE)",
+    "event_date": "2026-08-20",
+    "location_text": "Delhi NCR, India",
+    "location_lat_long": {
+      "lat": 28.6139,
+      "lon": 77.209
+    },
+    "event_type": "general",
+    "source": "general_events",
+    "estimated_scale": 63.58,
+    "estimated_duration_hours": 6.0,
+    "category": "Trade fair / expo",
+    "metadata": {
+      "source_channel": "news_and_listing",
+      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU0hacFBLQ1FxVzU4MjdyVDFoSndRNmxzVEpVQWFSc3NPUHA5RGhiWmM5M1NhVndyeThxaUE5U0ttV1Z5aUhfWTdKR1YwcVF2RHVQRm5DcTc0M215NUozNERvUlcybnd4SVVLMkJsclVUbUVrMnMxMjh3SmdSVkc5YnFYdk15V3JBQVNJQ0ZvTVFQVU5CSWxtOUZvR0loQTMxRXgybDd6elIyaDdFSk93WmZiNERtX0xxTnhZWUExMmxOU1VPaU53NEcwd3VmcTBP0gHeAUFVX3lxTFBFa3JwOXF2YXRKUFJfZ3ZfRWhHN3Q4LXMteFdKcjdlVE9ELTdNRnA4Vjlob3ktNHBLVVloSzFUN282Mlp0bTJzQ0JWTEZ3T1dENXJfbFE2QjZubFhOLXVIUlVBZmh5NGUxV01QRmhQQzJDMks1RUNQdEd4enhVR1p0ektfbWltcjJ6TVdfdHRMc0JPM3BzckV2ZFpCS3NtdzR1NnlQZmxYVDlHQ1FUX0FLT2FvZWxkS3RmM1ZHMVFFZFlTZUV5NFNrSmRSam5FeUY5M1JFM0Z5RHR0WUlsZw?oc=5",
+      "retrieval_strategy": "google_news_rss_with_user_agent_rotation",
+      "date_is_publication_proxy": false,
+      "event_date_source": "extracted_from_text",
+      "event_period_start": null,
+      "event_period_end": null,
+      "event_period_text": null,
+      "source_publication_date": "2026-04-05",
+      "event_name_source": "rss",
+      "location_text_source": "rss_text",
+      "all_detected_sources": [
+        "general_events"
+      ],
+      "source_diversity_score": 1,
+      "relevance_score": 3,
+      "enrichment": {
+        "geocode_precision": "state",
+        "category_primary": "Trade fair / expo",
+        "subcategories": [
+          "trade_expo"
+        ],
+        "source_agent": "enrichment_agent",
+        "nlp_crowd_extracted": null,
+        "nlp_duration_days_extracted": null,
+        "nlp_project_budget_crore": null,
+        "nlp_diesel_signal": {
+          "strength": 0,
+          "signals": [],
+          "dg_sets_mentioned": false
+        },
+        "nlp_organizer": null,
+        "crowd_size_band": "50k+",
+        "crowd_size_point_estimate": 75000,
+        "infrastructure_scale_0_10": 9.0,
+        "estimated_duration_hours": 6.0,
+        "composite_scale_0_100": 63.58
+      }
+    },
+    "subcategories": [
+      "trade_expo"
+    ],
+    "crowd_size_band": "50k+",
+    "crowd_size_point_estimate": 75000,
+    "infrastructure_scale_0_10": 9.0,
+    "geocode_precision": "state",
+    "event_id": 30
+  },
+  {
+    "event_name": "ProFood India Expo",
+    "event_date": "2026-10-20",
+    "location_text": "Mumbai, India",
+    "location_lat_long": {
+      "lat": 19.076,
+      "lon": 72.8777
+    },
+    "event_type": "general",
+    "source": "general_events",
+    "estimated_scale": 28.58,
+    "estimated_duration_hours": 6.0,
+    "category": "Trade fair / expo",
+    "metadata": {
+      "source_channel": "news_and_listing",
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRUlLSUNVQTVWbFptNjFMSG1Rbl9zdWdpRzJsYnVpYVJIS0w0LWpfOUd6TmRKSDAwQnQ1RW1GeHl2c3AxQXBRVldrM2I4NmI2MmROVUhlM0FlR2pfWUZ3MnJQM1lGOHB6ejlOQUxGMGg1UEpaM2FNbkduN3pBeTNHSVhOa2xFblYyZjlJTnFqdjlZaGdYSGlHdkxwbV9iWnkzdFlnQ2l3cUdSRG1JRHBDbmNTbWFPUdIBwwFBVV95cUxPV01CRHRteXk2RFFLZGU5Y0xKWlhGQVVDY0EzVWtTSDNnaDZYTU5GTG5XMXRDZUo5NG5BXzQ3Tk5rT1ZCVktfRGRQNm5oa2JLZzBheThTeUJJV1BlNlVXSzhEbElRVkZkTUdkM3JjbFhGTVhmc1ZoaENEclVoYnFQZm5FZ2pWVkFqMUxSYi1qTEplTnltZjZ1bHRkdEdoREVwWVFUWnBVMnNPUzlBWHJtNENJakV1cGRJLURtUVFmbUZmd1k?oc=5",
+      "retrieval_strategy": "google_news_rss_with_user_agent_rotation",
+      "date_is_publication_proxy": false,
+      "event_date_source": "extracted_from_text",
+      "event_period_start": null,
+      "event_period_end": null,
+      "event_period_text": null,
+      "source_publication_date": "2026-04-18",
+      "event_name_source": "rss",
+      "location_text_source": "rss_text",
+      "all_detected_sources": [
+        "general_events"
+      ],
+      "source_diversity_score": 1,
+      "relevance_score": 3,
+      "enrichment": {
+        "geocode_precision": "city",
+        "category_primary": "Trade fair / expo",
+        "subcategories": [
+          "trade_expo"
+        ],
+        "source_agent": "enrichment_agent",
+        "nlp_crowd_extracted": null,
+        "nlp_duration_days_extracted": null,
+        "nlp_project_budget_crore": null,
+        "nlp_diesel_signal": {
+          "strength": 0,
+          "signals": [],
+          "dg_sets_mentioned": false
+        },
+        "nlp_organizer": null,
+        "crowd_size_band": "2k-10k",
+        "crowd_size_point_estimate": 5000,
+        "infrastructure_scale_0_10": 7.0,
+        "estimated_duration_hours": 6.0,
+        "composite_scale_0_100": 28.58
+      }
+    },
+    "subcategories": [
+      "trade_expo"
+    ],
+    "crowd_size_band": "2k-10k",
+    "crowd_size_point_estimate": 5000,
+    "infrastructure_scale_0_10": 7.0,
+    "geocode_precision": "city",
+    "event_id": 31
+  },
+  {
+    "event_name": "Bharat Food & Pack Expo",
+    "event_date": "2026-07-20",
+    "location_text": "Jaipur, India",
+    "location_lat_long": {
+      "lat": 26.9124,
+      "lon": 75.7873
+    },
+    "event_type": "general",
+    "source": "general_events",
+    "estimated_scale": 28.58,
+    "estimated_duration_hours": 6.0,
+    "category": "Trade fair / expo",
+    "metadata": {
+      "source_channel": "news_and_listing",
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcGQzcXlVM2xkd0hIMVROS3VkY1ZMck9laUEzNG8tc3lOTEpoTWt6WlF1cGU3aFMtZWVLV1U2WUZJMkhYandXWFpSWDBVcVJnT09zNjMwUFNrN2ZxS1dnZXVUVmw2ZWFMNjduVGkyMGpITDBJcXZoVE1uLWNWU1NLUmI0SlNvcFZaRDRuZlNORVVxMURDNmRzcjZiQdIBqAFBVV95cUxPWjFqSzdINlVvanY0NVdzS25LajlnZWR4c3M3aExVQ3FSYS11a242QzNLTzJLYi1UUWRBSjJOOVY5QTl6MEx1WGlRNEpDUzR0Z3o3THRNb3pIOThyZkctemU1aDRNaXhuWnF2ODhZRUhpUnM2eHVsZVdUSkdUY203ai10SmJSVlFiMWQyZURnRDB2cW5wTzA5WnBXYUI2QjZ0N1hNanExV2Y?oc=5",
+      "retrieval_strategy": "google_news_rss_with_user_agent_rotation",
+      "date_is_publication_proxy": false,
+      "event_date_source": "extracted_from_text",
+      "event_period_start": null,
+      "event_period_end": null,
+      "event_period_text": null,
+      "source_publication_date": "2026-01-20",
+      "event_name_source": "rss",
+      "location_text_source": "rss_text",
+      "all_detected_sources": [
+        "general_events"
+      ],
+      "source_diversity_score": 1,
+      "relevance_score": 3,
+      "enrichment": {
+        "geocode_precision": "city",
+        "category_primary": "Trade fair / expo",
+        "subcategories": [
+          "trade_expo"
+        ],
+        "source_agent": "enrichment_agent",
+        "nlp_crowd_extracted": null,
+        "nlp_duration_days_extracted": null,
+        "nlp_project_budget_crore": null,
+        "nlp_diesel_signal": {
+          "strength": 0,
+          "signals": [],
+          "dg_sets_mentioned": false
+        },
+        "nlp_organizer": null,
+        "crowd_size_band": "2k-10k",
+        "crowd_size_point_estimate": 5000,
+        "infrastructure_scale_0_10": 7.0,
+        "estimated_duration_hours": 6.0,
+        "composite_scale_0_100": 28.58
+      }
+    },
+    "subcategories": [
+      "trade_expo"
+    ],
+    "crowd_size_band": "2k-10k",
+    "crowd_size_point_estimate": 5000,
+    "infrastructure_scale_0_10": 7.0,
+    "geocode_precision": "city",
+    "event_id": 32
+  },
+  {
+    "event_name": "Brews & Spirits Expo",
+    "event_date": "2026-09-20",
+    "location_text": "Bengaluru, India",
+    "location_lat_long": {
+      "lat": 12.9716,
+      "lon": 77.5946
+    },
+    "event_type": "general",
+    "source": "general_events",
+    "estimated_scale": 28.58,
+    "estimated_duration_hours": 6.0,
+    "category": "Trade fair / expo",
+    "metadata": {
+      "source_channel": "news_and_listing",
+      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbVhRUWtiUmxQQTd0My0zdC1vLWJ4eS1NZktxZ2hsZFhEb2s0cTlHNWRlSVBMcWRjaFp4MkJ2TUI1cFJvcmdWU1dJdkVxRXpTQ0t3Sm56clR0ZktRZ3ljeUVZSThUZTdSQzdWcEhyYUVLdmJVc1Y2ZmozbXczM0w4UVBZaFdlN1REdGk2R2JHNS1fODZuQzRuWDFILTNwdFZKRmFhNTZ1OFVMTkJKQnMtTnZsZDZoTWFHT0p0eTBwRWI4WXJqTHJPR0tUMzdiaDN60gHeAUFVX3lxTE4tb29OaUtYQWFRNzB4bWdXSmtrRFRUZEM3QVRfa0tlVUlRUmtnbUhtSDRkdkNIUjd6SU04X2dxanlKTHVYWlJTWjdsQ29lRVJsdF9nQzVNVkNKOVlRSFR5LWI0MmpRbVpmSm5zeUV1cDE0eTVPMGY4MGhiSHR2RkZtNEIxWTVFMGFDUmVxSjRtZDNndWd5R2hSMlZzX29OVzctMzZtQS1MNkxtRGhxdUMzY2pUa3VPTG94N0JVUlItUjgyMVQxNjFyQ28tTHllOWgtaEZkM3phbzBoRk8xQQ?oc=5",
+      "retrieval_strategy": "google_news_rss_with_user_agent_rotation",
+      "date_is_publication_proxy": false,
+      "event_date_source": "extracted_from_text",
+      "event_period_start": null,
+      "event_period_end": null,
+      "event_period_text": null,
+      "source_publication_date": "2026-05-10",
+      "event_name_source": "rss",
+      "location_text_source": "rss_text",
+      "all_detected_sources": [
+        "general_events"
+      ],
+      "source_diversity_score": 1,
+      "relevance_score": 3,
+      "enrichment": {
+        "geocode_precision": "city",
+        "category_primary": "Trade fair / expo",
+        "subcategories": [
+          "trade_expo"
+        ],
+        "source_agent": "enrichment_agent",
+        "nlp_crowd_extracted": null,
+        "nlp_duration_days_extracted": null,
+        "nlp_project_budget_crore": null,
+        "nlp_diesel_signal": {
+          "strength": 0,
+          "signals": [],
+          "dg_sets_mentioned": false
+        },
+        "nlp_organizer": null,
+        "crowd_size_band": "2k-10k",
+        "crowd_size_point_estimate": 5000,
+        "infrastructure_scale_0_10": 7.0,
+        "estimated_duration_hours": 6.0,
+        "composite_scale_0_100": 28.58
+      }
+    },
+    "subcategories": [
+      "trade_expo"
+    ],
+    "crowd_size_band": "2k-10k",
+    "crowd_size_point_estimate": 5000,
+    "infrastructure_scale_0_10": 7.0,
+    "geocode_precision": "city",
+    "event_id": 33
+  },
+  {
+    "event_name": "Aviation India and South Asia Summit & Exhibition 2026 Opens Registration for 3–4 November 2026 Event in New Delhi",
+    "event_date": "2026-11-20",
+    "location_text": "New Delhi, India",
+    "location_lat_long": {
+      "lat": 28.6139,
+      "lon": 77.209
+    },
+    "event_type": "general",
+    "source": "general_events",
+    "estimated_scale": 39.0,
+    "estimated_duration_hours": 36.0,
+    "category": "Trade fair / expo",
+    "metadata": {
+      "source_channel": "news_and_listing",
+      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPOC1GWEZDSHlZU3lJeUQwdGJSeURyWjNFUVJDS3J4T0FSS3BfcEJONm1JeFNza2xRN0NZWUprOVVRcjNOak9TZlR5WlZFYmJjUFBTLWdJNGYycHVHVGkyTEFGb1A4bnJNRnVuT1pRMGVvdHJhWUd4OXFndWZHbjN1U09LS1lLZld2c2lfOE1qemtlVFB2LXowa1lkdVE2Tmo5Rm1jUzNaVFhCX1lFcG5fZXROcDRZMEVUOEc1ZmlieVByaS1JYVgzNHd2dWZQZw?oc=5",
+      "retrieval_strategy": "google_news_rss_with_user_agent_rotation",
+      "date_is_publication_proxy": false,
+      "event_date_source": "extracted_from_text",
+      "event_period_start": null,
+      "event_period_end": null,
+      "event_period_text": null,
+      "source_publication_date": "2026-05-31",
+      "event_name_source": "rss",
+      "location_text_source": "rss_text",
+      "all_detected_sources": [
+        "general_events"
+      ],
+      "source_diversity_score": 1,
+      "relevance_score": 3,
+      "enrichment": {
+        "geocode_precision": "city",
+        "category_primary": "Trade fair / expo",
+        "subcategories": [
+          "trade_expo"
+        ],
+        "source_agent": "enrichment_agent",
+        "nlp_crowd_extracted": null,
+        "nlp_duration_days_extracted": 2.0,
+        "nlp_project_budget_crore": null,
+        "nlp_diesel_signal": {
+          "strength": 0,
+          "signals": [],
+          "dg_sets_mentioned": false
+        },
+        "nlp_organizer": null,
+        "crowd_size_band": "2k-10k",
+        "crowd_size_point_estimate": 5000,
+        "infrastructure_scale_0_10": 7.0,
+        "estimated_duration_hours": 36.0,
+        "composite_scale_0_100": 39.0
+      }
+    },
+    "subcategories": [
+      "trade_expo"
+    ],
+    "crowd_size_band": "2k-10k",
+    "crowd_size_point_estimate": 5000,
+    "infrastructure_scale_0_10": 7.0,
+    "geocode_precision": "city",
+    "event_id": 34
   }
 ]

@@ -2,53 +2,8 @@
   "review_records": [
     {
       "id": 1,
-      "name": "India inflation likely rose to 3.4% in March 2026: Mint poll",
-      "date": "20/03/2027",
-      "location": "New Delhi, India",
-      "category": "Political / election",
-      "estimated_attendance": 5000,
-      "duration_days": 1.0,
-      "source_agent": "demand_estimation_agent",
-      "refined_diesel_scoring": {
-        "crowd_score": 5.0,
-        "duration_score": 4.0,
-        "power_intensity_score": 8.5,
-        "infrastructure_score": 5.0,
-        "regional_reliance_score": 5.0,
-        "normalized_values": {
-          "c": 0.5,
-          "d": 0.4,
-          "p": 0.85,
-          "i": 0.5,
-          "r": 0.5
-        },
-        "raw_index": 0.585,
-        "raw_index_after_analog": 0.585,
-        "high_demand_ref": 0.8,
-        "final_diesel_score": 7.31,
-        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
-      },
-      "enhanced_litres_estimation": {
-        "method_1_category_based": 180000,
-        "method_2_score_multiplier": 144738,
-        "final_estimate_litres_per_day": 162369,
-        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
-      },
-      "confidence_scoring": {
-        "source_reliability": 0.82,
-        "data_completeness": 0.98,
-        "source_corroboration": 0.8,
-        "temporal_proximity": 0.75,
-        "confidence_percentage": 84,
-        "confidence_level": "MEDIUM"
-      },
-      "diesel_demand_score_0_10": 7.31,
-      "confidence_score_0_100": 84.0
-    },
-    {
-      "id": 2,
-      "name": "India's growth may slow to 6.6% in FY27 due to West Asia war: World Bank",
-      "date": "28/02/2027",
+      "name": "RBI allows banks to give loans for FCNR deposits",
+      "date": "05/06/2027",
       "location": "New Delhi, India",
       "category": "Infrastructure",
       "estimated_attendance": 1000,
@@ -91,11 +46,11 @@
       "confidence_score_0_100": 84.0
     },
     {
-      "id": 3,
-      "name": "BJP chief summons ex-MP Sanjeev Balyan over ‘silence’ during Bhagwant Mann’s jibe at PM Modi at UP event",
-      "date": "20/05/2026",
-      "location": "Uttar Pradesh, India",
-      "category": "Agricultural",
+      "id": 2,
+      "name": "Udhayanidhi Stalin takes ‘divorce’ swipe at CM Vijay over farmers' protest remarks: 'A wife looking for a husband'",
+      "date": "20/12/2026",
+      "location": "New Delhi, India",
+      "category": "Agriculture / farmers",
       "estimated_attendance": 4000,
       "duration_days": 1.0,
       "source_agent": "demand_estimation_agent",
@@ -104,205 +59,69 @@
         "duration_score": 2.0,
         "power_intensity_score": 5.5,
         "infrastructure_score": 5.0,
-        "regional_reliance_score": 8.5,
+        "regional_reliance_score": 5.0,
         "normalized_values": {
           "c": 0.5,
           "d": 0.2,
           "p": 0.55,
           "i": 0.5,
-          "r": 0.85
+          "r": 0.5
         },
-        "raw_index": 0.49,
-        "raw_index_after_analog": 0.49,
+        "raw_index": 0.455,
+        "raw_index_after_analog": 0.455,
         "high_demand_ref": 0.8,
-        "final_diesel_score": 6.12,
+        "final_diesel_score": 5.69,
         "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
       },
       "enhanced_litres_estimation": {
         "method_1_category_based": 45000,
-        "method_2_score_multiplier": 30294,
-        "final_estimate_litres_per_day": 37647,
+        "method_2_score_multiplier": 28165,
+        "final_estimate_litres_per_day": 36583,
         "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
       },
       "confidence_scoring": {
         "source_reliability": 0.82,
-        "data_completeness": 0.86,
+        "data_completeness": 0.98,
         "source_corroboration": 0.8,
-        "temporal_proximity": 0.92,
-        "confidence_percentage": 85,
-        "confidence_level": "MEDIUM"
-      },
-      "diesel_demand_score_0_10": 6.12,
-      "confidence_score_0_100": 85.0
-    },
-    {
-      "id": 4,
-      "name": "Tamil Nadu election 2026: Surrendering State’s rights to Centre is akin to slavery, says Chief Minister Stalin",
-      "date": "23/04/2026",
-      "location": "Tamil Nadu, India",
-      "category": "Political / election",
-      "estimated_attendance": 5000,
-      "duration_days": 1.0,
-      "source_agent": "demand_estimation_agent",
-      "refined_diesel_scoring": {
-        "crowd_score": 5.0,
-        "duration_score": 4.0,
-        "power_intensity_score": 6.5,
-        "infrastructure_score": 5.0,
-        "regional_reliance_score": 7.5,
-        "normalized_values": {
-          "c": 0.5,
-          "d": 0.4,
-          "p": 0.65,
-          "i": 0.5,
-          "r": 0.75
-        },
-        "raw_index": 0.55,
-        "raw_index_after_analog": 0.55,
-        "high_demand_ref": 0.8,
-        "final_diesel_score": 6.88,
-        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
-      },
-      "enhanced_litres_estimation": {
-        "method_1_category_based": 180000,
-        "method_2_score_multiplier": 136224,
-        "final_estimate_litres_per_day": 158112,
-        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
-      },
-      "confidence_scoring": {
-        "source_reliability": 0.82,
-        "data_completeness": 0.86,
-        "source_corroboration": 0.8,
-        "temporal_proximity": 0.98,
+        "temporal_proximity": 0.85,
         "confidence_percentage": 86,
         "confidence_level": "MEDIUM"
       },
-      "diesel_demand_score_0_10": 6.88,
+      "diesel_demand_score_0_10": 5.69,
       "confidence_score_0_100": 86.0
     },
     {
-      "id": 5,
-      "name": "Kerala To Hold First Kumbh Mela: Mega Religious Gathering In Malappuram From January 18",
-      "date": "18/01/2027",
-      "location": "Malappuram, India",
-      "category": "Religious / festival",
-      "estimated_attendance": 75000,
-      "duration_days": 1.0,
-      "source_agent": "demand_estimation_agent",
-      "refined_diesel_scoring": {
-        "crowd_score": 8.0,
-        "duration_score": 2.0,
-        "power_intensity_score": 7.0,
-        "infrastructure_score": 7.0,
-        "regional_reliance_score": 6.5,
-        "normalized_values": {
-          "c": 0.8,
-          "d": 0.2,
-          "p": 0.7,
-          "i": 0.7,
-          "r": 0.65
-        },
-        "raw_index": 0.62,
-        "raw_index_after_analog": 0.6448,
-        "high_demand_ref": 0.8,
-        "final_diesel_score": 8.06,
-        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r",
-        "historical_analog_note": "seasonal_major_festival_analog"
-      },
-      "enhanced_litres_estimation": {
-        "method_1_category_based": 60000,
-        "method_2_score_multiplier": 53196,
-        "final_estimate_litres_per_day": 56598,
-        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
-      },
-      "confidence_scoring": {
-        "source_reliability": 0.88,
-        "data_completeness": 0.98,
-        "source_corroboration": 0.8,
-        "temporal_proximity": 0.75,
-        "confidence_percentage": 85,
-        "confidence_level": "MEDIUM"
-      },
-      "diesel_demand_score_0_10": 8.06,
-      "confidence_score_0_100": 85.0
-    },
-    {
-      "id": 6,
-      "name": "Key events in Kerala today: Industrial expo, Zakir Hussain painting exhibition mark Jan 18",
-      "date": "18/01/2027",
-      "location": "Kerala, India",
-      "category": "Trade fair / expo",
+      "id": 3,
+      "name": "Bengaluru suburban rail deadline extended from October 2026 to March 2030",
+      "date": "20/10/2026",
+      "location": "Bengaluru, India",
+      "category": "Infrastructure / procurement",
       "estimated_attendance": 5000,
       "duration_days": 1.0,
       "source_agent": "demand_estimation_agent",
       "refined_diesel_scoring": {
         "crowd_score": 5.0,
         "duration_score": 2.0,
-        "power_intensity_score": 5.8,
-        "infrastructure_score": 7.0,
-        "regional_reliance_score": 7.5,
+        "power_intensity_score": 8.2,
+        "infrastructure_score": 8.0,
+        "regional_reliance_score": 5.0,
         "normalized_values": {
           "c": 0.5,
           "d": 0.2,
-          "p": 0.58,
-          "i": 0.7,
-          "r": 0.75
+          "p": 0.82,
+          "i": 0.8,
+          "r": 0.5
         },
-        "raw_index": 0.519,
-        "raw_index_after_analog": 0.519,
+        "raw_index": 0.581,
+        "raw_index_after_analog": 0.581,
         "high_demand_ref": 0.8,
-        "final_diesel_score": 6.49,
+        "final_diesel_score": 7.26,
         "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
       },
       "enhanced_litres_estimation": {
-        "method_1_category_based": 40000,
-        "method_2_score_multiplier": 28556,
-        "final_estimate_litres_per_day": 34278,
-        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
-      },
-      "confidence_scoring": {
-        "source_reliability": 0.88,
-        "data_completeness": 0.86,
-        "source_corroboration": 0.8,
-        "temporal_proximity": 0.75,
-        "confidence_percentage": 82,
-        "confidence_level": "MEDIUM"
-      },
-      "diesel_demand_score_0_10": 6.49,
-      "confidence_score_0_100": 82.0
-    },
-    {
-      "id": 7,
-      "name": "Bharat Food & Pack Expo",
-      "date": "20/07/2026",
-      "location": "Jaipur, India",
-      "category": "Trade fair / expo",
-      "estimated_attendance": 5000,
-      "duration_days": 1.0,
-      "source_agent": "demand_estimation_agent",
-      "refined_diesel_scoring": {
-        "crowd_score": 5.0,
-        "duration_score": 2.0,
-        "power_intensity_score": 5.8,
-        "infrastructure_score": 7.0,
-        "regional_reliance_score": 6.5,
-        "normalized_values": {
-          "c": 0.5,
-          "d": 0.2,
-          "p": 0.58,
-          "i": 0.7,
-          "r": 0.65
-        },
-        "raw_index": 0.509,
-        "raw_index_after_analog": 0.509,
-        "high_demand_ref": 0.8,
-        "final_diesel_score": 6.36,
-        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
-      },
-      "enhanced_litres_estimation": {
-        "method_1_category_based": 40000,
-        "method_2_score_multiplier": 27984,
-        "final_estimate_litres_per_day": 33992,
+        "method_1_category_based": 175000,
+        "method_2_score_multiplier": 139755,
+        "final_estimate_litres_per_day": 157378,
         "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
       },
       "confidence_scoring": {
@@ -313,86 +132,131 @@
         "confidence_percentage": 88,
         "confidence_level": "MEDIUM"
       },
-      "diesel_demand_score_0_10": 6.36,
+      "diesel_demand_score_0_10": 7.26,
       "confidence_score_0_100": 88.0
     },
     {
-      "id": 8,
-      "name": "PM roadshow in Patna on Nov 2",
-      "date": "02/11/2026",
-      "location": "Patna, India",
+      "id": 4,
+      "name": "ECI announces 2026 Tamil Nadu Assembly poll schedule, voting on April 23, counting on May 4",
+      "date": "23/04/2027",
+      "location": "Tamil Nadu, India",
       "category": "Political / election",
-      "estimated_attendance": 1200,
+      "estimated_attendance": 5000,
       "duration_days": 1.0,
       "source_agent": "demand_estimation_agent",
       "refined_diesel_scoring": {
-        "crowd_score": 3.5,
-        "duration_score": 2.0,
+        "crowd_score": 5.0,
+        "duration_score": 4.0,
         "power_intensity_score": 5.0,
         "infrastructure_score": 5.0,
-        "regional_reliance_score": 6.5,
+        "regional_reliance_score": 7.5,
         "normalized_values": {
-          "c": 0.35,
-          "d": 0.2,
+          "c": 0.5,
+          "d": 0.4,
           "p": 0.5,
           "i": 0.5,
-          "r": 0.65
+          "r": 0.75
         },
-        "raw_index": 0.4175,
-        "raw_index_after_analog": 0.4175,
+        "raw_index": 0.505,
+        "raw_index_after_analog": 0.505,
         "high_demand_ref": 0.8,
-        "final_diesel_score": 5.22,
+        "final_diesel_score": 6.31,
         "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
       },
       "enhanced_litres_estimation": {
         "method_1_category_based": 180000,
-        "method_2_score_multiplier": 103356,
-        "final_estimate_litres_per_day": 141678,
+        "method_2_score_multiplier": 124938,
+        "final_estimate_litres_per_day": 152469,
         "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
       },
       "confidence_scoring": {
         "source_reliability": 0.88,
-        "data_completeness": 0.98,
+        "data_completeness": 0.86,
         "source_corroboration": 0.8,
         "temporal_proximity": 0.75,
-        "confidence_percentage": 85,
+        "confidence_percentage": 82,
         "confidence_level": "MEDIUM"
       },
-      "diesel_demand_score_0_10": 5.22,
-      "confidence_score_0_100": 85.0
+      "diesel_demand_score_0_10": 6.31,
+      "confidence_score_0_100": 82.0
     },
     {
-      "id": 9,
-      "name": "Ultimate Guide to Events in Bhopal March 2026: Holi Parties, Conferences, Festivals, TEDx Talks, and More",
-      "date": "20/03/2027",
-      "location": "Bhopal, India",
-      "category": "Religious / festival",
+      "id": 5,
+      "name": "West Bengal Election Campaign Intensifies Ahead of April 29 Phase 2 Polling",
+      "date": "29/04/2027",
+      "location": "West Bengal, India",
+      "category": "Political / election",
+      "estimated_attendance": 5000,
+      "duration_days": 1.0,
+      "source_agent": "demand_estimation_agent",
+      "refined_diesel_scoring": {
+        "crowd_score": 5.0,
+        "duration_score": 4.0,
+        "power_intensity_score": 6.5,
+        "infrastructure_score": 5.0,
+        "regional_reliance_score": 8.5,
+        "normalized_values": {
+          "c": 0.5,
+          "d": 0.4,
+          "p": 0.65,
+          "i": 0.5,
+          "r": 0.85
+        },
+        "raw_index": 0.56,
+        "raw_index_after_analog": 0.56,
+        "high_demand_ref": 0.8,
+        "final_diesel_score": 7.0,
+        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
+      },
+      "enhanced_litres_estimation": {
+        "method_1_category_based": 180000,
+        "method_2_score_multiplier": 138600,
+        "final_estimate_litres_per_day": 159300,
+        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
+      },
+      "confidence_scoring": {
+        "source_reliability": 0.88,
+        "data_completeness": 0.86,
+        "source_corroboration": 0.8,
+        "temporal_proximity": 0.75,
+        "confidence_percentage": 82,
+        "confidence_level": "MEDIUM"
+      },
+      "diesel_demand_score_0_10": 7.0,
+      "confidence_score_0_100": 82.0
+    },
+    {
+      "id": 6,
+      "name": "Farmers march towards Moga; Punjab Govt schedules talks on February 20",
+      "date": "20/02/2027",
+      "location": "Moga, India",
+      "category": "Agriculture / farmers",
       "estimated_attendance": 5000,
       "duration_days": 1.0,
       "source_agent": "demand_estimation_agent",
       "refined_diesel_scoring": {
         "crowd_score": 5.0,
         "duration_score": 2.0,
-        "power_intensity_score": 7.0,
+        "power_intensity_score": 5.5,
         "infrastructure_score": 5.0,
         "regional_reliance_score": 6.5,
         "normalized_values": {
           "c": 0.5,
           "d": 0.2,
-          "p": 0.7,
+          "p": 0.55,
           "i": 0.5,
           "r": 0.65
         },
-        "raw_index": 0.515,
-        "raw_index_after_analog": 0.515,
+        "raw_index": 0.47,
+        "raw_index_after_analog": 0.47,
         "high_demand_ref": 0.8,
-        "final_diesel_score": 6.44,
+        "final_diesel_score": 5.88,
         "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
       },
       "enhanced_litres_estimation": {
-        "method_1_category_based": 60000,
-        "method_2_score_multiplier": 42504,
-        "final_estimate_litres_per_day": 51252,
+        "method_1_category_based": 45000,
+        "method_2_score_multiplier": 29106,
+        "final_estimate_litres_per_day": 37053,
         "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
       },
       "confidence_scoring": {
@@ -403,11 +267,461 @@
         "confidence_percentage": 85,
         "confidence_level": "MEDIUM"
       },
-      "diesel_demand_score_0_10": 6.44,
+      "diesel_demand_score_0_10": 5.88,
+      "confidence_score_0_100": 85.0
+    },
+    {
+      "id": 7,
+      "name": "Kolkata Police bans 'victory processions, rally, or public celebration' on May 4 for Bengal votes counting",
+      "date": "04/05/2027",
+      "location": "Kolkata, India",
+      "category": "Political / election",
+      "estimated_attendance": 5000,
+      "duration_days": 1.0,
+      "source_agent": "demand_estimation_agent",
+      "refined_diesel_scoring": {
+        "crowd_score": 5.0,
+        "duration_score": 4.0,
+        "power_intensity_score": 6.5,
+        "infrastructure_score": 5.0,
+        "regional_reliance_score": 5.0,
+        "normalized_values": {
+          "c": 0.5,
+          "d": 0.4,
+          "p": 0.65,
+          "i": 0.5,
+          "r": 0.5
+        },
+        "raw_index": 0.525,
+        "raw_index_after_analog": 0.525,
+        "high_demand_ref": 0.8,
+        "final_diesel_score": 6.56,
+        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
+      },
+      "enhanced_litres_estimation": {
+        "method_1_category_based": 180000,
+        "method_2_score_multiplier": 129888,
+        "final_estimate_litres_per_day": 154944,
+        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
+      },
+      "confidence_scoring": {
+        "source_reliability": 0.88,
+        "data_completeness": 0.98,
+        "source_corroboration": 0.8,
+        "temporal_proximity": 0.75,
+        "confidence_percentage": 85,
+        "confidence_level": "MEDIUM"
+      },
+      "diesel_demand_score_0_10": 6.56,
+      "confidence_score_0_100": 85.0
+    },
+    {
+      "id": 8,
+      "name": "PM Modi to inaugurate development projects, address BJP rally in Hyderabad on May 10",
+      "date": "10/05/2027",
+      "location": "Hyderabad, India",
+      "category": "Political / election",
+      "estimated_attendance": 5000,
+      "duration_days": 1.0,
+      "source_agent": "demand_estimation_agent",
+      "refined_diesel_scoring": {
+        "crowd_score": 5.0,
+        "duration_score": 4.0,
+        "power_intensity_score": 6.5,
+        "infrastructure_score": 5.0,
+        "regional_reliance_score": 5.0,
+        "normalized_values": {
+          "c": 0.5,
+          "d": 0.4,
+          "p": 0.65,
+          "i": 0.5,
+          "r": 0.5
+        },
+        "raw_index": 0.525,
+        "raw_index_after_analog": 0.525,
+        "high_demand_ref": 0.8,
+        "final_diesel_score": 6.56,
+        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
+      },
+      "enhanced_litres_estimation": {
+        "method_1_category_based": 180000,
+        "method_2_score_multiplier": 129888,
+        "final_estimate_litres_per_day": 154944,
+        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
+      },
+      "confidence_scoring": {
+        "source_reliability": 0.88,
+        "data_completeness": 0.98,
+        "source_corroboration": 0.8,
+        "temporal_proximity": 0.75,
+        "confidence_percentage": 85,
+        "confidence_level": "MEDIUM"
+      },
+      "diesel_demand_score_0_10": 6.56,
+      "confidence_score_0_100": 85.0
+    },
+    {
+      "id": 9,
+      "name": "West Bengal Elections 2026: When is dry day in Kolkata- before 23 or 29 April? Know what ECI said",
+      "date": "29/04/2027",
+      "location": "Kolkata, India",
+      "category": "Political / election",
+      "estimated_attendance": 5000,
+      "duration_days": 1.0,
+      "source_agent": "demand_estimation_agent",
+      "refined_diesel_scoring": {
+        "crowd_score": 5.0,
+        "duration_score": 4.0,
+        "power_intensity_score": 6.5,
+        "infrastructure_score": 5.0,
+        "regional_reliance_score": 5.0,
+        "normalized_values": {
+          "c": 0.5,
+          "d": 0.4,
+          "p": 0.65,
+          "i": 0.5,
+          "r": 0.5
+        },
+        "raw_index": 0.525,
+        "raw_index_after_analog": 0.525,
+        "high_demand_ref": 0.8,
+        "final_diesel_score": 6.56,
+        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
+      },
+      "enhanced_litres_estimation": {
+        "method_1_category_based": 180000,
+        "method_2_score_multiplier": 129888,
+        "final_estimate_litres_per_day": 154944,
+        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
+      },
+      "confidence_scoring": {
+        "source_reliability": 0.88,
+        "data_completeness": 0.98,
+        "source_corroboration": 0.8,
+        "temporal_proximity": 0.75,
+        "confidence_percentage": 85,
+        "confidence_level": "MEDIUM"
+      },
+      "diesel_demand_score_0_10": 6.56,
       "confidence_score_0_100": 85.0
     },
     {
       "id": 10,
+      "name": "Outlook Magazine Khela Hobe?: West Bengal Elections 2026 and BJP vs Mamata Banerjee Battle | 11 May",
+      "date": "11/05/2027",
+      "location": "West Bengal, India",
+      "category": "Political / election",
+      "estimated_attendance": 5000,
+      "duration_days": 1.0,
+      "source_agent": "demand_estimation_agent",
+      "refined_diesel_scoring": {
+        "crowd_score": 5.0,
+        "duration_score": 4.0,
+        "power_intensity_score": 6.5,
+        "infrastructure_score": 5.0,
+        "regional_reliance_score": 8.5,
+        "normalized_values": {
+          "c": 0.5,
+          "d": 0.4,
+          "p": 0.65,
+          "i": 0.5,
+          "r": 0.85
+        },
+        "raw_index": 0.56,
+        "raw_index_after_analog": 0.56,
+        "high_demand_ref": 0.8,
+        "final_diesel_score": 7.0,
+        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
+      },
+      "enhanced_litres_estimation": {
+        "method_1_category_based": 180000,
+        "method_2_score_multiplier": 138600,
+        "final_estimate_litres_per_day": 159300,
+        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
+      },
+      "confidence_scoring": {
+        "source_reliability": 0.88,
+        "data_completeness": 0.86,
+        "source_corroboration": 0.8,
+        "temporal_proximity": 0.75,
+        "confidence_percentage": 82,
+        "confidence_level": "MEDIUM"
+      },
+      "diesel_demand_score_0_10": 7.0,
+      "confidence_score_0_100": 82.0
+    },
+    {
+      "id": 11,
+      "name": "‘Krishi Vaibhav 2026’ agri fair to begin in Thiruvananthapuram on May 15",
+      "date": "15/05/2027",
+      "location": "Thiruvananthapuram, India",
+      "category": "Agriculture / farmers",
+      "estimated_attendance": 5000,
+      "duration_days": 1.0,
+      "source_agent": "demand_estimation_agent",
+      "refined_diesel_scoring": {
+        "crowd_score": 5.0,
+        "duration_score": 2.0,
+        "power_intensity_score": 6.3,
+        "infrastructure_score": 7.0,
+        "regional_reliance_score": 6.5,
+        "normalized_values": {
+          "c": 0.5,
+          "d": 0.2,
+          "p": 0.63,
+          "i": 0.7,
+          "r": 0.65
+        },
+        "raw_index": 0.524,
+        "raw_index_after_analog": 0.524,
+        "high_demand_ref": 0.8,
+        "final_diesel_score": 6.55,
+        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
+      },
+      "enhanced_litres_estimation": {
+        "method_1_category_based": 45000,
+        "method_2_score_multiplier": 32422,
+        "final_estimate_litres_per_day": 38711,
+        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
+      },
+      "confidence_scoring": {
+        "source_reliability": 0.88,
+        "data_completeness": 0.98,
+        "source_corroboration": 0.8,
+        "temporal_proximity": 0.75,
+        "confidence_percentage": 85,
+        "confidence_level": "MEDIUM"
+      },
+      "diesel_demand_score_0_10": 6.55,
+      "confidence_score_0_100": 85.0
+    },
+    {
+      "id": 12,
+      "name": "India: Maharashtra Agri-Input Sector Announces April 27 Shutdown Amid ‘Inspector Raj’ Concerns",
+      "date": "27/04/2027",
+      "location": "Maharashtra, India",
+      "category": "Agriculture / farmers",
+      "estimated_attendance": 4000,
+      "duration_days": 1.0,
+      "source_agent": "demand_estimation_agent",
+      "refined_diesel_scoring": {
+        "crowd_score": 5.0,
+        "duration_score": 2.0,
+        "power_intensity_score": 5.5,
+        "infrastructure_score": 5.0,
+        "regional_reliance_score": 7.5,
+        "normalized_values": {
+          "c": 0.5,
+          "d": 0.2,
+          "p": 0.55,
+          "i": 0.5,
+          "r": 0.75
+        },
+        "raw_index": 0.48,
+        "raw_index_after_analog": 0.48,
+        "high_demand_ref": 0.8,
+        "final_diesel_score": 6.0,
+        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
+      },
+      "enhanced_litres_estimation": {
+        "method_1_category_based": 45000,
+        "method_2_score_multiplier": 29700,
+        "final_estimate_litres_per_day": 37350,
+        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
+      },
+      "confidence_scoring": {
+        "source_reliability": 0.88,
+        "data_completeness": 0.86,
+        "source_corroboration": 0.8,
+        "temporal_proximity": 0.75,
+        "confidence_percentage": 82,
+        "confidence_level": "MEDIUM"
+      },
+      "diesel_demand_score_0_10": 6.0,
+      "confidence_score_0_100": 82.0
+    },
+    {
+      "id": 13,
+      "name": "Smart Irrigation Tech Summit 2026 to be Held in Haryana on March 31–April 1",
+      "date": "31/03/2027",
+      "location": "Haryana, India",
+      "category": "Trade fair / expo",
+      "estimated_attendance": 5000,
+      "duration_days": 1.0,
+      "source_agent": "demand_estimation_agent",
+      "refined_diesel_scoring": {
+        "crowd_score": 5.0,
+        "duration_score": 2.0,
+        "power_intensity_score": 6.3,
+        "infrastructure_score": 7.0,
+        "regional_reliance_score": 7.5,
+        "normalized_values": {
+          "c": 0.5,
+          "d": 0.2,
+          "p": 0.63,
+          "i": 0.7,
+          "r": 0.75
+        },
+        "raw_index": 0.534,
+        "raw_index_after_analog": 0.534,
+        "high_demand_ref": 0.8,
+        "final_diesel_score": 6.67,
+        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
+      },
+      "enhanced_litres_estimation": {
+        "method_1_category_based": 40000,
+        "method_2_score_multiplier": 29348,
+        "final_estimate_litres_per_day": 34674,
+        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
+      },
+      "confidence_scoring": {
+        "source_reliability": 0.88,
+        "data_completeness": 0.86,
+        "source_corroboration": 0.91,
+        "temporal_proximity": 0.75,
+        "confidence_percentage": 85,
+        "confidence_level": "MEDIUM"
+      },
+      "diesel_demand_score_0_10": 6.67,
+      "confidence_score_0_100": 85.0
+    },
+    {
+      "id": 14,
+      "name": "IMMA to Organise 6th National Crop Nutrition Summit & B2B Expo in Mumbai on February 5–6",
+      "date": "05/02/2027",
+      "location": "Mumbai, India",
+      "category": "Agriculture / farmers",
+      "estimated_attendance": 75000,
+      "duration_days": 1.0,
+      "source_agent": "demand_estimation_agent",
+      "refined_diesel_scoring": {
+        "crowd_score": 8.0,
+        "duration_score": 2.0,
+        "power_intensity_score": 7.0,
+        "infrastructure_score": 9.0,
+        "regional_reliance_score": 5.0,
+        "normalized_values": {
+          "c": 0.8,
+          "d": 0.2,
+          "p": 0.7,
+          "i": 0.9,
+          "r": 0.5
+        },
+        "raw_index": 0.635,
+        "raw_index_after_analog": 0.635,
+        "high_demand_ref": 0.8,
+        "final_diesel_score": 7.94,
+        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
+      },
+      "enhanced_litres_estimation": {
+        "method_1_category_based": 45000,
+        "method_2_score_multiplier": 39303,
+        "final_estimate_litres_per_day": 42152,
+        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
+      },
+      "confidence_scoring": {
+        "source_reliability": 0.88,
+        "data_completeness": 0.98,
+        "source_corroboration": 0.91,
+        "temporal_proximity": 0.75,
+        "confidence_percentage": 88,
+        "confidence_level": "MEDIUM"
+      },
+      "diesel_demand_score_0_10": 7.94,
+      "confidence_score_0_100": 88.0
+    },
+    {
+      "id": 15,
+      "name": "National Conference on Agriculture for Kharif Campaign 2026 to be held at NASC Complex, New Delhi on 28th –29th May 2026",
+      "date": "20/05/2027",
+      "location": "New Delhi, India",
+      "category": "Political / election",
+      "estimated_attendance": 75000,
+      "duration_days": 1.0,
+      "source_agent": "demand_estimation_agent",
+      "refined_diesel_scoring": {
+        "crowd_score": 8.0,
+        "duration_score": 2.0,
+        "power_intensity_score": 5.5,
+        "infrastructure_score": 7.0,
+        "regional_reliance_score": 5.0,
+        "normalized_values": {
+          "c": 0.8,
+          "d": 0.2,
+          "p": 0.55,
+          "i": 0.7,
+          "r": 0.5
+        },
+        "raw_index": 0.56,
+        "raw_index_after_analog": 0.56,
+        "high_demand_ref": 0.8,
+        "final_diesel_score": 7.0,
+        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
+      },
+      "enhanced_litres_estimation": {
+        "method_1_category_based": 180000,
+        "method_2_score_multiplier": 138600,
+        "final_estimate_litres_per_day": 159300,
+        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
+      },
+      "confidence_scoring": {
+        "source_reliability": 0.88,
+        "data_completeness": 0.98,
+        "source_corroboration": 0.8,
+        "temporal_proximity": 0.75,
+        "confidence_percentage": 85,
+        "confidence_level": "MEDIUM"
+      },
+      "diesel_demand_score_0_10": 7.0,
+      "confidence_score_0_100": 85.0
+    },
+    {
+      "id": 16,
+      "name": "Krishi Mela on Oct 15-18 in Bengaluru",
+      "date": "15/10/2026",
+      "location": "Bengaluru, India",
+      "category": "Agriculture / farmers",
+      "estimated_attendance": 20000,
+      "duration_days": 3.0,
+      "source_agent": "demand_estimation_agent",
+      "refined_diesel_scoring": {
+        "crowd_score": 6.5,
+        "duration_score": 6.0,
+        "power_intensity_score": 7.7,
+        "infrastructure_score": 8.0,
+        "regional_reliance_score": 5.0,
+        "normalized_values": {
+          "c": 0.65,
+          "d": 0.6,
+          "p": 0.77,
+          "i": 0.8,
+          "r": 0.5
+        },
+        "raw_index": 0.6835,
+        "raw_index_after_analog": 0.6835,
+        "high_demand_ref": 0.8,
+        "final_diesel_score": 8.54,
+        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
+      },
+      "enhanced_litres_estimation": {
+        "method_1_category_based": 45000,
+        "method_2_score_multiplier": 42272,
+        "final_estimate_litres_per_day": 43636,
+        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
+      },
+      "confidence_scoring": {
+        "source_reliability": 0.88,
+        "data_completeness": 0.98,
+        "source_corroboration": 0.8,
+        "temporal_proximity": 0.85,
+        "confidence_percentage": 88,
+        "confidence_level": "MEDIUM"
+      },
+      "diesel_demand_score_0_10": 8.54,
+      "confidence_score_0_100": 88.0
+    },
+    {
+      "id": 17,
       "name": "Tamil Nadu Elections 2026: AMMK to attend PM Modi-led NDA rally on Jan 23",
       "date": "23/01/2027",
       "location": "Tamil Nadu, India",
@@ -452,37 +766,127 @@
       "confidence_score_0_100": 82.0
     },
     {
-      "id": 11,
-      "name": "Congress to hold rally at Ramlila Maidan in Delhi on December 14 over ‘vote chori’",
-      "date": "14/12/2026",
-      "location": "Delhi, India",
-      "category": "Political / election",
+      "id": 18,
+      "name": "Mega AMNS steel plant construction in Andhra Pradesh to begin on 23 March",
+      "date": "23/03/2027",
+      "location": "Andhra Pradesh, India",
+      "category": "Infrastructure / procurement",
+      "estimated_attendance": 75000,
+      "duration_days": 1.0,
+      "source_agent": "demand_estimation_agent",
+      "refined_diesel_scoring": {
+        "crowd_score": 8.0,
+        "duration_score": 2.0,
+        "power_intensity_score": 8.2,
+        "infrastructure_score": 10.0,
+        "regional_reliance_score": 7.5,
+        "normalized_values": {
+          "c": 0.8,
+          "d": 0.2,
+          "p": 0.82,
+          "i": 1.0,
+          "r": 0.75
+        },
+        "raw_index": 0.711,
+        "raw_index_after_analog": 0.711,
+        "high_demand_ref": 0.8,
+        "final_diesel_score": 8.89,
+        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
+      },
+      "enhanced_litres_estimation": {
+        "method_1_category_based": 175000,
+        "method_2_score_multiplier": 171132,
+        "final_estimate_litres_per_day": 173066,
+        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
+      },
+      "confidence_scoring": {
+        "source_reliability": 0.88,
+        "data_completeness": 0.86,
+        "source_corroboration": 0.8,
+        "temporal_proximity": 0.75,
+        "confidence_percentage": 82,
+        "confidence_level": "MEDIUM"
+      },
+      "diesel_demand_score_0_10": 8.89,
+      "confidence_score_0_100": 82.0
+    },
+    {
+      "id": 19,
+      "name": "Key events in Kerala today: Industrial expo, Zakir Hussain painting exhibition mark Jan 18",
+      "date": "18/01/2027",
+      "location": "Kerala, India",
+      "category": "Trade fair / expo",
       "estimated_attendance": 5000,
       "duration_days": 1.0,
       "source_agent": "demand_estimation_agent",
       "refined_diesel_scoring": {
         "crowd_score": 5.0,
-        "duration_score": 4.0,
-        "power_intensity_score": 6.5,
-        "infrastructure_score": 5.0,
-        "regional_reliance_score": 5.0,
+        "duration_score": 2.0,
+        "power_intensity_score": 5.8,
+        "infrastructure_score": 7.0,
+        "regional_reliance_score": 7.5,
         "normalized_values": {
           "c": 0.5,
-          "d": 0.4,
-          "p": 0.65,
-          "i": 0.5,
-          "r": 0.5
+          "d": 0.2,
+          "p": 0.58,
+          "i": 0.7,
+          "r": 0.75
         },
-        "raw_index": 0.525,
-        "raw_index_after_analog": 0.525,
+        "raw_index": 0.519,
+        "raw_index_after_analog": 0.519,
         "high_demand_ref": 0.8,
-        "final_diesel_score": 6.56,
+        "final_diesel_score": 6.49,
         "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
       },
       "enhanced_litres_estimation": {
-        "method_1_category_based": 180000,
-        "method_2_score_multiplier": 129888,
-        "final_estimate_litres_per_day": 154944,
+        "method_1_category_based": 40000,
+        "method_2_score_multiplier": 28556,
+        "final_estimate_litres_per_day": 34278,
+        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
+      },
+      "confidence_scoring": {
+        "source_reliability": 0.88,
+        "data_completeness": 0.86,
+        "source_corroboration": 0.8,
+        "temporal_proximity": 0.75,
+        "confidence_percentage": 82,
+        "confidence_level": "MEDIUM"
+      },
+      "diesel_demand_score_0_10": 6.49,
+      "confidence_score_0_100": 82.0
+    },
+    {
+      "id": 20,
+      "name": "AIRIA to host india rubber expo 2026 in New delhi from April 7",
+      "date": "07/04/2027",
+      "location": "New Delhi, India",
+      "category": "Trade fair / expo",
+      "estimated_attendance": 5000,
+      "duration_days": 1.0,
+      "source_agent": "demand_estimation_agent",
+      "refined_diesel_scoring": {
+        "crowd_score": 5.0,
+        "duration_score": 2.0,
+        "power_intensity_score": 5.8,
+        "infrastructure_score": 7.0,
+        "regional_reliance_score": 5.0,
+        "normalized_values": {
+          "c": 0.5,
+          "d": 0.2,
+          "p": 0.58,
+          "i": 0.7,
+          "r": 0.5
+        },
+        "raw_index": 0.494,
+        "raw_index_after_analog": 0.494,
+        "high_demand_ref": 0.8,
+        "final_diesel_score": 6.17,
+        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
+      },
+      "enhanced_litres_estimation": {
+        "method_1_category_based": 40000,
+        "method_2_score_multiplier": 27148,
+        "final_estimate_litres_per_day": 33574,
         "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
       },
       "confidence_scoring": {
@@ -493,41 +897,491 @@
         "confidence_percentage": 85,
         "confidence_level": "MEDIUM"
       },
-      "diesel_demand_score_0_10": 6.56,
+      "diesel_demand_score_0_10": 6.17,
       "confidence_score_0_100": 85.0
     },
     {
-      "id": 12,
-      "name": "Construction for Delhi-Gurugram-Alwar Namo Bharat RRTS Corridor likely to begin in August 2026",
-      "date": "20/08/2026",
-      "location": "Gurugram, India",
-      "category": "Infrastructure / procurement",
-      "estimated_attendance": 1000,
+      "id": 21,
+      "name": "15th East Himalayan Trade Fair & 2nd East Himalayan Agri Expo to be held in Guwahati from January 22–28",
+      "date": "22/01/2027",
+      "location": "Guwahati, India",
+      "category": "Agriculture / farmers",
+      "estimated_attendance": 5000,
       "duration_days": 1.0,
       "source_agent": "demand_estimation_agent",
       "refined_diesel_scoring": {
-        "crowd_score": 3.5,
+        "crowd_score": 5.0,
         "duration_score": 2.0,
-        "power_intensity_score": 8.2,
-        "infrastructure_score": 8.0,
-        "regional_reliance_score": 5.0,
+        "power_intensity_score": 6.3,
+        "infrastructure_score": 7.0,
+        "regional_reliance_score": 6.5,
         "normalized_values": {
-          "c": 0.35,
+          "c": 0.5,
           "d": 0.2,
-          "p": 0.82,
-          "i": 0.8,
-          "r": 0.5
+          "p": 0.63,
+          "i": 0.7,
+          "r": 0.65
         },
-        "raw_index": 0.5435,
-        "raw_index_after_analog": 0.5435,
+        "raw_index": 0.524,
+        "raw_index_after_analog": 0.524,
         "high_demand_ref": 0.8,
-        "final_diesel_score": 6.79,
+        "final_diesel_score": 6.55,
         "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
       },
       "enhanced_litres_estimation": {
-        "method_1_category_based": 175000,
-        "method_2_score_multiplier": 130707,
-        "final_estimate_litres_per_day": 152854,
+        "method_1_category_based": 45000,
+        "method_2_score_multiplier": 32422,
+        "final_estimate_litres_per_day": 38711,
+        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
+      },
+      "confidence_scoring": {
+        "source_reliability": 0.88,
+        "data_completeness": 0.98,
+        "source_corroboration": 0.8,
+        "temporal_proximity": 0.75,
+        "confidence_percentage": 85,
+        "confidence_level": "MEDIUM"
+      },
+      "diesel_demand_score_0_10": 6.55,
+      "confidence_score_0_100": 85.0
+    },
+    {
+      "id": 22,
+      "name": "India to host five-day BRICS Agriculture Summit in Indore from June 10",
+      "date": "10/06/2027",
+      "location": "Indore, India",
+      "category": "Agriculture / farmers",
+      "estimated_attendance": 5000,
+      "duration_days": 3.75,
+      "source_agent": "demand_estimation_agent",
+      "refined_diesel_scoring": {
+        "crowd_score": 5.0,
+        "duration_score": 6.0,
+        "power_intensity_score": 5.5,
+        "infrastructure_score": 7.0,
+        "regional_reliance_score": 6.5,
+        "normalized_values": {
+          "c": 0.5,
+          "d": 0.6,
+          "p": 0.55,
+          "i": 0.7,
+          "r": 0.65
+        },
+        "raw_index": 0.58,
+        "raw_index_after_analog": 0.58,
+        "high_demand_ref": 0.8,
+        "final_diesel_score": 7.25,
+        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
+      },
+      "enhanced_litres_estimation": {
+        "method_1_category_based": 45000,
+        "method_2_score_multiplier": 35887,
+        "final_estimate_litres_per_day": 40444,
+        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
+      },
+      "confidence_scoring": {
+        "source_reliability": 0.88,
+        "data_completeness": 0.98,
+        "source_corroboration": 0.8,
+        "temporal_proximity": 0.75,
+        "confidence_percentage": 85,
+        "confidence_level": "MEDIUM"
+      },
+      "diesel_demand_score_0_10": 7.25,
+      "confidence_score_0_100": 85.0
+    },
+    {
+      "id": 23,
+      "name": "Mega agriculture festival in Madhya Pradesh’s Raisen from April 11-13: Shivraj Singh Chouhan",
+      "date": "11/04/2027",
+      "location": "Madhya Pradesh, India",
+      "category": "Agriculture / farmers",
+      "estimated_attendance": 75000,
+      "duration_days": 2.25,
+      "source_agent": "demand_estimation_agent",
+      "refined_diesel_scoring": {
+        "crowd_score": 8.0,
+        "duration_score": 4.5,
+        "power_intensity_score": 7.0,
+        "infrastructure_score": 7.0,
+        "regional_reliance_score": 8.5,
+        "normalized_values": {
+          "c": 0.8,
+          "d": 0.45,
+          "p": 0.7,
+          "i": 0.7,
+          "r": 0.85
+        },
+        "raw_index": 0.69,
+        "raw_index_after_analog": 0.69,
+        "high_demand_ref": 0.8,
+        "final_diesel_score": 8.62,
+        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
+      },
+      "enhanced_litres_estimation": {
+        "method_1_category_based": 45000,
+        "method_2_score_multiplier": 42668,
+        "final_estimate_litres_per_day": 43834,
+        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
+      },
+      "confidence_scoring": {
+        "source_reliability": 0.88,
+        "data_completeness": 0.86,
+        "source_corroboration": 0.8,
+        "temporal_proximity": 0.75,
+        "confidence_percentage": 82,
+        "confidence_level": "MEDIUM"
+      },
+      "diesel_demand_score_0_10": 8.62,
+      "confidence_score_0_100": 82.0
+    },
+    {
+      "id": 24,
+      "name": "Telangana's Industries, IT & Health Ministers to Grace India Pharma Expo 2026 & NextGen Pharma Summit at HITEX, Hyderabad (April 23–25)",
+      "date": "23/04/2027",
+      "location": "Hyderabad, India",
+      "category": "Trade fair / expo",
+      "estimated_attendance": 5000,
+      "duration_days": 1.0,
+      "source_agent": "demand_estimation_agent",
+      "refined_diesel_scoring": {
+        "crowd_score": 5.0,
+        "duration_score": 2.0,
+        "power_intensity_score": 5.8,
+        "infrastructure_score": 7.0,
+        "regional_reliance_score": 5.0,
+        "normalized_values": {
+          "c": 0.5,
+          "d": 0.2,
+          "p": 0.58,
+          "i": 0.7,
+          "r": 0.5
+        },
+        "raw_index": 0.494,
+        "raw_index_after_analog": 0.494,
+        "high_demand_ref": 0.8,
+        "final_diesel_score": 6.17,
+        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
+      },
+      "enhanced_litres_estimation": {
+        "method_1_category_based": 40000,
+        "method_2_score_multiplier": 27148,
+        "final_estimate_litres_per_day": 33574,
+        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
+      },
+      "confidence_scoring": {
+        "source_reliability": 0.88,
+        "data_completeness": 0.98,
+        "source_corroboration": 0.8,
+        "temporal_proximity": 0.75,
+        "confidence_percentage": 85,
+        "confidence_level": "MEDIUM"
+      },
+      "diesel_demand_score_0_10": 6.17,
+      "confidence_score_0_100": 85.0
+    },
+    {
+      "id": 25,
+      "name": "REconnect Annual Flagship Summit & Expo Returns for Third Edition on May 21-22 in New Delhi",
+      "date": "21/05/2027",
+      "location": "New Delhi, India",
+      "category": "Trade fair / expo",
+      "estimated_attendance": 5000,
+      "duration_days": 1.5,
+      "source_agent": "demand_estimation_agent",
+      "refined_diesel_scoring": {
+        "crowd_score": 5.0,
+        "duration_score": 2.0,
+        "power_intensity_score": 5.8,
+        "infrastructure_score": 7.0,
+        "regional_reliance_score": 5.0,
+        "normalized_values": {
+          "c": 0.5,
+          "d": 0.2,
+          "p": 0.58,
+          "i": 0.7,
+          "r": 0.5
+        },
+        "raw_index": 0.494,
+        "raw_index_after_analog": 0.494,
+        "high_demand_ref": 0.8,
+        "final_diesel_score": 6.17,
+        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
+      },
+      "enhanced_litres_estimation": {
+        "method_1_category_based": 40000,
+        "method_2_score_multiplier": 27148,
+        "final_estimate_litres_per_day": 33574,
+        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
+      },
+      "confidence_scoring": {
+        "source_reliability": 0.88,
+        "data_completeness": 0.98,
+        "source_corroboration": 0.8,
+        "temporal_proximity": 0.75,
+        "confidence_percentage": 85,
+        "confidence_level": "MEDIUM"
+      },
+      "diesel_demand_score_0_10": 6.17,
+      "confidence_score_0_100": 85.0
+    },
+    {
+      "id": 26,
+      "name": "Land And Leisure Homes Expo 2026 | 17 – 18 -19 April at Nehru Centre, Worli: India’s Premier Property Exhibition for Land, Villas And Second Homes in Mumbai",
+      "date": "19/04/2027",
+      "location": "Mumbai, India",
+      "category": "Trade fair / expo",
+      "estimated_attendance": 5000,
+      "duration_days": 1.5,
+      "source_agent": "demand_estimation_agent",
+      "refined_diesel_scoring": {
+        "crowd_score": 5.0,
+        "duration_score": 2.0,
+        "power_intensity_score": 5.8,
+        "infrastructure_score": 7.0,
+        "regional_reliance_score": 5.0,
+        "normalized_values": {
+          "c": 0.5,
+          "d": 0.2,
+          "p": 0.58,
+          "i": 0.7,
+          "r": 0.5
+        },
+        "raw_index": 0.494,
+        "raw_index_after_analog": 0.494,
+        "high_demand_ref": 0.8,
+        "final_diesel_score": 6.17,
+        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
+      },
+      "enhanced_litres_estimation": {
+        "method_1_category_based": 40000,
+        "method_2_score_multiplier": 27148,
+        "final_estimate_litres_per_day": 33574,
+        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
+      },
+      "confidence_scoring": {
+        "source_reliability": 0.88,
+        "data_completeness": 0.98,
+        "source_corroboration": 0.8,
+        "temporal_proximity": 0.75,
+        "confidence_percentage": 85,
+        "confidence_level": "MEDIUM"
+      },
+      "diesel_demand_score_0_10": 6.17,
+      "confidence_score_0_100": 85.0
+    },
+    {
+      "id": 27,
+      "name": "India Food Pack Expo",
+      "date": "20/07/2026",
+      "location": "Coimbatore, India",
+      "category": "Trade fair / expo",
+      "estimated_attendance": 5000,
+      "duration_days": 1.0,
+      "source_agent": "demand_estimation_agent",
+      "refined_diesel_scoring": {
+        "crowd_score": 5.0,
+        "duration_score": 2.0,
+        "power_intensity_score": 5.8,
+        "infrastructure_score": 7.0,
+        "regional_reliance_score": 6.5,
+        "normalized_values": {
+          "c": 0.5,
+          "d": 0.2,
+          "p": 0.58,
+          "i": 0.7,
+          "r": 0.65
+        },
+        "raw_index": 0.509,
+        "raw_index_after_analog": 0.509,
+        "high_demand_ref": 0.8,
+        "final_diesel_score": 6.36,
+        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
+      },
+      "enhanced_litres_estimation": {
+        "method_1_category_based": 40000,
+        "method_2_score_multiplier": 27984,
+        "final_estimate_litres_per_day": 33992,
+        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
+      },
+      "confidence_scoring": {
+        "source_reliability": 0.88,
+        "data_completeness": 0.98,
+        "source_corroboration": 0.8,
+        "temporal_proximity": 0.98,
+        "confidence_percentage": 91,
+        "confidence_level": "HIGH"
+      },
+      "diesel_demand_score_0_10": 6.36,
+      "confidence_score_0_100": 91.0
+    },
+    {
+      "id": 28,
+      "name": "India Dairy Processing Expo 2026 – 1 to 3 July 2026 at CODISSIA Trade Fair Complex, Coimbatore",
+      "date": "20/07/2026",
+      "location": "Coimbatore, India",
+      "category": "Trade fair / expo",
+      "estimated_attendance": 5000,
+      "duration_days": 1.0,
+      "source_agent": "demand_estimation_agent",
+      "refined_diesel_scoring": {
+        "crowd_score": 5.0,
+        "duration_score": 2.0,
+        "power_intensity_score": 5.8,
+        "infrastructure_score": 7.0,
+        "regional_reliance_score": 6.5,
+        "normalized_values": {
+          "c": 0.5,
+          "d": 0.2,
+          "p": 0.58,
+          "i": 0.7,
+          "r": 0.65
+        },
+        "raw_index": 0.509,
+        "raw_index_after_analog": 0.509,
+        "high_demand_ref": 0.8,
+        "final_diesel_score": 6.36,
+        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
+      },
+      "enhanced_litres_estimation": {
+        "method_1_category_based": 40000,
+        "method_2_score_multiplier": 27984,
+        "final_estimate_litres_per_day": 33992,
+        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
+      },
+      "confidence_scoring": {
+        "source_reliability": 0.88,
+        "data_completeness": 0.98,
+        "source_corroboration": 0.8,
+        "temporal_proximity": 0.98,
+        "confidence_percentage": 91,
+        "confidence_level": "HIGH"
+      },
+      "diesel_demand_score_0_10": 6.36,
+      "confidence_score_0_100": 91.0
+    },
+    {
+      "id": 29,
+      "name": "Food & Drink Processing Expo",
+      "date": "20/07/2026",
+      "location": "Coimbatore, India",
+      "category": "Trade fair / expo",
+      "estimated_attendance": 5000,
+      "duration_days": 1.0,
+      "source_agent": "demand_estimation_agent",
+      "refined_diesel_scoring": {
+        "crowd_score": 5.0,
+        "duration_score": 2.0,
+        "power_intensity_score": 5.8,
+        "infrastructure_score": 7.0,
+        "regional_reliance_score": 6.5,
+        "normalized_values": {
+          "c": 0.5,
+          "d": 0.2,
+          "p": 0.58,
+          "i": 0.7,
+          "r": 0.65
+        },
+        "raw_index": 0.509,
+        "raw_index_after_analog": 0.509,
+        "high_demand_ref": 0.8,
+        "final_diesel_score": 6.36,
+        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
+      },
+      "enhanced_litres_estimation": {
+        "method_1_category_based": 40000,
+        "method_2_score_multiplier": 27984,
+        "final_estimate_litres_per_day": 33992,
+        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
+      },
+      "confidence_scoring": {
+        "source_reliability": 0.88,
+        "data_completeness": 0.98,
+        "source_corroboration": 0.8,
+        "temporal_proximity": 0.98,
+        "confidence_percentage": 91,
+        "confidence_level": "HIGH"
+      },
+      "diesel_demand_score_0_10": 6.36,
+      "confidence_score_0_100": 91.0
+    },
+    {
+      "id": 30,
+      "name": "India International Hospitality Expo (IHE)",
+      "date": "20/08/2026",
+      "location": "Delhi NCR, India",
+      "category": "Trade fair / expo",
+      "estimated_attendance": 75000,
+      "duration_days": 1.0,
+      "source_agent": "demand_estimation_agent",
+      "refined_diesel_scoring": {
+        "crowd_score": 8.0,
+        "duration_score": 2.0,
+        "power_intensity_score": 6.5,
+        "infrastructure_score": 9.0,
+        "regional_reliance_score": 5.0,
+        "normalized_values": {
+          "c": 0.8,
+          "d": 0.2,
+          "p": 0.65,
+          "i": 0.9,
+          "r": 0.5
+        },
+        "raw_index": 0.62,
+        "raw_index_after_analog": 0.62,
+        "high_demand_ref": 0.8,
+        "final_diesel_score": 7.75,
+        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
+      },
+      "enhanced_litres_estimation": {
+        "method_1_category_based": 40000,
+        "method_2_score_multiplier": 34100,
+        "final_estimate_litres_per_day": 37050,
+        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
+      },
+      "confidence_scoring": {
+        "source_reliability": 0.88,
+        "data_completeness": 0.86,
+        "source_corroboration": 0.8,
+        "temporal_proximity": 0.92,
+        "confidence_percentage": 86,
+        "confidence_level": "MEDIUM"
+      },
+      "diesel_demand_score_0_10": 7.75,
+      "confidence_score_0_100": 86.0
+    },
+    {
+      "id": 31,
+      "name": "ProFood India Expo",
+      "date": "20/10/2026",
+      "location": "Mumbai, India",
+      "category": "Trade fair / expo",
+      "estimated_attendance": 5000,
+      "duration_days": 1.0,
+      "source_agent": "demand_estimation_agent",
+      "refined_diesel_scoring": {
+        "crowd_score": 5.0,
+        "duration_score": 2.0,
+        "power_intensity_score": 5.8,
+        "infrastructure_score": 7.0,
+        "regional_reliance_score": 5.0,
+        "normalized_values": {
+          "c": 0.5,
+          "d": 0.2,
+          "p": 0.58,
+          "i": 0.7,
+          "r": 0.5
+        },
+        "raw_index": 0.494,
+        "raw_index_after_analog": 0.494,
+        "high_demand_ref": 0.8,
+        "final_diesel_score": 6.17,
+        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
+      },
+      "enhanced_litres_estimation": {
+        "method_1_category_based": 40000,
+        "method_2_score_multiplier": 27148,
+        "final_estimate_litres_per_day": 33574,
         "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
       },
       "confidence_scoring": {
@@ -538,210 +1392,152 @@
         "confidence_percentage": 88,
         "confidence_level": "MEDIUM"
       },
-      "diesel_demand_score_0_10": 6.79,
+      "diesel_demand_score_0_10": 6.17,
       "confidence_score_0_100": 88.0
     },
     {
-      "id": 13,
-      "name": "Offshore wind tender for Tamil Nadu likely by February 2026: MNRE",
-      "date": "20/02/2027",
-      "location": "Tamil Nadu, India",
-      "category": "Infrastructure / procurement",
+      "id": 32,
+      "name": "Bharat Food & Pack Expo",
+      "date": "20/07/2026",
+      "location": "Jaipur, India",
+      "category": "Trade fair / expo",
       "estimated_attendance": 5000,
       "duration_days": 1.0,
       "source_agent": "demand_estimation_agent",
       "refined_diesel_scoring": {
         "crowd_score": 5.0,
         "duration_score": 2.0,
-        "power_intensity_score": 8.2,
-        "infrastructure_score": 8.0,
-        "regional_reliance_score": 7.5,
+        "power_intensity_score": 5.8,
+        "infrastructure_score": 7.0,
+        "regional_reliance_score": 6.5,
         "normalized_values": {
           "c": 0.5,
           "d": 0.2,
-          "p": 0.82,
-          "i": 0.8,
-          "r": 0.75
+          "p": 0.58,
+          "i": 0.7,
+          "r": 0.65
         },
-        "raw_index": 0.606,
-        "raw_index_after_analog": 0.606,
+        "raw_index": 0.509,
+        "raw_index_after_analog": 0.509,
         "high_demand_ref": 0.8,
-        "final_diesel_score": 7.58,
+        "final_diesel_score": 6.36,
         "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
       },
       "enhanced_litres_estimation": {
-        "method_1_category_based": 175000,
-        "method_2_score_multiplier": 145915,
-        "final_estimate_litres_per_day": 160458,
-        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
-      },
-      "confidence_scoring": {
-        "source_reliability": 0.88,
-        "data_completeness": 0.86,
-        "source_corroboration": 0.8,
-        "temporal_proximity": 0.75,
-        "confidence_percentage": 82,
-        "confidence_level": "MEDIUM"
-      },
-      "diesel_demand_score_0_10": 7.58,
-      "confidence_score_0_100": 82.0
-    },
-    {
-      "id": 14,
-      "name": "Odisha Announces Rabi Paddy Procurement Schedule; Registration from March 10 with High-Tech Monitoring",
-      "date": "10/03/2027",
-      "location": "Odisha, India",
-      "category": "Agriculture / farmers",
-      "estimated_attendance": 5000,
-      "duration_days": 1.0,
-      "source_agent": "demand_estimation_agent",
-      "refined_diesel_scoring": {
-        "crowd_score": 5.0,
-        "duration_score": 2.0,
-        "power_intensity_score": 7.5,
-        "infrastructure_score": 5.0,
-        "regional_reliance_score": 8.5,
-        "normalized_values": {
-          "c": 0.5,
-          "d": 0.2,
-          "p": 0.75,
-          "i": 0.5,
-          "r": 0.85
-        },
-        "raw_index": 0.55,
-        "raw_index_after_analog": 0.55,
-        "high_demand_ref": 0.8,
-        "final_diesel_score": 6.88,
-        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
-      },
-      "enhanced_litres_estimation": {
-        "method_1_category_based": 45000,
-        "method_2_score_multiplier": 34056,
-        "final_estimate_litres_per_day": 39528,
-        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
-      },
-      "confidence_scoring": {
-        "source_reliability": 0.88,
-        "data_completeness": 0.86,
-        "source_corroboration": 0.8,
-        "temporal_proximity": 0.75,
-        "confidence_percentage": 82,
-        "confidence_level": "MEDIUM"
-      },
-      "diesel_demand_score_0_10": 6.88,
-      "confidence_score_0_100": 82.0
-    },
-    {
-      "id": 15,
-      "name": "Big firms bid for Bengaluru tunnel road project; groundwork likely by February 2026",
-      "date": "20/02/2027",
-      "location": "Bengaluru, India",
-      "category": "Infrastructure",
-      "estimated_attendance": 1000,
-      "duration_days": 1.0,
-      "source_agent": "demand_estimation_agent",
-      "refined_diesel_scoring": {
-        "crowd_score": 3.5,
-        "duration_score": 2.0,
-        "power_intensity_score": 8.2,
-        "infrastructure_score": 8.0,
-        "regional_reliance_score": 5.0,
-        "normalized_values": {
-          "c": 0.35,
-          "d": 0.2,
-          "p": 0.82,
-          "i": 0.8,
-          "r": 0.5
-        },
-        "raw_index": 0.5435,
-        "raw_index_after_analog": 0.5435,
-        "high_demand_ref": 0.8,
-        "final_diesel_score": 6.79,
-        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
-      },
-      "enhanced_litres_estimation": {
-        "method_1_category_based": 45000,
-        "method_2_score_multiplier": 33610,
-        "final_estimate_litres_per_day": 39305,
+        "method_1_category_based": 40000,
+        "method_2_score_multiplier": 27984,
+        "final_estimate_litres_per_day": 33992,
         "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
       },
       "confidence_scoring": {
         "source_reliability": 0.88,
         "data_completeness": 0.98,
         "source_corroboration": 0.8,
-        "temporal_proximity": 0.75,
-        "confidence_percentage": 85,
+        "temporal_proximity": 0.98,
+        "confidence_percentage": 91,
+        "confidence_level": "HIGH"
+      },
+      "diesel_demand_score_0_10": 6.36,
+      "confidence_score_0_100": 91.0
+    },
+    {
+      "id": 33,
+      "name": "Brews & Spirits Expo",
+      "date": "20/09/2026",
+      "location": "Bengaluru, India",
+      "category": "Trade fair / expo",
+      "estimated_attendance": 5000,
+      "duration_days": 1.0,
+      "source_agent": "demand_estimation_agent",
+      "refined_diesel_scoring": {
+        "crowd_score": 5.0,
+        "duration_score": 2.0,
+        "power_intensity_score": 5.8,
+        "infrastructure_score": 7.0,
+        "regional_reliance_score": 5.0,
+        "normalized_values": {
+          "c": 0.5,
+          "d": 0.2,
+          "p": 0.58,
+          "i": 0.7,
+          "r": 0.5
+        },
+        "raw_index": 0.494,
+        "raw_index_after_analog": 0.494,
+        "high_demand_ref": 0.8,
+        "final_diesel_score": 6.17,
+        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
+      },
+      "enhanced_litres_estimation": {
+        "method_1_category_based": 40000,
+        "method_2_score_multiplier": 27148,
+        "final_estimate_litres_per_day": 33574,
+        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
+      },
+      "confidence_scoring": {
+        "source_reliability": 0.88,
+        "data_completeness": 0.98,
+        "source_corroboration": 0.8,
+        "temporal_proximity": 0.92,
+        "confidence_percentage": 90,
+        "confidence_level": "HIGH"
+      },
+      "diesel_demand_score_0_10": 6.17,
+      "confidence_score_0_100": 90.0
+    },
+    {
+      "id": 34,
+      "name": "Aviation India and South Asia Summit & Exhibition 2026 Opens Registration for 3–4 November 2026 Event in New Delhi",
+      "date": "20/11/2026",
+      "location": "New Delhi, India",
+      "category": "Trade fair / expo",
+      "estimated_attendance": 5000,
+      "duration_days": 1.5,
+      "source_agent": "demand_estimation_agent",
+      "refined_diesel_scoring": {
+        "crowd_score": 5.0,
+        "duration_score": 2.0,
+        "power_intensity_score": 5.8,
+        "infrastructure_score": 7.0,
+        "regional_reliance_score": 5.0,
+        "normalized_values": {
+          "c": 0.5,
+          "d": 0.2,
+          "p": 0.58,
+          "i": 0.7,
+          "r": 0.5
+        },
+        "raw_index": 0.494,
+        "raw_index_after_analog": 0.494,
+        "high_demand_ref": 0.8,
+        "final_diesel_score": 6.17,
+        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
+      },
+      "enhanced_litres_estimation": {
+        "method_1_category_based": 40000,
+        "method_2_score_multiplier": 27148,
+        "final_estimate_litres_per_day": 33574,
+        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
+      },
+      "confidence_scoring": {
+        "source_reliability": 0.88,
+        "data_completeness": 0.98,
+        "source_corroboration": 0.8,
+        "temporal_proximity": 0.85,
+        "confidence_percentage": 88,
         "confidence_level": "MEDIUM"
       },
-      "diesel_demand_score_0_10": 6.79,
-      "confidence_score_0_100": 85.0
+      "diesel_demand_score_0_10": 6.17,
+      "confidence_score_0_100": 88.0
     }
   ],
   "estimates_full": [
     {
-      "event_name": "India inflation likely rose to 3.4% in March 2026: Mint poll",
-      "diesel_demand_score": 7.31,
-      "confidence_score": 84.0,
-      "event_id": 1,
-      "event_date": "2027-03-20",
-      "location_text": "New Delhi, India",
-      "category": "Political / election",
-      "estimated_attendance": 5000,
-      "duration_days": 1.0,
-      "source_agent": "demand_estimation_agent",
-      "refined_diesel_scoring": {
-        "crowd_score": 5.0,
-        "duration_score": 4.0,
-        "power_intensity_score": 8.5,
-        "infrastructure_score": 5.0,
-        "regional_reliance_score": 5.0,
-        "normalized_values": {
-          "c": 0.5,
-          "d": 0.4,
-          "p": 0.85,
-          "i": 0.5,
-          "r": 0.5
-        },
-        "raw_index": 0.585,
-        "raw_index_after_analog": 0.585,
-        "high_demand_ref": 0.8,
-        "final_diesel_score": 7.31,
-        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
-      },
-      "enhanced_litres_estimation": {
-        "method_1_category_based": 180000,
-        "method_2_score_multiplier": 144738,
-        "final_estimate_litres_per_day": 162369,
-        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
-      },
-      "confidence_scoring": {
-        "source_reliability": 0.82,
-        "data_completeness": 0.98,
-        "source_corroboration": 0.8,
-        "temporal_proximity": 0.75,
-        "confidence_percentage": 84,
-        "confidence_level": "MEDIUM"
-      },
-      "key_drivers": [
-        "crowd=5.0",
-        "duration=4.0",
-        "power=8.5",
-        "infra=5.0",
-        "regional=5.0"
-      ],
-      "assumptions": [
-        "Weights: 0.30*P + 0.25*C + 0.20*D + 0.15*I + 0.10*R",
-        "Final score = 10 * min(1, raw_index / 0.8)",
-        "Litres = avg(category_baseline, category_baseline * score/10 * 1.1)",
-        "Urban/rural and baselines are heuristic until metered history is integrated."
-      ]
-    },
-    {
-      "event_name": "India's growth may slow to 6.6% in FY27 due to West Asia war: World Bank",
+      "event_name": "RBI allows banks to give loans for FCNR deposits",
       "diesel_demand_score": 6.79,
       "confidence_score": 84.0,
-      "event_id": 2,
-      "event_date": "2027-02-28",
+      "event_id": 1,
+      "event_date": "2027-06-05",
       "location_text": "New Delhi, India",
       "category": "Infrastructure",
       "estimated_attendance": 1000,
@@ -795,13 +1591,13 @@
       ]
     },
     {
-      "event_name": "BJP chief summons ex-MP Sanjeev Balyan over ‘silence’ during Bhagwant Mann’s jibe at PM Modi at UP event",
-      "diesel_demand_score": 6.12,
-      "confidence_score": 85.0,
-      "event_id": 3,
-      "event_date": "2026-05-20",
-      "location_text": "Uttar Pradesh, India",
-      "category": "Agricultural",
+      "event_name": "Udhayanidhi Stalin takes ‘divorce’ swipe at CM Vijay over farmers' protest remarks: 'A wife looking for a husband'",
+      "diesel_demand_score": 5.69,
+      "confidence_score": 86.0,
+      "event_id": 2,
+      "event_date": "2026-12-20",
+      "location_text": "New Delhi, India",
+      "category": "Agriculture / farmers",
       "estimated_attendance": 4000,
       "duration_days": 1.0,
       "source_agent": "demand_estimation_agent",
@@ -810,32 +1606,32 @@
         "duration_score": 2.0,
         "power_intensity_score": 5.5,
         "infrastructure_score": 5.0,
-        "regional_reliance_score": 8.5,
+        "regional_reliance_score": 5.0,
         "normalized_values": {
           "c": 0.5,
           "d": 0.2,
           "p": 0.55,
           "i": 0.5,
-          "r": 0.85
+          "r": 0.5
         },
-        "raw_index": 0.49,
-        "raw_index_after_analog": 0.49,
+        "raw_index": 0.455,
+        "raw_index_after_analog": 0.455,
         "high_demand_ref": 0.8,
-        "final_diesel_score": 6.12,
+        "final_diesel_score": 5.69,
         "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
       },
       "enhanced_litres_estimation": {
         "method_1_category_based": 45000,
-        "method_2_score_multiplier": 30294,
-        "final_estimate_litres_per_day": 37647,
+        "method_2_score_multiplier": 28165,
+        "final_estimate_litres_per_day": 36583,
         "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
       },
       "confidence_scoring": {
         "source_reliability": 0.82,
-        "data_completeness": 0.86,
+        "data_completeness": 0.98,
         "source_corroboration": 0.8,
-        "temporal_proximity": 0.92,
-        "confidence_percentage": 85,
+        "temporal_proximity": 0.85,
+        "confidence_percentage": 86,
         "confidence_level": "MEDIUM"
       },
       "key_drivers": [
@@ -843,7 +1639,7 @@
         "duration=2.0",
         "power=5.5",
         "infra=5.0",
-        "regional=8.5"
+        "regional=5.0"
       ],
       "assumptions": [
         "Weights: 0.30*P + 0.25*C + 0.20*D + 0.15*I + 0.10*R",
@@ -853,214 +1649,39 @@
       ]
     },
     {
-      "event_name": "Tamil Nadu election 2026: Surrendering State’s rights to Centre is akin to slavery, says Chief Minister Stalin",
-      "diesel_demand_score": 6.88,
-      "confidence_score": 86.0,
-      "event_id": 4,
-      "event_date": "2026-04-23",
-      "location_text": "Tamil Nadu, India",
-      "category": "Political / election",
-      "estimated_attendance": 5000,
-      "duration_days": 1.0,
-      "source_agent": "demand_estimation_agent",
-      "refined_diesel_scoring": {
-        "crowd_score": 5.0,
-        "duration_score": 4.0,
-        "power_intensity_score": 6.5,
-        "infrastructure_score": 5.0,
-        "regional_reliance_score": 7.5,
-        "normalized_values": {
-          "c": 0.5,
-          "d": 0.4,
-          "p": 0.65,
-          "i": 0.5,
-          "r": 0.75
-        },
-        "raw_index": 0.55,
-        "raw_index_after_analog": 0.55,
-        "high_demand_ref": 0.8,
-        "final_diesel_score": 6.88,
-        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
-      },
-      "enhanced_litres_estimation": {
-        "method_1_category_based": 180000,
-        "method_2_score_multiplier": 136224,
-        "final_estimate_litres_per_day": 158112,
-        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
-      },
-      "confidence_scoring": {
-        "source_reliability": 0.82,
-        "data_completeness": 0.86,
-        "source_corroboration": 0.8,
-        "temporal_proximity": 0.98,
-        "confidence_percentage": 86,
-        "confidence_level": "MEDIUM"
-      },
-      "key_drivers": [
-        "crowd=5.0",
-        "duration=4.0",
-        "power=6.5",
-        "infra=5.0",
-        "regional=7.5"
-      ],
-      "assumptions": [
-        "Weights: 0.30*P + 0.25*C + 0.20*D + 0.15*I + 0.10*R",
-        "Final score = 10 * min(1, raw_index / 0.8)",
-        "Litres = avg(category_baseline, category_baseline * score/10 * 1.1)",
-        "Urban/rural and baselines are heuristic until metered history is integrated."
-      ]
-    },
-    {
-      "event_name": "Kerala To Hold First Kumbh Mela: Mega Religious Gathering In Malappuram From January 18",
-      "diesel_demand_score": 8.06,
-      "confidence_score": 85.0,
-      "event_id": 5,
-      "event_date": "2027-01-18",
-      "location_text": "Malappuram, India",
-      "category": "Religious / festival",
-      "estimated_attendance": 75000,
-      "duration_days": 1.0,
-      "source_agent": "demand_estimation_agent",
-      "refined_diesel_scoring": {
-        "crowd_score": 8.0,
-        "duration_score": 2.0,
-        "power_intensity_score": 7.0,
-        "infrastructure_score": 7.0,
-        "regional_reliance_score": 6.5,
-        "normalized_values": {
-          "c": 0.8,
-          "d": 0.2,
-          "p": 0.7,
-          "i": 0.7,
-          "r": 0.65
-        },
-        "raw_index": 0.62,
-        "raw_index_after_analog": 0.6448,
-        "high_demand_ref": 0.8,
-        "final_diesel_score": 8.06,
-        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r",
-        "historical_analog_note": "seasonal_major_festival_analog"
-      },
-      "enhanced_litres_estimation": {
-        "method_1_category_based": 60000,
-        "method_2_score_multiplier": 53196,
-        "final_estimate_litres_per_day": 56598,
-        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
-      },
-      "confidence_scoring": {
-        "source_reliability": 0.88,
-        "data_completeness": 0.98,
-        "source_corroboration": 0.8,
-        "temporal_proximity": 0.75,
-        "confidence_percentage": 85,
-        "confidence_level": "MEDIUM"
-      },
-      "key_drivers": [
-        "crowd=8.0",
-        "duration=2.0",
-        "power=7.0",
-        "infra=7.0",
-        "regional=6.5"
-      ],
-      "assumptions": [
-        "Weights: 0.30*P + 0.25*C + 0.20*D + 0.15*I + 0.10*R",
-        "Final score = 10 * min(1, raw_index / 0.8)",
-        "Litres = avg(category_baseline, category_baseline * score/10 * 1.1)",
-        "Urban/rural and baselines are heuristic until metered history is integrated."
-      ]
-    },
-    {
-      "event_name": "Key events in Kerala today: Industrial expo, Zakir Hussain painting exhibition mark Jan 18",
-      "diesel_demand_score": 6.49,
-      "confidence_score": 82.0,
-      "event_id": 6,
-      "event_date": "2027-01-18",
-      "location_text": "Kerala, India",
-      "category": "Trade fair / expo",
-      "estimated_attendance": 5000,
-      "duration_days": 1.0,
-      "source_agent": "demand_estimation_agent",
-      "refined_diesel_scoring": {
-        "crowd_score": 5.0,
-        "duration_score": 2.0,
-        "power_intensity_score": 5.8,
-        "infrastructure_score": 7.0,
-        "regional_reliance_score": 7.5,
-        "normalized_values": {
-          "c": 0.5,
-          "d": 0.2,
-          "p": 0.58,
-          "i": 0.7,
-          "r": 0.75
-        },
-        "raw_index": 0.519,
-        "raw_index_after_analog": 0.519,
-        "high_demand_ref": 0.8,
-        "final_diesel_score": 6.49,
-        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
-      },
-      "enhanced_litres_estimation": {
-        "method_1_category_based": 40000,
-        "method_2_score_multiplier": 28556,
-        "final_estimate_litres_per_day": 34278,
-        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
-      },
-      "confidence_scoring": {
-        "source_reliability": 0.88,
-        "data_completeness": 0.86,
-        "source_corroboration": 0.8,
-        "temporal_proximity": 0.75,
-        "confidence_percentage": 82,
-        "confidence_level": "MEDIUM"
-      },
-      "key_drivers": [
-        "crowd=5.0",
-        "duration=2.0",
-        "power=5.8",
-        "infra=7.0",
-        "regional=7.5"
-      ],
-      "assumptions": [
-        "Weights: 0.30*P + 0.25*C + 0.20*D + 0.15*I + 0.10*R",
-        "Final score = 10 * min(1, raw_index / 0.8)",
-        "Litres = avg(category_baseline, category_baseline * score/10 * 1.1)",
-        "Urban/rural and baselines are heuristic until metered history is integrated."
-      ]
-    },
-    {
-      "event_name": "Bharat Food & Pack Expo",
-      "diesel_demand_score": 6.36,
+      "event_name": "Bengaluru suburban rail deadline extended from October 2026 to March 2030",
+      "diesel_demand_score": 7.26,
       "confidence_score": 88.0,
-      "event_id": 7,
-      "event_date": "2026-07-20",
-      "location_text": "Jaipur, India",
-      "category": "Trade fair / expo",
+      "event_id": 3,
+      "event_date": "2026-10-20",
+      "location_text": "Bengaluru, India",
+      "category": "Infrastructure / procurement",
       "estimated_attendance": 5000,
       "duration_days": 1.0,
       "source_agent": "demand_estimation_agent",
       "refined_diesel_scoring": {
         "crowd_score": 5.0,
         "duration_score": 2.0,
-        "power_intensity_score": 5.8,
-        "infrastructure_score": 7.0,
-        "regional_reliance_score": 6.5,
+        "power_intensity_score": 8.2,
+        "infrastructure_score": 8.0,
+        "regional_reliance_score": 5.0,
         "normalized_values": {
           "c": 0.5,
           "d": 0.2,
-          "p": 0.58,
-          "i": 0.7,
-          "r": 0.65
+          "p": 0.82,
+          "i": 0.8,
+          "r": 0.5
         },
-        "raw_index": 0.509,
-        "raw_index_after_analog": 0.509,
+        "raw_index": 0.581,
+        "raw_index_after_analog": 0.581,
         "high_demand_ref": 0.8,
-        "final_diesel_score": 6.36,
+        "final_diesel_score": 7.26,
         "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
       },
       "enhanced_litres_estimation": {
-        "method_1_category_based": 40000,
-        "method_2_score_multiplier": 27984,
-        "final_estimate_litres_per_day": 33992,
+        "method_1_category_based": 175000,
+        "method_2_score_multiplier": 139755,
+        "final_estimate_litres_per_day": 157378,
         "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
       },
       "confidence_scoring": {
@@ -1074,9 +1695,9 @@
       "key_drivers": [
         "crowd=5.0",
         "duration=2.0",
-        "power=5.8",
-        "infra=7.0",
-        "regional=6.5"
+        "power=8.2",
+        "infra=8.0",
+        "regional=5.0"
       ],
       "assumptions": [
         "Weights: 0.30*P + 0.25*C + 0.20*D + 0.15*I + 0.10*R",
@@ -1086,55 +1707,55 @@
       ]
     },
     {
-      "event_name": "PM roadshow in Patna on Nov 2",
-      "diesel_demand_score": 5.22,
-      "confidence_score": 85.0,
-      "event_id": 8,
-      "event_date": "2026-11-02",
-      "location_text": "Patna, India",
+      "event_name": "ECI announces 2026 Tamil Nadu Assembly poll schedule, voting on April 23, counting on May 4",
+      "diesel_demand_score": 6.31,
+      "confidence_score": 82.0,
+      "event_id": 4,
+      "event_date": "2027-04-23",
+      "location_text": "Tamil Nadu, India",
       "category": "Political / election",
-      "estimated_attendance": 1200,
+      "estimated_attendance": 5000,
       "duration_days": 1.0,
       "source_agent": "demand_estimation_agent",
       "refined_diesel_scoring": {
-        "crowd_score": 3.5,
-        "duration_score": 2.0,
+        "crowd_score": 5.0,
+        "duration_score": 4.0,
         "power_intensity_score": 5.0,
         "infrastructure_score": 5.0,
-        "regional_reliance_score": 6.5,
+        "regional_reliance_score": 7.5,
         "normalized_values": {
-          "c": 0.35,
-          "d": 0.2,
+          "c": 0.5,
+          "d": 0.4,
           "p": 0.5,
           "i": 0.5,
-          "r": 0.65
+          "r": 0.75
         },
-        "raw_index": 0.4175,
-        "raw_index_after_analog": 0.4175,
+        "raw_index": 0.505,
+        "raw_index_after_analog": 0.505,
         "high_demand_ref": 0.8,
-        "final_diesel_score": 5.22,
+        "final_diesel_score": 6.31,
         "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
       },
       "enhanced_litres_estimation": {
         "method_1_category_based": 180000,
-        "method_2_score_multiplier": 103356,
-        "final_estimate_litres_per_day": 141678,
+        "method_2_score_multiplier": 124938,
+        "final_estimate_litres_per_day": 152469,
         "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
       },
       "confidence_scoring": {
         "source_reliability": 0.88,
-        "data_completeness": 0.98,
+        "data_completeness": 0.86,
         "source_corroboration": 0.8,
         "temporal_proximity": 0.75,
-        "confidence_percentage": 85,
+        "confidence_percentage": 82,
         "confidence_level": "MEDIUM"
       },
       "key_drivers": [
-        "crowd=3.5",
-        "duration=2.0",
+        "crowd=5.0",
+        "duration=4.0",
         "power=5.0",
         "infra=5.0",
-        "regional=6.5"
+        "regional=7.5"
       ],
       "assumptions": [
         "Weights: 0.30*P + 0.25*C + 0.20*D + 0.15*I + 0.10*R",
@@ -1144,39 +1765,97 @@
       ]
     },
     {
-      "event_name": "Ultimate Guide to Events in Bhopal March 2026: Holi Parties, Conferences, Festivals, TEDx Talks, and More",
-      "diesel_demand_score": 6.44,
+      "event_name": "West Bengal Election Campaign Intensifies Ahead of April 29 Phase 2 Polling",
+      "diesel_demand_score": 7.0,
+      "confidence_score": 82.0,
+      "event_id": 5,
+      "event_date": "2027-04-29",
+      "location_text": "West Bengal, India",
+      "category": "Political / election",
+      "estimated_attendance": 5000,
+      "duration_days": 1.0,
+      "source_agent": "demand_estimation_agent",
+      "refined_diesel_scoring": {
+        "crowd_score": 5.0,
+        "duration_score": 4.0,
+        "power_intensity_score": 6.5,
+        "infrastructure_score": 5.0,
+        "regional_reliance_score": 8.5,
+        "normalized_values": {
+          "c": 0.5,
+          "d": 0.4,
+          "p": 0.65,
+          "i": 0.5,
+          "r": 0.85
+        },
+        "raw_index": 0.56,
+        "raw_index_after_analog": 0.56,
+        "high_demand_ref": 0.8,
+        "final_diesel_score": 7.0,
+        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
+      },
+      "enhanced_litres_estimation": {
+        "method_1_category_based": 180000,
+        "method_2_score_multiplier": 138600,
+        "final_estimate_litres_per_day": 159300,
+        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
+      },
+      "confidence_scoring": {
+        "source_reliability": 0.88,
+        "data_completeness": 0.86,
+        "source_corroboration": 0.8,
+        "temporal_proximity": 0.75,
+        "confidence_percentage": 82,
+        "confidence_level": "MEDIUM"
+      },
+      "key_drivers": [
+        "crowd=5.0",
+        "duration=4.0",
+        "power=6.5",
+        "infra=5.0",
+        "regional=8.5"
+      ],
+      "assumptions": [
+        "Weights: 0.30*P + 0.25*C + 0.20*D + 0.15*I + 0.10*R",
+        "Final score = 10 * min(1, raw_index / 0.8)",
+        "Litres = avg(category_baseline, category_baseline * score/10 * 1.1)",
+        "Urban/rural and baselines are heuristic until metered history is integrated."
+      ]
+    },
+    {
+      "event_name": "Farmers march towards Moga; Punjab Govt schedules talks on February 20",
+      "diesel_demand_score": 5.88,
       "confidence_score": 85.0,
-      "event_id": 9,
-      "event_date": "2027-03-20",
-      "location_text": "Bhopal, India",
-      "category": "Religious / festival",
+      "event_id": 6,
+      "event_date": "2027-02-20",
+      "location_text": "Moga, India",
+      "category": "Agriculture / farmers",
       "estimated_attendance": 5000,
       "duration_days": 1.0,
       "source_agent": "demand_estimation_agent",
       "refined_diesel_scoring": {
         "crowd_score": 5.0,
         "duration_score": 2.0,
-        "power_intensity_score": 7.0,
+        "power_intensity_score": 5.5,
         "infrastructure_score": 5.0,
         "regional_reliance_score": 6.5,
         "normalized_values": {
           "c": 0.5,
           "d": 0.2,
-          "p": 0.7,
+          "p": 0.55,
           "i": 0.5,
           "r": 0.65
         },
-        "raw_index": 0.515,
-        "raw_index_after_analog": 0.515,
+        "raw_index": 0.47,
+        "raw_index_after_analog": 0.47,
         "high_demand_ref": 0.8,
-        "final_diesel_score": 6.44,
+        "final_diesel_score": 5.88,
         "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
       },
       "enhanced_litres_estimation": {
-        "method_1_category_based": 60000,
-        "method_2_score_multiplier": 42504,
-        "final_estimate_litres_per_day": 51252,
+        "method_1_category_based": 45000,
+        "method_2_score_multiplier": 29106,
+        "final_estimate_litres_per_day": 37053,
         "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
       },
       "confidence_scoring": {
@@ -1190,9 +1869,589 @@
       "key_drivers": [
         "crowd=5.0",
         "duration=2.0",
-        "power=7.0",
+        "power=5.5",
         "infra=5.0",
         "regional=6.5"
+      ],
+      "assumptions": [
+        "Weights: 0.30*P + 0.25*C + 0.20*D + 0.15*I + 0.10*R",
+        "Final score = 10 * min(1, raw_index / 0.8)",
+        "Litres = avg(category_baseline, category_baseline * score/10 * 1.1)",
+        "Urban/rural and baselines are heuristic until metered history is integrated."
+      ]
+    },
+    {
+      "event_name": "Kolkata Police bans 'victory processions, rally, or public celebration' on May 4 for Bengal votes counting",
+      "diesel_demand_score": 6.56,
+      "confidence_score": 85.0,
+      "event_id": 7,
+      "event_date": "2027-05-04",
+      "location_text": "Kolkata, India",
+      "category": "Political / election",
+      "estimated_attendance": 5000,
+      "duration_days": 1.0,
+      "source_agent": "demand_estimation_agent",
+      "refined_diesel_scoring": {
+        "crowd_score": 5.0,
+        "duration_score": 4.0,
+        "power_intensity_score": 6.5,
+        "infrastructure_score": 5.0,
+        "regional_reliance_score": 5.0,
+        "normalized_values": {
+          "c": 0.5,
+          "d": 0.4,
+          "p": 0.65,
+          "i": 0.5,
+          "r": 0.5
+        },
+        "raw_index": 0.525,
+        "raw_index_after_analog": 0.525,
+        "high_demand_ref": 0.8,
+        "final_diesel_score": 6.56,
+        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
+      },
+      "enhanced_litres_estimation": {
+        "method_1_category_based": 180000,
+        "method_2_score_multiplier": 129888,
+        "final_estimate_litres_per_day": 154944,
+        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
+      },
+      "confidence_scoring": {
+        "source_reliability": 0.88,
+        "data_completeness": 0.98,
+        "source_corroboration": 0.8,
+        "temporal_proximity": 0.75,
+        "confidence_percentage": 85,
+        "confidence_level": "MEDIUM"
+      },
+      "key_drivers": [
+        "crowd=5.0",
+        "duration=4.0",
+        "power=6.5",
+        "infra=5.0",
+        "regional=5.0"
+      ],
+      "assumptions": [
+        "Weights: 0.30*P + 0.25*C + 0.20*D + 0.15*I + 0.10*R",
+        "Final score = 10 * min(1, raw_index / 0.8)",
+        "Litres = avg(category_baseline, category_baseline * score/10 * 1.1)",
+        "Urban/rural and baselines are heuristic until metered history is integrated."
+      ]
+    },
+    {
+      "event_name": "PM Modi to inaugurate development projects, address BJP rally in Hyderabad on May 10",
+      "diesel_demand_score": 6.56,
+      "confidence_score": 85.0,
+      "event_id": 8,
+      "event_date": "2027-05-10",
+      "location_text": "Hyderabad, India",
+      "category": "Political / election",
+      "estimated_attendance": 5000,
+      "duration_days": 1.0,
+      "source_agent": "demand_estimation_agent",
+      "refined_diesel_scoring": {
+        "crowd_score": 5.0,
+        "duration_score": 4.0,
+        "power_intensity_score": 6.5,
+        "infrastructure_score": 5.0,
+        "regional_reliance_score": 5.0,
+        "normalized_values": {
+          "c": 0.5,
+          "d": 0.4,
+          "p": 0.65,
+          "i": 0.5,
+          "r": 0.5
+        },
+        "raw_index": 0.525,
+        "raw_index_after_analog": 0.525,
+        "high_demand_ref": 0.8,
+        "final_diesel_score": 6.56,
+        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
+      },
+      "enhanced_litres_estimation": {
+        "method_1_category_based": 180000,
+        "method_2_score_multiplier": 129888,
+        "final_estimate_litres_per_day": 154944,
+        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
+      },
+      "confidence_scoring": {
+        "source_reliability": 0.88,
+        "data_completeness": 0.98,
+        "source_corroboration": 0.8,
+        "temporal_proximity": 0.75,
+        "confidence_percentage": 85,
+        "confidence_level": "MEDIUM"
+      },
+      "key_drivers": [
+        "crowd=5.0",
+        "duration=4.0",
+        "power=6.5",
+        "infra=5.0",
+        "regional=5.0"
+      ],
+      "assumptions": [
+        "Weights: 0.30*P + 0.25*C + 0.20*D + 0.15*I + 0.10*R",
+        "Final score = 10 * min(1, raw_index / 0.8)",
+        "Litres = avg(category_baseline, category_baseline * score/10 * 1.1)",
+        "Urban/rural and baselines are heuristic until metered history is integrated."
+      ]
+    },
+    {
+      "event_name": "West Bengal Elections 2026: When is dry day in Kolkata- before 23 or 29 April? Know what ECI said",
+      "diesel_demand_score": 6.56,
+      "confidence_score": 85.0,
+      "event_id": 9,
+      "event_date": "2027-04-29",
+      "location_text": "Kolkata, India",
+      "category": "Political / election",
+      "estimated_attendance": 5000,
+      "duration_days": 1.0,
+      "source_agent": "demand_estimation_agent",
+      "refined_diesel_scoring": {
+        "crowd_score": 5.0,
+        "duration_score": 4.0,
+        "power_intensity_score": 6.5,
+        "infrastructure_score": 5.0,
+        "regional_reliance_score": 5.0,
+        "normalized_values": {
+          "c": 0.5,
+          "d": 0.4,
+          "p": 0.65,
+          "i": 0.5,
+          "r": 0.5
+        },
+        "raw_index": 0.525,
+        "raw_index_after_analog": 0.525,
+        "high_demand_ref": 0.8,
+        "final_diesel_score": 6.56,
+        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
+      },
+      "enhanced_litres_estimation": {
+        "method_1_category_based": 180000,
+        "method_2_score_multiplier": 129888,
+        "final_estimate_litres_per_day": 154944,
+        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
+      },
+      "confidence_scoring": {
+        "source_reliability": 0.88,
+        "data_completeness": 0.98,
+        "source_corroboration": 0.8,
+        "temporal_proximity": 0.75,
+        "confidence_percentage": 85,
+        "confidence_level": "MEDIUM"
+      },
+      "key_drivers": [
+        "crowd=5.0",
+        "duration=4.0",
+        "power=6.5",
+        "infra=5.0",
+        "regional=5.0"
+      ],
+      "assumptions": [
+        "Weights: 0.30*P + 0.25*C + 0.20*D + 0.15*I + 0.10*R",
+        "Final score = 10 * min(1, raw_index / 0.8)",
+        "Litres = avg(category_baseline, category_baseline * score/10 * 1.1)",
+        "Urban/rural and baselines are heuristic until metered history is integrated."
+      ]
+    },
+    {
+      "event_name": "Outlook Magazine Khela Hobe?: West Bengal Elections 2026 and BJP vs Mamata Banerjee Battle | 11 May",
+      "diesel_demand_score": 7.0,
+      "confidence_score": 82.0,
+      "event_id": 10,
+      "event_date": "2027-05-11",
+      "location_text": "West Bengal, India",
+      "category": "Political / election",
+      "estimated_attendance": 5000,
+      "duration_days": 1.0,
+      "source_agent": "demand_estimation_agent",
+      "refined_diesel_scoring": {
+        "crowd_score": 5.0,
+        "duration_score": 4.0,
+        "power_intensity_score": 6.5,
+        "infrastructure_score": 5.0,
+        "regional_reliance_score": 8.5,
+        "normalized_values": {
+          "c": 0.5,
+          "d": 0.4,
+          "p": 0.65,
+          "i": 0.5,
+          "r": 0.85
+        },
+        "raw_index": 0.56,
+        "raw_index_after_analog": 0.56,
+        "high_demand_ref": 0.8,
+        "final_diesel_score": 7.0,
+        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
+      },
+      "enhanced_litres_estimation": {
+        "method_1_category_based": 180000,
+        "method_2_score_multiplier": 138600,
+        "final_estimate_litres_per_day": 159300,
+        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
+      },
+      "confidence_scoring": {
+        "source_reliability": 0.88,
+        "data_completeness": 0.86,
+        "source_corroboration": 0.8,
+        "temporal_proximity": 0.75,
+        "confidence_percentage": 82,
+        "confidence_level": "MEDIUM"
+      },
+      "key_drivers": [
+        "crowd=5.0",
+        "duration=4.0",
+        "power=6.5",
+        "infra=5.0",
+        "regional=8.5"
+      ],
+      "assumptions": [
+        "Weights: 0.30*P + 0.25*C + 0.20*D + 0.15*I + 0.10*R",
+        "Final score = 10 * min(1, raw_index / 0.8)",
+        "Litres = avg(category_baseline, category_baseline * score/10 * 1.1)",
+        "Urban/rural and baselines are heuristic until metered history is integrated."
+      ]
+    },
+    {
+      "event_name": "‘Krishi Vaibhav 2026’ agri fair to begin in Thiruvananthapuram on May 15",
+      "diesel_demand_score": 6.55,
+      "confidence_score": 85.0,
+      "event_id": 11,
+      "event_date": "2027-05-15",
+      "location_text": "Thiruvananthapuram, India",
+      "category": "Agriculture / farmers",
+      "estimated_attendance": 5000,
+      "duration_days": 1.0,
+      "source_agent": "demand_estimation_agent",
+      "refined_diesel_scoring": {
+        "crowd_score": 5.0,
+        "duration_score": 2.0,
+        "power_intensity_score": 6.3,
+        "infrastructure_score": 7.0,
+        "regional_reliance_score": 6.5,
+        "normalized_values": {
+          "c": 0.5,
+          "d": 0.2,
+          "p": 0.63,
+          "i": 0.7,
+          "r": 0.65
+        },
+        "raw_index": 0.524,
+        "raw_index_after_analog": 0.524,
+        "high_demand_ref": 0.8,
+        "final_diesel_score": 6.55,
+        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
+      },
+      "enhanced_litres_estimation": {
+        "method_1_category_based": 45000,
+        "method_2_score_multiplier": 32422,
+        "final_estimate_litres_per_day": 38711,
+        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
+      },
+      "confidence_scoring": {
+        "source_reliability": 0.88,
+        "data_completeness": 0.98,
+        "source_corroboration": 0.8,
+        "temporal_proximity": 0.75,
+        "confidence_percentage": 85,
+        "confidence_level": "MEDIUM"
+      },
+      "key_drivers": [
+        "crowd=5.0",
+        "duration=2.0",
+        "power=6.3",
+        "infra=7.0",
+        "regional=6.5"
+      ],
+      "assumptions": [
+        "Weights: 0.30*P + 0.25*C + 0.20*D + 0.15*I + 0.10*R",
+        "Final score = 10 * min(1, raw_index / 0.8)",
+        "Litres = avg(category_baseline, category_baseline * score/10 * 1.1)",
+        "Urban/rural and baselines are heuristic until metered history is integrated."
+      ]
+    },
+    {
+      "event_name": "India: Maharashtra Agri-Input Sector Announces April 27 Shutdown Amid ‘Inspector Raj’ Concerns",
+      "diesel_demand_score": 6.0,
+      "confidence_score": 82.0,
+      "event_id": 12,
+      "event_date": "2027-04-27",
+      "location_text": "Maharashtra, India",
+      "category": "Agriculture / farmers",
+      "estimated_attendance": 4000,
+      "duration_days": 1.0,
+      "source_agent": "demand_estimation_agent",
+      "refined_diesel_scoring": {
+        "crowd_score": 5.0,
+        "duration_score": 2.0,
+        "power_intensity_score": 5.5,
+        "infrastructure_score": 5.0,
+        "regional_reliance_score": 7.5,
+        "normalized_values": {
+          "c": 0.5,
+          "d": 0.2,
+          "p": 0.55,
+          "i": 0.5,
+          "r": 0.75
+        },
+        "raw_index": 0.48,
+        "raw_index_after_analog": 0.48,
+        "high_demand_ref": 0.8,
+        "final_diesel_score": 6.0,
+        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
+      },
+      "enhanced_litres_estimation": {
+        "method_1_category_based": 45000,
+        "method_2_score_multiplier": 29700,
+        "final_estimate_litres_per_day": 37350,
+        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
+      },
+      "confidence_scoring": {
+        "source_reliability": 0.88,
+        "data_completeness": 0.86,
+        "source_corroboration": 0.8,
+        "temporal_proximity": 0.75,
+        "confidence_percentage": 82,
+        "confidence_level": "MEDIUM"
+      },
+      "key_drivers": [
+        "crowd=5.0",
+        "duration=2.0",
+        "power=5.5",
+        "infra=5.0",
+        "regional=7.5"
+      ],
+      "assumptions": [
+        "Weights: 0.30*P + 0.25*C + 0.20*D + 0.15*I + 0.10*R",
+        "Final score = 10 * min(1, raw_index / 0.8)",
+        "Litres = avg(category_baseline, category_baseline * score/10 * 1.1)",
+        "Urban/rural and baselines are heuristic until metered history is integrated."
+      ]
+    },
+    {
+      "event_name": "Smart Irrigation Tech Summit 2026 to be Held in Haryana on March 31–April 1",
+      "diesel_demand_score": 6.67,
+      "confidence_score": 85.0,
+      "event_id": 13,
+      "event_date": "2027-03-31",
+      "location_text": "Haryana, India",
+      "category": "Trade fair / expo",
+      "estimated_attendance": 5000,
+      "duration_days": 1.0,
+      "source_agent": "demand_estimation_agent",
+      "refined_diesel_scoring": {
+        "crowd_score": 5.0,
+        "duration_score": 2.0,
+        "power_intensity_score": 6.3,
+        "infrastructure_score": 7.0,
+        "regional_reliance_score": 7.5,
+        "normalized_values": {
+          "c": 0.5,
+          "d": 0.2,
+          "p": 0.63,
+          "i": 0.7,
+          "r": 0.75
+        },
+        "raw_index": 0.534,
+        "raw_index_after_analog": 0.534,
+        "high_demand_ref": 0.8,
+        "final_diesel_score": 6.67,
+        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
+      },
+      "enhanced_litres_estimation": {
+        "method_1_category_based": 40000,
+        "method_2_score_multiplier": 29348,
+        "final_estimate_litres_per_day": 34674,
+        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
+      },
+      "confidence_scoring": {
+        "source_reliability": 0.88,
+        "data_completeness": 0.86,
+        "source_corroboration": 0.91,
+        "temporal_proximity": 0.75,
+        "confidence_percentage": 85,
+        "confidence_level": "MEDIUM"
+      },
+      "key_drivers": [
+        "crowd=5.0",
+        "duration=2.0",
+        "power=6.3",
+        "infra=7.0",
+        "regional=7.5"
+      ],
+      "assumptions": [
+        "Weights: 0.30*P + 0.25*C + 0.20*D + 0.15*I + 0.10*R",
+        "Final score = 10 * min(1, raw_index / 0.8)",
+        "Litres = avg(category_baseline, category_baseline * score/10 * 1.1)",
+        "Urban/rural and baselines are heuristic until metered history is integrated."
+      ]
+    },
+    {
+      "event_name": "IMMA to Organise 6th National Crop Nutrition Summit & B2B Expo in Mumbai on February 5–6",
+      "diesel_demand_score": 7.94,
+      "confidence_score": 88.0,
+      "event_id": 14,
+      "event_date": "2027-02-05",
+      "location_text": "Mumbai, India",
+      "category": "Agriculture / farmers",
+      "estimated_attendance": 75000,
+      "duration_days": 1.0,
+      "source_agent": "demand_estimation_agent",
+      "refined_diesel_scoring": {
+        "crowd_score": 8.0,
+        "duration_score": 2.0,
+        "power_intensity_score": 7.0,
+        "infrastructure_score": 9.0,
+        "regional_reliance_score": 5.0,
+        "normalized_values": {
+          "c": 0.8,
+          "d": 0.2,
+          "p": 0.7,
+          "i": 0.9,
+          "r": 0.5
+        },
+        "raw_index": 0.635,
+        "raw_index_after_analog": 0.635,
+        "high_demand_ref": 0.8,
+        "final_diesel_score": 7.94,
+        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
+      },
+      "enhanced_litres_estimation": {
+        "method_1_category_based": 45000,
+        "method_2_score_multiplier": 39303,
+        "final_estimate_litres_per_day": 42152,
+        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
+      },
+      "confidence_scoring": {
+        "source_reliability": 0.88,
+        "data_completeness": 0.98,
+        "source_corroboration": 0.91,
+        "temporal_proximity": 0.75,
+        "confidence_percentage": 88,
+        "confidence_level": "MEDIUM"
+      },
+      "key_drivers": [
+        "crowd=8.0",
+        "duration=2.0",
+        "power=7.0",
+        "infra=9.0",
+        "regional=5.0"
+      ],
+      "assumptions": [
+        "Weights: 0.30*P + 0.25*C + 0.20*D + 0.15*I + 0.10*R",
+        "Final score = 10 * min(1, raw_index / 0.8)",
+        "Litres = avg(category_baseline, category_baseline * score/10 * 1.1)",
+        "Urban/rural and baselines are heuristic until metered history is integrated."
+      ]
+    },
+    {
+      "event_name": "National Conference on Agriculture for Kharif Campaign 2026 to be held at NASC Complex, New Delhi on 28th –29th May 2026",
+      "diesel_demand_score": 7.0,
+      "confidence_score": 85.0,
+      "event_id": 15,
+      "event_date": "2027-05-20",
+      "location_text": "New Delhi, India",
+      "category": "Political / election",
+      "estimated_attendance": 75000,
+      "duration_days": 1.0,
+      "source_agent": "demand_estimation_agent",
+      "refined_diesel_scoring": {
+        "crowd_score": 8.0,
+        "duration_score": 2.0,
+        "power_intensity_score": 5.5,
+        "infrastructure_score": 7.0,
+        "regional_reliance_score": 5.0,
+        "normalized_values": {
+          "c": 0.8,
+          "d": 0.2,
+          "p": 0.55,
+          "i": 0.7,
+          "r": 0.5
+        },
+        "raw_index": 0.56,
+        "raw_index_after_analog": 0.56,
+        "high_demand_ref": 0.8,
+        "final_diesel_score": 7.0,
+        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
+      },
+      "enhanced_litres_estimation": {
+        "method_1_category_based": 180000,
+        "method_2_score_multiplier": 138600,
+        "final_estimate_litres_per_day": 159300,
+        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
+      },
+      "confidence_scoring": {
+        "source_reliability": 0.88,
+        "data_completeness": 0.98,
+        "source_corroboration": 0.8,
+        "temporal_proximity": 0.75,
+        "confidence_percentage": 85,
+        "confidence_level": "MEDIUM"
+      },
+      "key_drivers": [
+        "crowd=8.0",
+        "duration=2.0",
+        "power=5.5",
+        "infra=7.0",
+        "regional=5.0"
+      ],
+      "assumptions": [
+        "Weights: 0.30*P + 0.25*C + 0.20*D + 0.15*I + 0.10*R",
+        "Final score = 10 * min(1, raw_index / 0.8)",
+        "Litres = avg(category_baseline, category_baseline * score/10 * 1.1)",
+        "Urban/rural and baselines are heuristic until metered history is integrated."
+      ]
+    },
+    {
+      "event_name": "Krishi Mela on Oct 15-18 in Bengaluru",
+      "diesel_demand_score": 8.54,
+      "confidence_score": 88.0,
+      "event_id": 16,
+      "event_date": "2026-10-15",
+      "location_text": "Bengaluru, India",
+      "category": "Agriculture / farmers",
+      "estimated_attendance": 20000,
+      "duration_days": 3.0,
+      "source_agent": "demand_estimation_agent",
+      "refined_diesel_scoring": {
+        "crowd_score": 6.5,
+        "duration_score": 6.0,
+        "power_intensity_score": 7.7,
+        "infrastructure_score": 8.0,
+        "regional_reliance_score": 5.0,
+        "normalized_values": {
+          "c": 0.65,
+          "d": 0.6,
+          "p": 0.77,
+          "i": 0.8,
+          "r": 0.5
+        },
+        "raw_index": 0.6835,
+        "raw_index_after_analog": 0.6835,
+        "high_demand_ref": 0.8,
+        "final_diesel_score": 8.54,
+        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
+      },
+      "enhanced_litres_estimation": {
+        "method_1_category_based": 45000,
+        "method_2_score_multiplier": 42272,
+        "final_estimate_litres_per_day": 43636,
+        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
+      },
+      "confidence_scoring": {
+        "source_reliability": 0.88,
+        "data_completeness": 0.98,
+        "source_corroboration": 0.8,
+        "temporal_proximity": 0.85,
+        "confidence_percentage": 88,
+        "confidence_level": "MEDIUM"
+      },
+      "key_drivers": [
+        "crowd=6.5",
+        "duration=6.0",
+        "power=7.7",
+        "infra=8.0",
+        "regional=5.0"
       ],
       "assumptions": [
         "Weights: 0.30*P + 0.25*C + 0.20*D + 0.15*I + 0.10*R",
@@ -1205,7 +2464,7 @@
       "event_name": "Tamil Nadu Elections 2026: AMMK to attend PM Modi-led NDA rally on Jan 23",
       "diesel_demand_score": 6.88,
       "confidence_score": 82.0,
-      "event_id": 10,
+      "event_id": 17,
       "event_date": "2027-01-23",
       "location_text": "Tamil Nadu, India",
       "category": "Political / election",
@@ -1260,39 +2519,155 @@
       ]
     },
     {
-      "event_name": "Congress to hold rally at Ramlila Maidan in Delhi on December 14 over ‘vote chori’",
-      "diesel_demand_score": 6.56,
-      "confidence_score": 85.0,
-      "event_id": 11,
-      "event_date": "2026-12-14",
-      "location_text": "Delhi, India",
-      "category": "Political / election",
+      "event_name": "Mega AMNS steel plant construction in Andhra Pradesh to begin on 23 March",
+      "diesel_demand_score": 8.89,
+      "confidence_score": 82.0,
+      "event_id": 18,
+      "event_date": "2027-03-23",
+      "location_text": "Andhra Pradesh, India",
+      "category": "Infrastructure / procurement",
+      "estimated_attendance": 75000,
+      "duration_days": 1.0,
+      "source_agent": "demand_estimation_agent",
+      "refined_diesel_scoring": {
+        "crowd_score": 8.0,
+        "duration_score": 2.0,
+        "power_intensity_score": 8.2,
+        "infrastructure_score": 10.0,
+        "regional_reliance_score": 7.5,
+        "normalized_values": {
+          "c": 0.8,
+          "d": 0.2,
+          "p": 0.82,
+          "i": 1.0,
+          "r": 0.75
+        },
+        "raw_index": 0.711,
+        "raw_index_after_analog": 0.711,
+        "high_demand_ref": 0.8,
+        "final_diesel_score": 8.89,
+        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
+      },
+      "enhanced_litres_estimation": {
+        "method_1_category_based": 175000,
+        "method_2_score_multiplier": 171132,
+        "final_estimate_litres_per_day": 173066,
+        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
+      },
+      "confidence_scoring": {
+        "source_reliability": 0.88,
+        "data_completeness": 0.86,
+        "source_corroboration": 0.8,
+        "temporal_proximity": 0.75,
+        "confidence_percentage": 82,
+        "confidence_level": "MEDIUM"
+      },
+      "key_drivers": [
+        "crowd=8.0",
+        "duration=2.0",
+        "power=8.2",
+        "infra=10.0",
+        "regional=7.5"
+      ],
+      "assumptions": [
+        "Weights: 0.30*P + 0.25*C + 0.20*D + 0.15*I + 0.10*R",
+        "Final score = 10 * min(1, raw_index / 0.8)",
+        "Litres = avg(category_baseline, category_baseline * score/10 * 1.1)",
+        "Urban/rural and baselines are heuristic until metered history is integrated."
+      ]
+    },
+    {
+      "event_name": "Key events in Kerala today: Industrial expo, Zakir Hussain painting exhibition mark Jan 18",
+      "diesel_demand_score": 6.49,
+      "confidence_score": 82.0,
+      "event_id": 19,
+      "event_date": "2027-01-18",
+      "location_text": "Kerala, India",
+      "category": "Trade fair / expo",
       "estimated_attendance": 5000,
       "duration_days": 1.0,
       "source_agent": "demand_estimation_agent",
       "refined_diesel_scoring": {
         "crowd_score": 5.0,
-        "duration_score": 4.0,
-        "power_intensity_score": 6.5,
-        "infrastructure_score": 5.0,
-        "regional_reliance_score": 5.0,
+        "duration_score": 2.0,
+        "power_intensity_score": 5.8,
+        "infrastructure_score": 7.0,
+        "regional_reliance_score": 7.5,
         "normalized_values": {
           "c": 0.5,
-          "d": 0.4,
-          "p": 0.65,
-          "i": 0.5,
-          "r": 0.5
+          "d": 0.2,
+          "p": 0.58,
+          "i": 0.7,
+          "r": 0.75
         },
-        "raw_index": 0.525,
-        "raw_index_after_analog": 0.525,
+        "raw_index": 0.519,
+        "raw_index_after_analog": 0.519,
         "high_demand_ref": 0.8,
-        "final_diesel_score": 6.56,
+        "final_diesel_score": 6.49,
         "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
       },
       "enhanced_litres_estimation": {
-        "method_1_category_based": 180000,
-        "method_2_score_multiplier": 129888,
-        "final_estimate_litres_per_day": 154944,
+        "method_1_category_based": 40000,
+        "method_2_score_multiplier": 28556,
+        "final_estimate_litres_per_day": 34278,
+        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
+      },
+      "confidence_scoring": {
+        "source_reliability": 0.88,
+        "data_completeness": 0.86,
+        "source_corroboration": 0.8,
+        "temporal_proximity": 0.75,
+        "confidence_percentage": 82,
+        "confidence_level": "MEDIUM"
+      },
+      "key_drivers": [
+        "crowd=5.0",
+        "duration=2.0",
+        "power=5.8",
+        "infra=7.0",
+        "regional=7.5"
+      ],
+      "assumptions": [
+        "Weights: 0.30*P + 0.25*C + 0.20*D + 0.15*I + 0.10*R",
+        "Final score = 10 * min(1, raw_index / 0.8)",
+        "Litres = avg(category_baseline, category_baseline * score/10 * 1.1)",
+        "Urban/rural and baselines are heuristic until metered history is integrated."
+      ]
+    },
+    {
+      "event_name": "AIRIA to host india rubber expo 2026 in New delhi from April 7",
+      "diesel_demand_score": 6.17,
+      "confidence_score": 85.0,
+      "event_id": 20,
+      "event_date": "2027-04-07",
+      "location_text": "New Delhi, India",
+      "category": "Trade fair / expo",
+      "estimated_attendance": 5000,
+      "duration_days": 1.0,
+      "source_agent": "demand_estimation_agent",
+      "refined_diesel_scoring": {
+        "crowd_score": 5.0,
+        "duration_score": 2.0,
+        "power_intensity_score": 5.8,
+        "infrastructure_score": 7.0,
+        "regional_reliance_score": 5.0,
+        "normalized_values": {
+          "c": 0.5,
+          "d": 0.2,
+          "p": 0.58,
+          "i": 0.7,
+          "r": 0.5
+        },
+        "raw_index": 0.494,
+        "raw_index_after_analog": 0.494,
+        "high_demand_ref": 0.8,
+        "final_diesel_score": 6.17,
+        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
+      },
+      "enhanced_litres_estimation": {
+        "method_1_category_based": 40000,
+        "method_2_score_multiplier": 27148,
+        "final_estimate_litres_per_day": 33574,
         "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
       },
       "confidence_scoring": {
@@ -1305,9 +2680,9 @@
       },
       "key_drivers": [
         "crowd=5.0",
-        "duration=4.0",
-        "power=6.5",
-        "infra=5.0",
+        "duration=2.0",
+        "power=5.8",
+        "infra=7.0",
         "regional=5.0"
       ],
       "assumptions": [
@@ -1318,39 +2693,619 @@
       ]
     },
     {
-      "event_name": "Construction for Delhi-Gurugram-Alwar Namo Bharat RRTS Corridor likely to begin in August 2026",
-      "diesel_demand_score": 6.79,
-      "confidence_score": 88.0,
-      "event_id": 12,
-      "event_date": "2026-08-20",
-      "location_text": "Gurugram, India",
-      "category": "Infrastructure / procurement",
-      "estimated_attendance": 1000,
+      "event_name": "15th East Himalayan Trade Fair & 2nd East Himalayan Agri Expo to be held in Guwahati from January 22–28",
+      "diesel_demand_score": 6.55,
+      "confidence_score": 85.0,
+      "event_id": 21,
+      "event_date": "2027-01-22",
+      "location_text": "Guwahati, India",
+      "category": "Agriculture / farmers",
+      "estimated_attendance": 5000,
       "duration_days": 1.0,
       "source_agent": "demand_estimation_agent",
       "refined_diesel_scoring": {
-        "crowd_score": 3.5,
+        "crowd_score": 5.0,
         "duration_score": 2.0,
-        "power_intensity_score": 8.2,
-        "infrastructure_score": 8.0,
-        "regional_reliance_score": 5.0,
+        "power_intensity_score": 6.3,
+        "infrastructure_score": 7.0,
+        "regional_reliance_score": 6.5,
         "normalized_values": {
-          "c": 0.35,
+          "c": 0.5,
           "d": 0.2,
-          "p": 0.82,
-          "i": 0.8,
-          "r": 0.5
+          "p": 0.63,
+          "i": 0.7,
+          "r": 0.65
         },
-        "raw_index": 0.5435,
-        "raw_index_after_analog": 0.5435,
+        "raw_index": 0.524,
+        "raw_index_after_analog": 0.524,
         "high_demand_ref": 0.8,
-        "final_diesel_score": 6.79,
+        "final_diesel_score": 6.55,
         "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
       },
       "enhanced_litres_estimation": {
-        "method_1_category_based": 175000,
-        "method_2_score_multiplier": 130707,
-        "final_estimate_litres_per_day": 152854,
+        "method_1_category_based": 45000,
+        "method_2_score_multiplier": 32422,
+        "final_estimate_litres_per_day": 38711,
+        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
+      },
+      "confidence_scoring": {
+        "source_reliability": 0.88,
+        "data_completeness": 0.98,
+        "source_corroboration": 0.8,
+        "temporal_proximity": 0.75,
+        "confidence_percentage": 85,
+        "confidence_level": "MEDIUM"
+      },
+      "key_drivers": [
+        "crowd=5.0",
+        "duration=2.0",
+        "power=6.3",
+        "infra=7.0",
+        "regional=6.5"
+      ],
+      "assumptions": [
+        "Weights: 0.30*P + 0.25*C + 0.20*D + 0.15*I + 0.10*R",
+        "Final score = 10 * min(1, raw_index / 0.8)",
+        "Litres = avg(category_baseline, category_baseline * score/10 * 1.1)",
+        "Urban/rural and baselines are heuristic until metered history is integrated."
+      ]
+    },
+    {
+      "event_name": "India to host five-day BRICS Agriculture Summit in Indore from June 10",
+      "diesel_demand_score": 7.25,
+      "confidence_score": 85.0,
+      "event_id": 22,
+      "event_date": "2027-06-10",
+      "location_text": "Indore, India",
+      "category": "Agriculture / farmers",
+      "estimated_attendance": 5000,
+      "duration_days": 3.75,
+      "source_agent": "demand_estimation_agent",
+      "refined_diesel_scoring": {
+        "crowd_score": 5.0,
+        "duration_score": 6.0,
+        "power_intensity_score": 5.5,
+        "infrastructure_score": 7.0,
+        "regional_reliance_score": 6.5,
+        "normalized_values": {
+          "c": 0.5,
+          "d": 0.6,
+          "p": 0.55,
+          "i": 0.7,
+          "r": 0.65
+        },
+        "raw_index": 0.58,
+        "raw_index_after_analog": 0.58,
+        "high_demand_ref": 0.8,
+        "final_diesel_score": 7.25,
+        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
+      },
+      "enhanced_litres_estimation": {
+        "method_1_category_based": 45000,
+        "method_2_score_multiplier": 35887,
+        "final_estimate_litres_per_day": 40444,
+        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
+      },
+      "confidence_scoring": {
+        "source_reliability": 0.88,
+        "data_completeness": 0.98,
+        "source_corroboration": 0.8,
+        "temporal_proximity": 0.75,
+        "confidence_percentage": 85,
+        "confidence_level": "MEDIUM"
+      },
+      "key_drivers": [
+        "crowd=5.0",
+        "duration=6.0",
+        "power=5.5",
+        "infra=7.0",
+        "regional=6.5"
+      ],
+      "assumptions": [
+        "Weights: 0.30*P + 0.25*C + 0.20*D + 0.15*I + 0.10*R",
+        "Final score = 10 * min(1, raw_index / 0.8)",
+        "Litres = avg(category_baseline, category_baseline * score/10 * 1.1)",
+        "Urban/rural and baselines are heuristic until metered history is integrated."
+      ]
+    },
+    {
+      "event_name": "Mega agriculture festival in Madhya Pradesh’s Raisen from April 11-13: Shivraj Singh Chouhan",
+      "diesel_demand_score": 8.62,
+      "confidence_score": 82.0,
+      "event_id": 23,
+      "event_date": "2027-04-11",
+      "location_text": "Madhya Pradesh, India",
+      "category": "Agriculture / farmers",
+      "estimated_attendance": 75000,
+      "duration_days": 2.25,
+      "source_agent": "demand_estimation_agent",
+      "refined_diesel_scoring": {
+        "crowd_score": 8.0,
+        "duration_score": 4.5,
+        "power_intensity_score": 7.0,
+        "infrastructure_score": 7.0,
+        "regional_reliance_score": 8.5,
+        "normalized_values": {
+          "c": 0.8,
+          "d": 0.45,
+          "p": 0.7,
+          "i": 0.7,
+          "r": 0.85
+        },
+        "raw_index": 0.69,
+        "raw_index_after_analog": 0.69,
+        "high_demand_ref": 0.8,
+        "final_diesel_score": 8.62,
+        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
+      },
+      "enhanced_litres_estimation": {
+        "method_1_category_based": 45000,
+        "method_2_score_multiplier": 42668,
+        "final_estimate_litres_per_day": 43834,
+        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
+      },
+      "confidence_scoring": {
+        "source_reliability": 0.88,
+        "data_completeness": 0.86,
+        "source_corroboration": 0.8,
+        "temporal_proximity": 0.75,
+        "confidence_percentage": 82,
+        "confidence_level": "MEDIUM"
+      },
+      "key_drivers": [
+        "crowd=8.0",
+        "duration=4.5",
+        "power=7.0",
+        "infra=7.0",
+        "regional=8.5"
+      ],
+      "assumptions": [
+        "Weights: 0.30*P + 0.25*C + 0.20*D + 0.15*I + 0.10*R",
+        "Final score = 10 * min(1, raw_index / 0.8)",
+        "Litres = avg(category_baseline, category_baseline * score/10 * 1.1)",
+        "Urban/rural and baselines are heuristic until metered history is integrated."
+      ]
+    },
+    {
+      "event_name": "Telangana's Industries, IT & Health Ministers to Grace India Pharma Expo 2026 & NextGen Pharma Summit at HITEX, Hyderabad (April 23–25)",
+      "diesel_demand_score": 6.17,
+      "confidence_score": 85.0,
+      "event_id": 24,
+      "event_date": "2027-04-23",
+      "location_text": "Hyderabad, India",
+      "category": "Trade fair / expo",
+      "estimated_attendance": 5000,
+      "duration_days": 1.0,
+      "source_agent": "demand_estimation_agent",
+      "refined_diesel_scoring": {
+        "crowd_score": 5.0,
+        "duration_score": 2.0,
+        "power_intensity_score": 5.8,
+        "infrastructure_score": 7.0,
+        "regional_reliance_score": 5.0,
+        "normalized_values": {
+          "c": 0.5,
+          "d": 0.2,
+          "p": 0.58,
+          "i": 0.7,
+          "r": 0.5
+        },
+        "raw_index": 0.494,
+        "raw_index_after_analog": 0.494,
+        "high_demand_ref": 0.8,
+        "final_diesel_score": 6.17,
+        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
+      },
+      "enhanced_litres_estimation": {
+        "method_1_category_based": 40000,
+        "method_2_score_multiplier": 27148,
+        "final_estimate_litres_per_day": 33574,
+        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
+      },
+      "confidence_scoring": {
+        "source_reliability": 0.88,
+        "data_completeness": 0.98,
+        "source_corroboration": 0.8,
+        "temporal_proximity": 0.75,
+        "confidence_percentage": 85,
+        "confidence_level": "MEDIUM"
+      },
+      "key_drivers": [
+        "crowd=5.0",
+        "duration=2.0",
+        "power=5.8",
+        "infra=7.0",
+        "regional=5.0"
+      ],
+      "assumptions": [
+        "Weights: 0.30*P + 0.25*C + 0.20*D + 0.15*I + 0.10*R",
+        "Final score = 10 * min(1, raw_index / 0.8)",
+        "Litres = avg(category_baseline, category_baseline * score/10 * 1.1)",
+        "Urban/rural and baselines are heuristic until metered history is integrated."
+      ]
+    },
+    {
+      "event_name": "REconnect Annual Flagship Summit & Expo Returns for Third Edition on May 21-22 in New Delhi",
+      "diesel_demand_score": 6.17,
+      "confidence_score": 85.0,
+      "event_id": 25,
+      "event_date": "2027-05-21",
+      "location_text": "New Delhi, India",
+      "category": "Trade fair / expo",
+      "estimated_attendance": 5000,
+      "duration_days": 1.5,
+      "source_agent": "demand_estimation_agent",
+      "refined_diesel_scoring": {
+        "crowd_score": 5.0,
+        "duration_score": 2.0,
+        "power_intensity_score": 5.8,
+        "infrastructure_score": 7.0,
+        "regional_reliance_score": 5.0,
+        "normalized_values": {
+          "c": 0.5,
+          "d": 0.2,
+          "p": 0.58,
+          "i": 0.7,
+          "r": 0.5
+        },
+        "raw_index": 0.494,
+        "raw_index_after_analog": 0.494,
+        "high_demand_ref": 0.8,
+        "final_diesel_score": 6.17,
+        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
+      },
+      "enhanced_litres_estimation": {
+        "method_1_category_based": 40000,
+        "method_2_score_multiplier": 27148,
+        "final_estimate_litres_per_day": 33574,
+        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
+      },
+      "confidence_scoring": {
+        "source_reliability": 0.88,
+        "data_completeness": 0.98,
+        "source_corroboration": 0.8,
+        "temporal_proximity": 0.75,
+        "confidence_percentage": 85,
+        "confidence_level": "MEDIUM"
+      },
+      "key_drivers": [
+        "crowd=5.0",
+        "duration=2.0",
+        "power=5.8",
+        "infra=7.0",
+        "regional=5.0"
+      ],
+      "assumptions": [
+        "Weights: 0.30*P + 0.25*C + 0.20*D + 0.15*I + 0.10*R",
+        "Final score = 10 * min(1, raw_index / 0.8)",
+        "Litres = avg(category_baseline, category_baseline * score/10 * 1.1)",
+        "Urban/rural and baselines are heuristic until metered history is integrated."
+      ]
+    },
+    {
+      "event_name": "Land And Leisure Homes Expo 2026 | 17 – 18 -19 April at Nehru Centre, Worli: India’s Premier Property Exhibition for Land, Villas And Second Homes in Mumbai",
+      "diesel_demand_score": 6.17,
+      "confidence_score": 85.0,
+      "event_id": 26,
+      "event_date": "2027-04-19",
+      "location_text": "Mumbai, India",
+      "category": "Trade fair / expo",
+      "estimated_attendance": 5000,
+      "duration_days": 1.5,
+      "source_agent": "demand_estimation_agent",
+      "refined_diesel_scoring": {
+        "crowd_score": 5.0,
+        "duration_score": 2.0,
+        "power_intensity_score": 5.8,
+        "infrastructure_score": 7.0,
+        "regional_reliance_score": 5.0,
+        "normalized_values": {
+          "c": 0.5,
+          "d": 0.2,
+          "p": 0.58,
+          "i": 0.7,
+          "r": 0.5
+        },
+        "raw_index": 0.494,
+        "raw_index_after_analog": 0.494,
+        "high_demand_ref": 0.8,
+        "final_diesel_score": 6.17,
+        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
+      },
+      "enhanced_litres_estimation": {
+        "method_1_category_based": 40000,
+        "method_2_score_multiplier": 27148,
+        "final_estimate_litres_per_day": 33574,
+        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
+      },
+      "confidence_scoring": {
+        "source_reliability": 0.88,
+        "data_completeness": 0.98,
+        "source_corroboration": 0.8,
+        "temporal_proximity": 0.75,
+        "confidence_percentage": 85,
+        "confidence_level": "MEDIUM"
+      },
+      "key_drivers": [
+        "crowd=5.0",
+        "duration=2.0",
+        "power=5.8",
+        "infra=7.0",
+        "regional=5.0"
+      ],
+      "assumptions": [
+        "Weights: 0.30*P + 0.25*C + 0.20*D + 0.15*I + 0.10*R",
+        "Final score = 10 * min(1, raw_index / 0.8)",
+        "Litres = avg(category_baseline, category_baseline * score/10 * 1.1)",
+        "Urban/rural and baselines are heuristic until metered history is integrated."
+      ]
+    },
+    {
+      "event_name": "India Food Pack Expo",
+      "diesel_demand_score": 6.36,
+      "confidence_score": 91.0,
+      "event_id": 27,
+      "event_date": "2026-07-20",
+      "location_text": "Coimbatore, India",
+      "category": "Trade fair / expo",
+      "estimated_attendance": 5000,
+      "duration_days": 1.0,
+      "source_agent": "demand_estimation_agent",
+      "refined_diesel_scoring": {
+        "crowd_score": 5.0,
+        "duration_score": 2.0,
+        "power_intensity_score": 5.8,
+        "infrastructure_score": 7.0,
+        "regional_reliance_score": 6.5,
+        "normalized_values": {
+          "c": 0.5,
+          "d": 0.2,
+          "p": 0.58,
+          "i": 0.7,
+          "r": 0.65
+        },
+        "raw_index": 0.509,
+        "raw_index_after_analog": 0.509,
+        "high_demand_ref": 0.8,
+        "final_diesel_score": 6.36,
+        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
+      },
+      "enhanced_litres_estimation": {
+        "method_1_category_based": 40000,
+        "method_2_score_multiplier": 27984,
+        "final_estimate_litres_per_day": 33992,
+        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
+      },
+      "confidence_scoring": {
+        "source_reliability": 0.88,
+        "data_completeness": 0.98,
+        "source_corroboration": 0.8,
+        "temporal_proximity": 0.98,
+        "confidence_percentage": 91,
+        "confidence_level": "HIGH"
+      },
+      "key_drivers": [
+        "crowd=5.0",
+        "duration=2.0",
+        "power=5.8",
+        "infra=7.0",
+        "regional=6.5"
+      ],
+      "assumptions": [
+        "Weights: 0.30*P + 0.25*C + 0.20*D + 0.15*I + 0.10*R",
+        "Final score = 10 * min(1, raw_index / 0.8)",
+        "Litres = avg(category_baseline, category_baseline * score/10 * 1.1)",
+        "Urban/rural and baselines are heuristic until metered history is integrated."
+      ]
+    },
+    {
+      "event_name": "India Dairy Processing Expo 2026 – 1 to 3 July 2026 at CODISSIA Trade Fair Complex, Coimbatore",
+      "diesel_demand_score": 6.36,
+      "confidence_score": 91.0,
+      "event_id": 28,
+      "event_date": "2026-07-20",
+      "location_text": "Coimbatore, India",
+      "category": "Trade fair / expo",
+      "estimated_attendance": 5000,
+      "duration_days": 1.0,
+      "source_agent": "demand_estimation_agent",
+      "refined_diesel_scoring": {
+        "crowd_score": 5.0,
+        "duration_score": 2.0,
+        "power_intensity_score": 5.8,
+        "infrastructure_score": 7.0,
+        "regional_reliance_score": 6.5,
+        "normalized_values": {
+          "c": 0.5,
+          "d": 0.2,
+          "p": 0.58,
+          "i": 0.7,
+          "r": 0.65
+        },
+        "raw_index": 0.509,
+        "raw_index_after_analog": 0.509,
+        "high_demand_ref": 0.8,
+        "final_diesel_score": 6.36,
+        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
+      },
+      "enhanced_litres_estimation": {
+        "method_1_category_based": 40000,
+        "method_2_score_multiplier": 27984,
+        "final_estimate_litres_per_day": 33992,
+        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
+      },
+      "confidence_scoring": {
+        "source_reliability": 0.88,
+        "data_completeness": 0.98,
+        "source_corroboration": 0.8,
+        "temporal_proximity": 0.98,
+        "confidence_percentage": 91,
+        "confidence_level": "HIGH"
+      },
+      "key_drivers": [
+        "crowd=5.0",
+        "duration=2.0",
+        "power=5.8",
+        "infra=7.0",
+        "regional=6.5"
+      ],
+      "assumptions": [
+        "Weights: 0.30*P + 0.25*C + 0.20*D + 0.15*I + 0.10*R",
+        "Final score = 10 * min(1, raw_index / 0.8)",
+        "Litres = avg(category_baseline, category_baseline * score/10 * 1.1)",
+        "Urban/rural and baselines are heuristic until metered history is integrated."
+      ]
+    },
+    {
+      "event_name": "Food & Drink Processing Expo",
+      "diesel_demand_score": 6.36,
+      "confidence_score": 91.0,
+      "event_id": 29,
+      "event_date": "2026-07-20",
+      "location_text": "Coimbatore, India",
+      "category": "Trade fair / expo",
+      "estimated_attendance": 5000,
+      "duration_days": 1.0,
+      "source_agent": "demand_estimation_agent",
+      "refined_diesel_scoring": {
+        "crowd_score": 5.0,
+        "duration_score": 2.0,
+        "power_intensity_score": 5.8,
+        "infrastructure_score": 7.0,
+        "regional_reliance_score": 6.5,
+        "normalized_values": {
+          "c": 0.5,
+          "d": 0.2,
+          "p": 0.58,
+          "i": 0.7,
+          "r": 0.65
+        },
+        "raw_index": 0.509,
+        "raw_index_after_analog": 0.509,
+        "high_demand_ref": 0.8,
+        "final_diesel_score": 6.36,
+        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
+      },
+      "enhanced_litres_estimation": {
+        "method_1_category_based": 40000,
+        "method_2_score_multiplier": 27984,
+        "final_estimate_litres_per_day": 33992,
+        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
+      },
+      "confidence_scoring": {
+        "source_reliability": 0.88,
+        "data_completeness": 0.98,
+        "source_corroboration": 0.8,
+        "temporal_proximity": 0.98,
+        "confidence_percentage": 91,
+        "confidence_level": "HIGH"
+      },
+      "key_drivers": [
+        "crowd=5.0",
+        "duration=2.0",
+        "power=5.8",
+        "infra=7.0",
+        "regional=6.5"
+      ],
+      "assumptions": [
+        "Weights: 0.30*P + 0.25*C + 0.20*D + 0.15*I + 0.10*R",
+        "Final score = 10 * min(1, raw_index / 0.8)",
+        "Litres = avg(category_baseline, category_baseline * score/10 * 1.1)",
+        "Urban/rural and baselines are heuristic until metered history is integrated."
+      ]
+    },
+    {
+      "event_name": "India International Hospitality Expo (IHE)",
+      "diesel_demand_score": 7.75,
+      "confidence_score": 86.0,
+      "event_id": 30,
+      "event_date": "2026-08-20",
+      "location_text": "Delhi NCR, India",
+      "category": "Trade fair / expo",
+      "estimated_attendance": 75000,
+      "duration_days": 1.0,
+      "source_agent": "demand_estimation_agent",
+      "refined_diesel_scoring": {
+        "crowd_score": 8.0,
+        "duration_score": 2.0,
+        "power_intensity_score": 6.5,
+        "infrastructure_score": 9.0,
+        "regional_reliance_score": 5.0,
+        "normalized_values": {
+          "c": 0.8,
+          "d": 0.2,
+          "p": 0.65,
+          "i": 0.9,
+          "r": 0.5
+        },
+        "raw_index": 0.62,
+        "raw_index_after_analog": 0.62,
+        "high_demand_ref": 0.8,
+        "final_diesel_score": 7.75,
+        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
+      },
+      "enhanced_litres_estimation": {
+        "method_1_category_based": 40000,
+        "method_2_score_multiplier": 34100,
+        "final_estimate_litres_per_day": 37050,
+        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
+      },
+      "confidence_scoring": {
+        "source_reliability": 0.88,
+        "data_completeness": 0.86,
+        "source_corroboration": 0.8,
+        "temporal_proximity": 0.92,
+        "confidence_percentage": 86,
+        "confidence_level": "MEDIUM"
+      },
+      "key_drivers": [
+        "crowd=8.0",
+        "duration=2.0",
+        "power=6.5",
+        "infra=9.0",
+        "regional=5.0"
+      ],
+      "assumptions": [
+        "Weights: 0.30*P + 0.25*C + 0.20*D + 0.15*I + 0.10*R",
+        "Final score = 10 * min(1, raw_index / 0.8)",
+        "Litres = avg(category_baseline, category_baseline * score/10 * 1.1)",
+        "Urban/rural and baselines are heuristic until metered history is integrated."
+      ]
+    },
+    {
+      "event_name": "ProFood India Expo",
+      "diesel_demand_score": 6.17,
+      "confidence_score": 88.0,
+      "event_id": 31,
+      "event_date": "2026-10-20",
+      "location_text": "Mumbai, India",
+      "category": "Trade fair / expo",
+      "estimated_attendance": 5000,
+      "duration_days": 1.0,
+      "source_agent": "demand_estimation_agent",
+      "refined_diesel_scoring": {
+        "crowd_score": 5.0,
+        "duration_score": 2.0,
+        "power_intensity_score": 5.8,
+        "infrastructure_score": 7.0,
+        "regional_reliance_score": 5.0,
+        "normalized_values": {
+          "c": 0.5,
+          "d": 0.2,
+          "p": 0.58,
+          "i": 0.7,
+          "r": 0.5
+        },
+        "raw_index": 0.494,
+        "raw_index_after_analog": 0.494,
+        "high_demand_ref": 0.8,
+        "final_diesel_score": 6.17,
+        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
+      },
+      "enhanced_litres_estimation": {
+        "method_1_category_based": 40000,
+        "method_2_score_multiplier": 27148,
+        "final_estimate_litres_per_day": 33574,
         "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
       },
       "confidence_scoring": {
@@ -1362,10 +3317,10 @@
         "confidence_level": "MEDIUM"
       },
       "key_drivers": [
-        "crowd=3.5",
+        "crowd=5.0",
         "duration=2.0",
-        "power=8.2",
-        "infra=8.0",
+        "power=5.8",
+        "infra=7.0",
         "regional=5.0"
       ],
       "assumptions": [
@@ -1376,170 +3331,170 @@
       ]
     },
     {
-      "event_name": "Offshore wind tender for Tamil Nadu likely by February 2026: MNRE",
-      "diesel_demand_score": 7.58,
-      "confidence_score": 82.0,
-      "event_id": 13,
-      "event_date": "2027-02-20",
-      "location_text": "Tamil Nadu, India",
-      "category": "Infrastructure / procurement",
+      "event_name": "Bharat Food & Pack Expo",
+      "diesel_demand_score": 6.36,
+      "confidence_score": 91.0,
+      "event_id": 32,
+      "event_date": "2026-07-20",
+      "location_text": "Jaipur, India",
+      "category": "Trade fair / expo",
       "estimated_attendance": 5000,
       "duration_days": 1.0,
       "source_agent": "demand_estimation_agent",
       "refined_diesel_scoring": {
         "crowd_score": 5.0,
         "duration_score": 2.0,
-        "power_intensity_score": 8.2,
-        "infrastructure_score": 8.0,
-        "regional_reliance_score": 7.5,
+        "power_intensity_score": 5.8,
+        "infrastructure_score": 7.0,
+        "regional_reliance_score": 6.5,
         "normalized_values": {
           "c": 0.5,
           "d": 0.2,
-          "p": 0.82,
-          "i": 0.8,
-          "r": 0.75
+          "p": 0.58,
+          "i": 0.7,
+          "r": 0.65
         },
-        "raw_index": 0.606,
-        "raw_index_after_analog": 0.606,
+        "raw_index": 0.509,
+        "raw_index_after_analog": 0.509,
         "high_demand_ref": 0.8,
-        "final_diesel_score": 7.58,
+        "final_diesel_score": 6.36,
         "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
       },
       "enhanced_litres_estimation": {
-        "method_1_category_based": 175000,
-        "method_2_score_multiplier": 145915,
-        "final_estimate_litres_per_day": 160458,
-        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
-      },
-      "confidence_scoring": {
-        "source_reliability": 0.88,
-        "data_completeness": 0.86,
-        "source_corroboration": 0.8,
-        "temporal_proximity": 0.75,
-        "confidence_percentage": 82,
-        "confidence_level": "MEDIUM"
-      },
-      "key_drivers": [
-        "crowd=5.0",
-        "duration=2.0",
-        "power=8.2",
-        "infra=8.0",
-        "regional=7.5"
-      ],
-      "assumptions": [
-        "Weights: 0.30*P + 0.25*C + 0.20*D + 0.15*I + 0.10*R",
-        "Final score = 10 * min(1, raw_index / 0.8)",
-        "Litres = avg(category_baseline, category_baseline * score/10 * 1.1)",
-        "Urban/rural and baselines are heuristic until metered history is integrated."
-      ]
-    },
-    {
-      "event_name": "Odisha Announces Rabi Paddy Procurement Schedule; Registration from March 10 with High-Tech Monitoring",
-      "diesel_demand_score": 6.88,
-      "confidence_score": 82.0,
-      "event_id": 14,
-      "event_date": "2027-03-10",
-      "location_text": "Odisha, India",
-      "category": "Agriculture / farmers",
-      "estimated_attendance": 5000,
-      "duration_days": 1.0,
-      "source_agent": "demand_estimation_agent",
-      "refined_diesel_scoring": {
-        "crowd_score": 5.0,
-        "duration_score": 2.0,
-        "power_intensity_score": 7.5,
-        "infrastructure_score": 5.0,
-        "regional_reliance_score": 8.5,
-        "normalized_values": {
-          "c": 0.5,
-          "d": 0.2,
-          "p": 0.75,
-          "i": 0.5,
-          "r": 0.85
-        },
-        "raw_index": 0.55,
-        "raw_index_after_analog": 0.55,
-        "high_demand_ref": 0.8,
-        "final_diesel_score": 6.88,
-        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
-      },
-      "enhanced_litres_estimation": {
-        "method_1_category_based": 45000,
-        "method_2_score_multiplier": 34056,
-        "final_estimate_litres_per_day": 39528,
-        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
-      },
-      "confidence_scoring": {
-        "source_reliability": 0.88,
-        "data_completeness": 0.86,
-        "source_corroboration": 0.8,
-        "temporal_proximity": 0.75,
-        "confidence_percentage": 82,
-        "confidence_level": "MEDIUM"
-      },
-      "key_drivers": [
-        "crowd=5.0",
-        "duration=2.0",
-        "power=7.5",
-        "infra=5.0",
-        "regional=8.5"
-      ],
-      "assumptions": [
-        "Weights: 0.30*P + 0.25*C + 0.20*D + 0.15*I + 0.10*R",
-        "Final score = 10 * min(1, raw_index / 0.8)",
-        "Litres = avg(category_baseline, category_baseline * score/10 * 1.1)",
-        "Urban/rural and baselines are heuristic until metered history is integrated."
-      ]
-    },
-    {
-      "event_name": "Big firms bid for Bengaluru tunnel road project; groundwork likely by February 2026",
-      "diesel_demand_score": 6.79,
-      "confidence_score": 85.0,
-      "event_id": 15,
-      "event_date": "2027-02-20",
-      "location_text": "Bengaluru, India",
-      "category": "Infrastructure",
-      "estimated_attendance": 1000,
-      "duration_days": 1.0,
-      "source_agent": "demand_estimation_agent",
-      "refined_diesel_scoring": {
-        "crowd_score": 3.5,
-        "duration_score": 2.0,
-        "power_intensity_score": 8.2,
-        "infrastructure_score": 8.0,
-        "regional_reliance_score": 5.0,
-        "normalized_values": {
-          "c": 0.35,
-          "d": 0.2,
-          "p": 0.82,
-          "i": 0.8,
-          "r": 0.5
-        },
-        "raw_index": 0.5435,
-        "raw_index_after_analog": 0.5435,
-        "high_demand_ref": 0.8,
-        "final_diesel_score": 6.79,
-        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
-      },
-      "enhanced_litres_estimation": {
-        "method_1_category_based": 45000,
-        "method_2_score_multiplier": 33610,
-        "final_estimate_litres_per_day": 39305,
+        "method_1_category_based": 40000,
+        "method_2_score_multiplier": 27984,
+        "final_estimate_litres_per_day": 33992,
         "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
       },
       "confidence_scoring": {
         "source_reliability": 0.88,
         "data_completeness": 0.98,
         "source_corroboration": 0.8,
-        "temporal_proximity": 0.75,
-        "confidence_percentage": 85,
+        "temporal_proximity": 0.98,
+        "confidence_percentage": 91,
+        "confidence_level": "HIGH"
+      },
+      "key_drivers": [
+        "crowd=5.0",
+        "duration=2.0",
+        "power=5.8",
+        "infra=7.0",
+        "regional=6.5"
+      ],
+      "assumptions": [
+        "Weights: 0.30*P + 0.25*C + 0.20*D + 0.15*I + 0.10*R",
+        "Final score = 10 * min(1, raw_index / 0.8)",
+        "Litres = avg(category_baseline, category_baseline * score/10 * 1.1)",
+        "Urban/rural and baselines are heuristic until metered history is integrated."
+      ]
+    },
+    {
+      "event_name": "Brews & Spirits Expo",
+      "diesel_demand_score": 6.17,
+      "confidence_score": 90.0,
+      "event_id": 33,
+      "event_date": "2026-09-20",
+      "location_text": "Bengaluru, India",
+      "category": "Trade fair / expo",
+      "estimated_attendance": 5000,
+      "duration_days": 1.0,
+      "source_agent": "demand_estimation_agent",
+      "refined_diesel_scoring": {
+        "crowd_score": 5.0,
+        "duration_score": 2.0,
+        "power_intensity_score": 5.8,
+        "infrastructure_score": 7.0,
+        "regional_reliance_score": 5.0,
+        "normalized_values": {
+          "c": 0.5,
+          "d": 0.2,
+          "p": 0.58,
+          "i": 0.7,
+          "r": 0.5
+        },
+        "raw_index": 0.494,
+        "raw_index_after_analog": 0.494,
+        "high_demand_ref": 0.8,
+        "final_diesel_score": 6.17,
+        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
+      },
+      "enhanced_litres_estimation": {
+        "method_1_category_based": 40000,
+        "method_2_score_multiplier": 27148,
+        "final_estimate_litres_per_day": 33574,
+        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
+      },
+      "confidence_scoring": {
+        "source_reliability": 0.88,
+        "data_completeness": 0.98,
+        "source_corroboration": 0.8,
+        "temporal_proximity": 0.92,
+        "confidence_percentage": 90,
+        "confidence_level": "HIGH"
+      },
+      "key_drivers": [
+        "crowd=5.0",
+        "duration=2.0",
+        "power=5.8",
+        "infra=7.0",
+        "regional=5.0"
+      ],
+      "assumptions": [
+        "Weights: 0.30*P + 0.25*C + 0.20*D + 0.15*I + 0.10*R",
+        "Final score = 10 * min(1, raw_index / 0.8)",
+        "Litres = avg(category_baseline, category_baseline * score/10 * 1.1)",
+        "Urban/rural and baselines are heuristic until metered history is integrated."
+      ]
+    },
+    {
+      "event_name": "Aviation India and South Asia Summit & Exhibition 2026 Opens Registration for 3–4 November 2026 Event in New Delhi",
+      "diesel_demand_score": 6.17,
+      "confidence_score": 88.0,
+      "event_id": 34,
+      "event_date": "2026-11-20",
+      "location_text": "New Delhi, India",
+      "category": "Trade fair / expo",
+      "estimated_attendance": 5000,
+      "duration_days": 1.5,
+      "source_agent": "demand_estimation_agent",
+      "refined_diesel_scoring": {
+        "crowd_score": 5.0,
+        "duration_score": 2.0,
+        "power_intensity_score": 5.8,
+        "infrastructure_score": 7.0,
+        "regional_reliance_score": 5.0,
+        "normalized_values": {
+          "c": 0.5,
+          "d": 0.2,
+          "p": 0.58,
+          "i": 0.7,
+          "r": 0.5
+        },
+        "raw_index": 0.494,
+        "raw_index_after_analog": 0.494,
+        "high_demand_ref": 0.8,
+        "final_diesel_score": 6.17,
+        "calculation_formula": "0.30*p + 0.25*c + 0.20*d + 0.15*i + 0.10*r"
+      },
+      "enhanced_litres_estimation": {
+        "method_1_category_based": 40000,
+        "method_2_score_multiplier": 27148,
+        "final_estimate_litres_per_day": 33574,
+        "estimation_method": "average(method_1_category_baseline, method_2_final_score_x_1000)"
+      },
+      "confidence_scoring": {
+        "source_reliability": 0.88,
+        "data_completeness": 0.98,
+        "source_corroboration": 0.8,
+        "temporal_proximity": 0.85,
+        "confidence_percentage": 88,
         "confidence_level": "MEDIUM"
       },
       "key_drivers": [
-        "crowd=3.5",
+        "crowd=5.0",
         "duration=2.0",
-        "power=8.2",
-        "infra=8.0",
+        "power=5.8",
+        "infra=7.0",
         "regional=5.0"
       ],
       "assumptions": [
